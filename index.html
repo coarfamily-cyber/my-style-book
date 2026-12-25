@@ -2613,6 +2613,183 @@ body.mode-wizard #playbook-home {
   font-variant-numeric: tabular-nums;
 }
 
+
+/* v37: Front-1-Photo Studio Quality Lab & 3:4 Playbook Uniform Framing */
+.pb-img-box {
+  aspect-ratio: 3 / 4 !important;
+}
+.st-front-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 16px;
+  align-items: start;
+}
+.st-front-stage {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e6e5e1;
+  background: var(--surface, #f3f2ef);
+  aspect-ratio: 3 / 4;
+  max-height: 490px;
+  width: 100%;
+  margin: 0 auto;
+}
+.st-front-cv {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+.st-guide-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+.st-front-badge {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(17, 17, 17, 0.08);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #111111;
+  z-index: 3;
+}
+.st-ctrl-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.st-presets {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.st-slider-row {
+  display: grid;
+  grid-template-columns: 62px 1fr 40px;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  color: #333;
+  font-variant-numeric: tabular-nums;
+}
+.st-slider-row input[type="range"] {
+  width: 100%;
+  accent-color: #111111;
+}
+.st-act-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+@media (max-width: 780px) {
+  .st-front-layout { grid-template-columns: 1fr; }
+}
+
+
+/* v38: Luxury 3-Axis Base Finder & Minimal Base Prescription Card */
+.brx-card {
+  background: var(--card, #ffffff);
+  border: 1px solid var(--line, #e6e5e1);
+  border-radius: 16px;
+  padding: 15px 16px;
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.brx-rx-card {
+  background: #111111;
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.brx-rx-code {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.brx-rx-sub {
+  font-size: 11.5px;
+  color: rgba(255, 255, 255, 0.74);
+  margin-top: 3px;
+}
+.brx-rx-btn {
+  background: #ffffff;
+  color: #111111;
+  border: none;
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  white-space: nowrap;
+}
+.brx-lbl {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--muted, #6e6d68);
+  margin-bottom: 6px;
+}
+.brx-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+.brx-opt {
+  border: 1px solid var(--line, #e6e5e1);
+  background: #fafaf8;
+  border-radius: 11px;
+  padding: 10px 8px;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.brx-opt:hover { border-color: #b7b5ae; background: #ffffff; }
+.brx-opt.active {
+  border: 1.5px solid #111111;
+  background: #ffffff;
+  box-shadow: 0 3px 10px rgba(17, 17, 17, 0.06);
+}
+.brx-opt-t {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #111111;
+}
+.brx-opt-d {
+  font-size: 10.5px;
+  color: var(--muted, #6e6d68);
+  margin-top: 2px;
+  line-height: 1.3;
+}
+.brx-metal-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+
 </style>
 </head>
 <body>
@@ -2843,6 +3020,8 @@ body.mode-wizard #playbook-home {
     </div>
     <div class="card tone-hero" id="s3-tone-hero"></div>
     <div class="rec-grid-3" id="s3-recs"></div>
+    <div id="s3-rx-card"></div>
+    <div id="s3-base-finder"></div>
     <div id="s3-color-finder"></div>
     <div id="s3-arm-swatch"></div>
     <div class="s3-base-note">립·블러셔·아이라인은 7단계에서 옷을 고른 뒤 8단계에서 맞춰 드릴게요.</div>
@@ -3469,9 +3648,21 @@ body.mode-wizard #playbook-home {
   function bindLipToggle(scopeEl) {
     (scopeEl || document).querySelectorAll('[data-liptone]').forEach(btn => {
       btn.addEventListener('click', () => {
-        lipPreviewTone = btn.dataset.liptone;
-        if (typeof renderStep2Hair === 'function') renderStep2Hair();
-    renderStep3(); renderStep7(); renderStep9();
+        lipPreviewTone = btn.dataset.liptone; // 'warm' | 'cool'
+        const isCoolPick = lipPreviewTone === 'cool';
+        const num = String((state.tone && state.tone.shade) || '21호').replace(/[^0-9]/g, '') || '21';
+        const targetCol = isCoolPick ? 'cool' : 'neutral';
+        const picked = (typeof SHADE_MATRIX !== 'undefined') ? (SHADE_MATRIX[`${num}-${targetCol}`] || SHADE_MATRIX[`21-${targetCol}`]) : null;
+        if (state.tone) {
+          state.tone.undertone = isCoolPick ? '쿨톤' : '뉴트럴';
+          if (picked) { state.tone.hex = picked.hex; state.tone.code = picked.code; }
+        }
+        save();
+        renderStep3();
+        renderStep7();
+        renderStep8();
+        renderStep9();
+        if (typeof renderPlaybookHome === 'function' && appMode === 'home') renderPlaybookHome();
       });
     });
   }
@@ -3504,6 +3695,7 @@ body.mode-wizard #playbook-home {
     gender: 'female',
     hair: '단발 보브',
     tone: { shade: '21호', undertone: '뉴트럴', hex: '#E5C6B1' },
+    baseRx: { coverage: '미디엄', finish: '새틴' },
     unit: 'cm',
     bm: { height: 165, chest: 84, waist: 66, hips: 92 },
     pouch: [
@@ -3644,12 +3836,14 @@ body.mode-wizard #playbook-home {
       card.classList.toggle('active', card.dataset.pickGender === state.gender);
     });
     const host = document.getElementById('s1-hair-chips');
-    host.innerHTML = media().hairs.map(h =>
-      `<button type="button" class="chip ${state.hair === h ? 'active' : ''}" data-h1="${h}">${h}</button>`
-    ).join('');
-    host.querySelectorAll('[data-h1]').forEach(b => b.addEventListener('click', () => {
-      state.hair = b.dataset.h1; save(); renderStep1(); renderStep5();
-    }));
+    if (host) {
+      host.innerHTML = media().hairs.map(h =>
+        `<button type="button" class="chip ${state.hair === h ? 'active' : ''}" data-h1="${h}">${h}</button>`
+      ).join('');
+      host.querySelectorAll('[data-h1]').forEach(b => b.addEventListener('click', () => {
+        state.hair = b.dataset.h1; save(); renderStep1(); renderStep5();
+      }));
+    }
   }
 
   function analyzeCanvasPixels(canvas) {
@@ -3674,6 +3868,27 @@ body.mode-wizard #playbook-home {
     renderStep3();
   }
 
+  function getBaseRx() {
+    if (!state.baseRx) state.baseRx = { coverage: '미디엄', finish: '새틴' };
+    return state.baseRx;
+  }
+  function metalHintForUndertone(ut) {
+    const u = String(ut || '뉴트럴');
+    if (u.includes('쿨')) return { code: 'C', label: '실버·화이트골드', short: '실버/WG', dot: '#C4C9CF' };
+    if (u.includes('웜')) return { code: 'W', label: '골드·로즈골드', short: '골드/RG', dot: '#D1B074' };
+    return { code: 'N', label: '실버·골드 모두', short: '실버/골드', dot: 'linear-gradient(135deg,#C4C9CF 50%,#D1B074 50%)' };
+  }
+  function formulaForBaseRx(cov, fin) {
+    if (cov === '라이트' && fin === '루미너스') return '워터 스킨틴트 / 글로우 톤업 쿠션';
+    if (cov === '라이트' && fin === '매트') return '에어리 세럼 틴트 / 보송 톤업 로션';
+    if (cov === '라이트') return '내추럴 스킨틴트 / 투명 결광 쿠션';
+    if (cov === '풀' && fin === '매트') return '하이커버 롱웨어 매트 파데 / 픽싱 쿠션';
+    if (cov === '풀' && fin === '루미너스') return '하이커버 글로우 밤 / 밀착 래디언트 파데';
+    if (cov === '풀') return '하이커버 빌더블 리퀴드 / 세미매트 쿠션';
+    if (fin === '매트') return '세미매트 밀착 쿠션 / 보송 리퀴드 파데';
+    if (fin === '루미너스') return '수분 광채 쿠션 / 하이드레이팅 파데';
+    return '수분 세미매트 쿠션 / 빌더블 리퀴드 파데';
+  }
   function renderStep3() {
     const t = state.tone;
     const activeKey = resolveActiveShadeKey(t);
@@ -3694,6 +3909,86 @@ body.mode-wizard #playbook-home {
     document.getElementById('s3-recs').innerHTML = recs.map(r =>
       `<div class="rec-card"><div class="rec-cat">${r.cat}</div><div class="rec-name">${r.name}</div><div class="rec-why">${r.why}</div></div>`
     ).join('');
+
+    // v38: Minimal luxury Base Prescription Card (Dior/YSL style)
+    const brx = getBaseRx();
+    const metal = metalHintForUndertone(t.undertone);
+    const numOnly = String(t.shade || '21호').replace(/[^0-9]/g, '') || '21';
+    const rxCode = `${numOnly}${metal.code}${displayCode ? ' · ' + displayCode : ''} · ${brx.coverage} · ${brx.finish} · ${metal.short}`;
+    const rxFormula = formulaForBaseRx(brx.coverage, brx.finish);
+    const rxWrap = document.getElementById('s3-rx-card');
+    if (rxWrap) {
+      rxWrap.innerHTML = `<div class="brx-rx-card">
+        <div>
+          <div class="brx-rx-code">${rxCode}</div>
+          <div class="brx-rx-sub">권장 제형 · ${rxFormula}</div>
+        </div>
+        <button type="button" class="brx-rx-btn" id="brx-save-btn">이 기준 저장</button>
+      </div>`;
+      document.getElementById('brx-save-btn')?.addEventListener('click', (e) => {
+        const label = `${numOnly}${metal.code} ${brx.coverage} ${brx.finish} 베이스`;
+        if (!state.pouch.some(p => p.name === label)) {
+          state.pouch.unshift({ id: 'rx_' + Date.now(), name: label, cat: '베이스', sat: 'good' });
+        }
+        save();
+        e.currentTarget.textContent = '저장됨 ✓';
+        setTimeout(() => { if (e.currentTarget) e.currentTarget.textContent = '이 기준 저장'; }, 1400);
+        if (typeof renderStylebookDrawer === 'function') renderStylebookDrawer();
+      });
+    }
+
+    // v38: Chanel-style 3-Axis Base Finder (커버력 · 피니시 · 주얼리 언더톤 힌트)
+    const bfWrap = document.getElementById('s3-base-finder');
+    if (bfWrap) {
+      const covOpts = [
+        { k: '라이트', d: '내추럴 · 스킨틴트' },
+        { k: '미디엄', d: '빌더블 · 자연 커버' },
+        { k: '풀', d: '하이커버 · 롱웨어' }
+      ];
+      const finOpts = [
+        { k: '매트', d: '지성·복합성 · 보송' },
+        { k: '새틴', d: '모든 피부 · 윤기' },
+        { k: '루미너스', d: '건성 · 촉촉 광채' }
+      ];
+      const utOpts = [
+        { k: '쿨톤', en: 'COOL', d: '실버·화이트골드', dot: '#C4C9CF' },
+        { k: '뉴트럴', en: 'NEUTRAL', d: '실버·골드 모두', dot: 'linear-gradient(135deg,#C4C9CF 50%,#D1B074 50%)' },
+        { k: '웜톤', en: 'WARM', d: '골드·로즈골드', dot: '#D1B074' }
+      ];
+      bfWrap.innerHTML = `<div class="brx-card">
+        <div>
+          <div class="brx-lbl">COVERAGE · 커버력</div>
+          <div class="brx-grid-3">${covOpts.map(o => `<button type="button" class="brx-opt${brx.coverage === o.k ? ' active' : ''}" data-brx-cov="${o.k}"><div class="brx-opt-t">${o.k}</div><div class="brx-opt-d">${o.d}</div></button>`).join('')}</div>
+        </div>
+        <div>
+          <div class="brx-lbl">FINISH · 피니시 (팔목 발색 광택 연동)</div>
+          <div class="brx-grid-3">${finOpts.map(o => `<button type="button" class="brx-opt${brx.finish === o.k ? ' active' : ''}" data-brx-fin="${o.k}"><div class="brx-opt-t">${o.k}</div><div class="brx-opt-d">${o.d}</div></button>`).join('')}</div>
+        </div>
+        <div>
+          <div class="brx-lbl">UNDERTONE · 주얼리 메탈 추천 (악세사리 연동)</div>
+          <div class="brx-grid-3">${utOpts.map(o => {
+            const act = (t.undertone || '뉴트럴').includes(o.k.replace('톤',''));
+            return `<button type="button" class="brx-opt${act ? ' active' : ''}" data-brx-ut="${o.k}"><div class="brx-opt-t"><span class="brx-metal-dot" style="background:${o.dot};"></span>${o.en}</div><div class="brx-opt-d">${o.d}</div></button>`;
+          }).join('')}</div>
+        </div>
+      </div>`;
+      bfWrap.querySelectorAll('[data-brx-cov]').forEach(b => b.addEventListener('click', () => {
+        getBaseRx().coverage = b.dataset.brxCov; save(); syncAllVisuals();
+      }));
+      bfWrap.querySelectorAll('[data-brx-fin]').forEach(b => b.addEventListener('click', () => {
+        getBaseRx().finish = b.dataset.brxFin; save(); syncAllVisuals();
+      }));
+      bfWrap.querySelectorAll('[data-brx-ut]').forEach(b => b.addEventListener('click', () => {
+        const nextUt = b.dataset.brxUt;
+        const targetCol = nextUt === '쿨톤' ? 'cool' : (nextUt === '웜톤' ? 'warm' : 'neutral');
+        const tryKey = `${numOnly}-${targetCol}`;
+        const picked = SHADE_MATRIX[tryKey] || SHADE_MATRIX[`21-${targetCol}`] || SHADE_MATRIX['21-neutral'];
+        state.tone = { ...state.tone, undertone: nextUt, hex: picked ? picked.hex : state.tone.hex, code: picked ? picked.code : state.tone.code };
+        lipPreviewTone = null;
+        save();
+        syncAllVisuals();
+      }));
+    }
 
     // COLOR FINDER 3 x 5 interactive shade matrix
     const cfWrap = document.getElementById('s3-color-finder');
@@ -3744,7 +4039,7 @@ body.mode-wizard #playbook-home {
           if (typeof renderStep7 === 'function') renderStep7();
           if (typeof renderStep8 === 'function') renderStep8();
           if (typeof renderStep9 === 'function') renderStep9();
-          if (typeof renderDrawer === 'function') renderDrawer();
+          if (typeof renderStylebookDrawer === 'function') renderStylebookDrawer();
         });
       });
     }
@@ -3755,7 +4050,7 @@ body.mode-wizard #playbook-home {
       armWrap.innerHTML = `<div class="swatch-arm-card">
         <div class="swatch-arm-head">
           <div class="swatch-arm-title">실시간 팔목 발색 비교 (${t.shade} · ${displayCode || t.undertone})</div>
-          <div class="swatch-arm-sub">선택 호수 실시간 반영</div>
+          <div class="swatch-arm-sub">${getBaseRx().finish} 질감 · 선택 호수 실시간 반영</div>
         </div>
         <canvas class="live-arm-cv" id="s3-live-arm-cv"></canvas>
         <details class="ref-fold">
@@ -3783,22 +4078,55 @@ body.mode-wizard #playbook-home {
 
   function renderStep4() {
     document.querySelectorAll('#unit-seg button').forEach(b => b.classList.toggle('active', b.dataset.unit === state.unit));
-    const fields = [['height','키'], ['chest','가슴둘레'], ['waist','허리둘레'], ['hips','엉덩이둘레']];
-    document.getElementById('size-inputs').innerHTML = fields.map(([k, lbl]) => {
-      const val = state.unit === 'in' ? (state.bm[k] / 2.54).toFixed(1) : Math.round(state.bm[k]);
-      return `<div class="size-field"><label>${lbl} (${state.unit})</label><input type="number" step="0.1" class="input" data-bm="${k}" value="${val}" /></div>`;
-    }).join('');
-    document.querySelectorAll('[data-bm]').forEach(inp => inp.addEventListener('input', (e) => {
-      const v = Number(e.target.value);
-      if (!v) return;
-      state.bm[e.target.dataset.bm] = state.unit === 'in' ? v * 2.54 : v;
-      save();
-      document.getElementById('size-rec-badge').textContent = calcSize();
-      document.getElementById('size-summary-txt').textContent = `키 ${fmtDim(state.bm.height)} · 가슴 ${fmtDim(state.bm.chest)}`;
-      renderStep5(); renderStep9();
-    }));
-    document.getElementById('size-rec-badge').textContent = calcSize();
-    document.getElementById('size-summary-txt').textContent = `키 ${fmtDim(state.bm.height)} · 가슴 ${fmtDim(state.bm.chest)}`;
+    // Ensure all 8 measurement defaults exist
+    const defaults = { height: 165, weight: 56, shoulder: 40, chest: 84, waist: 66, hips: 92, leg: 76, foot: 240 };
+    if (!state.bm) state.bm = { ...defaults };
+    Object.entries(defaults).forEach(([k, dv]) => { if (!state.bm[k]) state.bm[k] = dv; });
+
+    const fields = [
+      ['height', '키', 'len'],
+      ['weight', '몸무게', 'kg'],
+      ['shoulder', '어깨 너비', 'len'],
+      ['chest', '가슴 둘레', 'len'],
+      ['waist', '허리 둘레', 'len'],
+      ['hips', '골반 둘레', 'len'],
+      ['leg', '다리 길이', 'len'],
+      ['foot', '발 사이즈', 'mm']
+    ];
+    const host = document.getElementById('size-inputs');
+    if (host) {
+      host.innerHTML = fields.map(([k, lbl, kind]) => {
+        let unitTxt = state.unit;
+        let val = state.bm[k];
+        if (kind === 'len') {
+          val = state.unit === 'in' ? (Number(val) / 2.54).toFixed(1) : Math.round(Number(val));
+        } else if (kind === 'kg') {
+          unitTxt = 'kg';
+          val = Math.round(Number(val));
+        } else {
+          unitTxt = 'mm';
+          val = Math.round(Number(val));
+        }
+        return `<div class="size-field"><label>${lbl} (${unitTxt})</label><input type="number" step="${kind === 'len' && state.unit === 'in' ? '0.1' : '1'}" class="input" style="font-variant-numeric:tabular-nums;" data-bm="${k}" data-bm-kind="${kind}" value="${val}" /></div>`;
+      }).join('');
+      host.querySelectorAll('[data-bm]').forEach(inp => inp.addEventListener('input', (e) => {
+        const v = Number(e.target.value);
+        if (!v || v <= 0) return;
+        const kind = e.target.dataset.bmKind;
+        state.bm[e.target.dataset.bm] = (kind === 'len' && state.unit === 'in') ? +(v * 2.54).toFixed(1) : v;
+        save();
+        document.getElementById('size-rec-badge').textContent = calcSize();
+        document.getElementById('size-summary-txt').textContent = `키 ${fmtDim(state.bm.height)} · 어깨 ${fmtDim(state.bm.shoulder)} · 가슴 ${fmtDim(state.bm.chest)}`;
+        renderStep5();
+        if (typeof renderStudioBlock === 'function') renderStudioBlock();
+        renderStep9();
+        if (typeof renderPlaybookHome === 'function' && appMode === 'home') renderPlaybookHome();
+      }));
+    }
+    const badgeEl = document.getElementById('size-rec-badge');
+    const sumEl = document.getElementById('size-summary-txt');
+    if (badgeEl) badgeEl.textContent = calcSize();
+    if (sumEl) sumEl.textContent = `키 ${fmtDim(state.bm.height)} · 어깨 ${fmtDim(state.bm.shoulder)} · 가슴 ${fmtDim(state.bm.chest)}`;
   }
 
   function renderStep5() {
@@ -4289,7 +4617,12 @@ body.mode-wizard #playbook-home {
     }
     // Real lip swatch macro card
     const s9Lip = document.getElementById('s9-lip-macro');
-    if (s9Lip) { s9Lip.style.marginTop = '12px'; s9Lip.innerHTML = renderBeautyBoardHTML(); bindLipToggle(s9Lip); }
+    if (s9Lip) {
+      s9Lip.style.marginTop = '12px';
+      s9Lip.innerHTML = renderBeautyBoardHTML();
+      bindLipToggle(s9Lip);
+    }
+    if (typeof renderStep9Collage === 'function') renderStep9Collage();
     const isCool = state.tone.undertone.includes('쿨');
 
     // Sync with Step 8 pin selections (목 · 손목 · 가방 · 신발)
@@ -4671,10 +5004,13 @@ body.mode-wizard #playbook-home {
   }
 
   function renderAll() {
-    renderStylebookDrawer();
+    if (typeof renderStylebookDrawer === 'function') renderStylebookDrawer();
     renderChrome();
-    renderStep1(); renderStep3(); renderStep4(); renderStep5();
+    renderStep1();
+    if (typeof renderStep2Hair === 'function') renderStep2Hair();
+    renderStep3(); renderStep4(); renderStep5();
     renderStep6(); renderStep7(); renderStep8(); renderStep9();
+    if (typeof renderStudioBlock === 'function') renderStudioBlock();
   }
 
   // v33: Free 100% client-side IndexedDB photo store & real-time canvas engines
@@ -4781,7 +5117,7 @@ body.mode-wizard #playbook-home {
     if (typeof renderStep7 === 'function') renderStep7();
     if (typeof renderStep8 === 'function') renderStep8();
     if (typeof renderStep9 === 'function') renderStep9();
-    if (typeof renderDrawer === 'function') renderDrawer();
+    if (typeof renderStylebookDrawer === 'function') renderStylebookDrawer();
   }
 
   // Real-time <canvas> arm swatch comparison (19~25호 COOL / WARM)
@@ -4850,14 +5186,18 @@ body.mode-wizard #playbook-home {
         ctx.roundRect(sx, y, 150, 32, 16);
         ctx.fill();
 
-        // Top gloss sheen
-        const sheen = ctx.createLinearGradient(sx, y, sx, y + 12);
-        sheen.addColorStop(0, 'rgba(255,255,255,0.42)');
-        sheen.addColorStop(1, 'rgba(255,255,255,0)');
-        ctx.fillStyle = sheen;
-        ctx.beginPath();
-        ctx.roundRect(sx + 8, y + 3, 134, 11, 6);
-        ctx.fill();
+        // v38: Finish-aware texture sheen (매트=파우더리 / 새틴=은은한 광 / 루미너스=하이라이트 광택)
+        const _fin = (typeof getBaseRx === 'function' ? getBaseRx().finish : '새틴');
+        const sheenOp = _fin === '매트' ? 0.04 : (_fin === '루미너스' ? 0.72 : 0.34);
+        if (sheenOp > 0.05) {
+          const sheen = ctx.createLinearGradient(sx, y, sx, y + (_fin === '루미너스' ? 15 : 12));
+          sheen.addColorStop(0, `rgba(255,255,255,${sheenOp})`);
+          sheen.addColorStop(1, 'rgba(255,255,255,0)');
+          ctx.fillStyle = sheen;
+          ctx.beginPath();
+          ctx.roundRect(sx + 8, y + 3, 134, _fin === '루미너스' ? 13 : 10, 6);
+          ctx.fill();
+        }
 
         if (isAct) {
           ctx.strokeStyle = '#111111';
@@ -4884,7 +5224,7 @@ body.mode-wizard #playbook-home {
 
   // Real-time <canvas> beauty palette harmonized with skin undertone + Step 6 outfit 3 colors
   function computeLiveBeautyPalette() {
-    const isCool = (state.tone.undertone || '').includes('쿨');
+    const isCool = (typeof activeLipTone === 'function') ? (activeLipTone() === 'cool') : (state.tone.undertone || '').includes('쿨');
     const outfitHex = (state.outfitColors && state.outfitColors[0]) || '#EAE6DE';
     const coolSets = [
       { eye: { name: '다크 에스프레소', hex: '#3B302E' }, blush: { name: '더스티 로즈', hex: '#D49AA5' }, lip: { name: '모브 로즈', hex: '#A95C6E' } },
@@ -5292,6 +5632,77 @@ body.mode-wizard #playbook-home {
   })();
 
 
+  // v37: Front-1-Photo Studio Enhancement Engine (100% free client-side <canvas>)
+  let stEnhance = { bright: 105, temp: -6, contrast: 108, matte: 4, guide: true, holdOrig: false, preset: 'studio' };
+  let stRawFrontUrl = null; // in-memory/IndexedDB __outfit_raw__
+
+  function applyFrontStudioCanvas(cv, srcUrl, opts) {
+    if (!cv || !srcUrl) return;
+    const im = new Image();
+    im.crossOrigin = 'anonymous';
+    im.onload = () => {
+      const W = 600, H = 800; // crisp 3:4 studio canvas
+      cv.width = W; cv.height = H;
+      const ctx = cv.getContext('2d');
+      // Soft #f3f2ef studio matte background
+      ctx.fillStyle = '#f3f2ef';
+      ctx.fillRect(0, 0, W, H);
+
+      const mattePct = opts.holdOrig ? 0 : (Number(opts.matte) || 0) / 100;
+      const padX = Math.round(W * mattePct);
+      const padY = Math.round(H * mattePct);
+      const drawW = W - padX * 2;
+      const drawH = H - padY * 2;
+
+      // Smart 3:4 cover crop (upper-center bias preserves shoulders/collar)
+      const ir = im.naturalWidth / Math.max(1, im.naturalHeight);
+      const tr = drawW / Math.max(1, drawH);
+      let sx = 0, sy = 0, sw = im.naturalWidth, sh = im.naturalHeight;
+      if (ir > tr) {
+        sw = Math.round(im.naturalHeight * tr);
+        sx = Math.round((im.naturalWidth - sw) / 2);
+      } else {
+        sh = Math.round(im.naturalWidth / tr);
+        sy = Math.round((im.naturalHeight - sh) * 0.25);
+      }
+
+      ctx.save();
+      if (!opts.holdOrig) {
+        const b = Number(opts.bright) || 100;
+        const c = Number(opts.contrast) || 100;
+        const t = Number(opts.temp) || 0;
+        const sat = t < 0 ? Math.max(82, 100 + t * 0.4) : Math.min(115, 100 + t * 0.25);
+        ctx.filter = `brightness(${b}%) contrast(${c}%) saturate(${sat}%)`;
+      } else {
+        ctx.filter = 'none';
+      }
+      ctx.drawImage(im, sx, sy, sw, sh, padX, padY, drawW, drawH);
+      ctx.restore();
+
+      // Subtle cool/warm white balance veil
+      if (!opts.holdOrig && opts.temp !== 0) {
+        ctx.save();
+        if (opts.temp < 0) {
+          ctx.fillStyle = `rgba(222, 232, 245, ${Math.min(0.16, Math.abs(opts.temp) * 0.0045)})`;
+        } else {
+          ctx.fillStyle = `rgba(248, 232, 206, ${Math.min(0.16, opts.temp * 0.0045)})`;
+        }
+        ctx.fillRect(padX, padY, drawW, drawH);
+        ctx.restore();
+      }
+    };
+    im.src = srcUrl;
+  }
+
+  function exportFrontStudioDataUrl(cv) {
+    try {
+      const u = cv.toDataURL('image/webp', 0.88);
+      if (u && u.startsWith('data:image/webp')) return u;
+    } catch (e) {}
+    return cv.toDataURL('image/png');
+  }
+
+
   // v33 Studio: 13294 Fit Heatmap + 13273/13275 Multi-Angle Studio
   const GARMENT_STD = {
     XS:  { chest: 84,  shoulder: 38, waist: 66, sleeve: 56 },
@@ -5369,7 +5780,7 @@ body.mode-wizard #playbook-home {
       <button type="button" class="st-step-btn done" data-st-nav="step2"><span class="st-num">1</span><div><div class="st-step-lbl">Model</div><div class="st-step-sub">${fmtDim(bm.height)} · ${state.tone.shade}</div></div></button>
       <button type="button" class="st-step-btn done" data-st-nav="step6"><span class="st-num">2</span><div><div class="st-step-lbl">Outfit</div><div class="st-step-sub">${state.outfitName || '등록 의상'}</div></div></button>
       <button type="button" class="st-step-btn${studioTab === 'fit' ? ' active' : ''}" data-st-tab="fit"><span class="st-num">3</span><div><div class="st-step-lbl">Fit and size</div><div class="st-step-sub">Size ${studioSize} 히트맵</div></div></button>
-      <button type="button" class="st-step-btn${studioTab === 'photos' ? ' active' : ''}" data-st-tab="photos"><span class="st-num">4</span><div><div class="st-step-lbl">Photos</div><div class="st-step-sub">멀티 앵글 6뷰</div></div></button>
+      <button type="button" class="st-step-btn${studioTab === 'photos' ? ' active' : ''}" data-st-tab="photos"><span class="st-num">4</span><div><div class="st-step-lbl">Photos</div><div class="st-step-sub">정면 스튜디오</div></div></button>
     </div>`;
 
     let bodyHtml = '';
@@ -5426,54 +5837,60 @@ body.mode-wizard #playbook-home {
         </div>
       </div>`;
     } else {
-      const angles = [
-        { key: 'Front', pos: '50% 18%', scale: '1' },
-        { key: 'Back', pos: '50% 18%', scale: '1' },
-        { key: 'Profile', pos: '50% 24%', scale: '1.15' },
-        { key: 'Three-quarter', pos: '50% 22%', scale: '1.12' },
-        { key: 'Collar', pos: '50% 16%', scale: '2.15' },
-        { key: 'Belt', pos: '50% 52%', scale: '2.05' }
-      ];
+      const frontSrc = stRawFrontUrl || uploadedOutfitUrl || (showSamples ? media().look : manSrc);
+      const isSampleFallback = !stRawFrontUrl && !uploadedOutfitUrl;
+      const optAngles = ['Back', 'Profile', 'Collar', 'Belt'];
       bodyHtml = `<div class="st-card">
-        <div class="ma-layout">
-          <div class="ma-spec-box">
-            <div class="ma-spec-title">이 코디 구성</div>
-            <div class="ma-kv"><span>모델</span><span>${fmtDim(bm.height)} · ${state.gender === 'male' ? '남성' : '여성'}</span></div>
-            <div class="ma-kv"><span>아우터/상의</span><span>Size ${studioSize}</span></div>
-            <div class="ma-kv"><span>이너/하의</span><span>Size ${typeof calcBodyScale === 'function' ? calcBodyScale().label : 'M'}</span></div>
-            <div class="ma-kv"><span>피부톤</span><span>${state.tone.shade} ${state.tone.undertone}</span></div>
-            <div class="ma-rules">
-              <strong style="color:#111;font-size:11px;margin-bottom:2px;">House style 체크</strong>
-              <span>✓ Pose · 6개 기본 각도 슬롯</span>
-              <span>✓ Crop · 전신 + 디테일 2컷</span>
-              <span>✓ Collar · 자연스러운 넥라인</span>
-              <span>✓ Belt · 허리선 강조 비율</span>
-              <span>✓ Light · 소프트 스튜디오 뉴트럴</span>
-            </div>
-            <div style="margin-top:10px;font-size:10.5px;color:#6e6d68;line-height:1.4;">AI 자동 각도 생성은 서버 연결 시 지원됩니다. 각 카드를 눌러 직접 촬영한 사진을 저장할 수 있어요.</div>
-          </div>
+        <div class="st-front-layout">
           <div>
-            <div class="ma-grid-head">
-              <span style="font-size:12px;font-weight:700;color:#111;">멀티 앵글 6뷰</span>
-              <button type="button" class="pb-toggle-btn${studio3dMode ? ' on' : ''}" id="ma-3d-toggle">3D 실루엣 ${studio3dMode ? 'ON' : 'OFF'}</button>
+            <div class="st-front-stage" id="st-front-stage">
+              <canvas class="st-front-cv" id="st-front-cv"></canvas>
+              ${stEnhance.guide ? `<svg class="st-guide-svg" viewBox="0 0 300 400" aria-hidden="true">
+                <line x1="150" y1="16" x2="150" y2="384" stroke="rgba(17,17,17,0.22)" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="42" y1="108" x2="258" y2="108" stroke="rgba(17,17,17,0.22)" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="68" y1="230" x2="232" y2="230" stroke="rgba(17,17,17,0.14)" stroke-width="1" stroke-dasharray="3 5"/>
+              </svg>` : ''}
+              <span class="st-front-badge" id="st-front-badge">${stEnhance.holdOrig ? '원본' : (isSampleFallback ? '3D 기본 · 정면 사진 올려주세요' : '스튜디오 보정됨')}</span>
             </div>
-            <div class="ma-grid">
-              ${angles.map(a => {
-                const storeKey = `__angle_${a.key}__`;
-                const userSrc = pbPhotos[storeKey] || (a.key === 'Front' ? uploadedOutfitUrl : null);
-                const src = userSrc || (studio3dMode ? manSrc : null);
-                return `<div class="ma-tile${!userSrc ? ' sil' : ''}" data-ma-key="${a.key}" title="${a.key} 각도 사진 등록">
-                  ${src ? `<img src="${src}" alt="${a.key}" style="object-position:${a.pos};transform:scale(${userSrc ? 1 : a.scale});" />` : ''}
-                  ${!userSrc ? `<div class="ma-add-overlay"><span>+</span><span>각도 사진 추가</span></div>` : ''}
-                  <span class="ma-tile-lbl">${a.key}</span>
-                </div>`;
-              }).join('')}
+          </div>
+          <div class="st-ctrl-box">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+              <strong style="font-size:13.5px;">정면 메인 룩 (3:4) 보정</strong>
+              <button type="button" class="pb-toggle-btn${stEnhance.guide ? ' on' : ''}" id="st-guide-btn">정렬 가이드 ${stEnhance.guide ? 'ON' : 'OFF'}</button>
             </div>
+            <div class="st-presets">
+              <button type="button" class="hs-opt${stEnhance.preset === 'studio' ? ' active' : ''}" data-st-preset="studio">스튜디오 톤</button>
+              <button type="button" class="hs-opt${stEnhance.preset === 'detail' ? ' active' : ''}" data-st-preset="detail">디테일</button>
+              <button type="button" class="hs-opt${stEnhance.preset === 'orig' ? ' active' : ''}" data-st-preset="orig">원본</button>
+            </div>
+            <div class="st-slider-row"><span>밝기</span><input type="range" min="80" max="130" value="${stEnhance.bright}" data-st-sl="bright" /><span>${stEnhance.bright}%</span></div>
+            <div class="st-slider-row"><span>색온도</span><input type="range" min="-30" max="30" value="${stEnhance.temp}" data-st-sl="temp" /><span>${stEnhance.temp > 0 ? '+' : ''}${stEnhance.temp}</span></div>
+            <div class="st-slider-row"><span>대비</span><input type="range" min="85" max="135" value="${stEnhance.contrast}" data-st-sl="contrast" /><span>${stEnhance.contrast}%</span></div>
+            <div class="st-slider-row"><span>여백 매트</span><input type="range" min="0" max="10" value="${stEnhance.matte}" data-st-sl="matte" /><span>${stEnhance.matte}%</span></div>
+            <div class="st-act-grid">
+              <label class="btn btn-sm" style="cursor:pointer;text-align:center;">+ 정면 사진 올리기<input type="file" id="st-front-file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" id="st-hold-orig">길게 눌러 원본 비교</button>
+            </div>
+            <div class="st-act-grid">
+              <button type="button" class="btn btn-sm" id="st-save-png">보정본 저장 (.png)</button>
+              <button type="button" class="btn btn-primary btn-sm" id="st-apply-card">현재 카드에 적용</button>
+            </div>
+            <details class="ref-fold">
+              <summary><span>+ 디테일/다른 각도 추가 (선택)</span><span>열기 ▾</span></summary>
+              <div class="ref-fold-body" style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;">
+                ${optAngles.map(k => {
+                  const sk = `__angle_${k}__`;
+                  const src = pbPhotos[sk];
+                  return `<button type="button" class="ma-tile" data-ma-key="${k}" style="aspect-ratio:3/4;padding:0;">
+                    ${src ? `<img src="${src}" alt="${k}" />` : `<div class="ma-add-overlay" style="background:#f3f2ef;"><span>+</span><span style="font-size:9px;">${k}</span></div>`}
+                  </button>`;
+                }).join('')}
+              </div>
+            </details>
           </div>
         </div>
       </div>`;
     }
-
     wrap.innerHTML = stepBarHtml + bodyHtml;
 
     wrap.querySelectorAll('[data-st-tab]').forEach(b => b.addEventListener('click', () => {
@@ -5495,6 +5912,66 @@ body.mode-wizard #playbook-home {
       studioCustom[inp.dataset.stDim] = val;
       renderStudioBlock();
     }));
+    const frontCv = wrap.querySelector('#st-front-cv');
+    if (frontCv) {
+      const fSrc = stRawFrontUrl || uploadedOutfitUrl || (showSamples ? media().look : manSrc);
+      applyFrontStudioCanvas(frontCv, fSrc, stEnhance);
+      wrap.querySelector('#st-guide-btn')?.addEventListener('click', () => {
+        stEnhance.guide = !stEnhance.guide;
+        renderStudioBlock();
+      });
+      wrap.querySelectorAll('[data-st-preset]').forEach(b => b.addEventListener('click', () => {
+        const p = b.dataset.stPreset;
+        stEnhance.preset = p;
+        if (p === 'studio') { stEnhance.bright = 105; stEnhance.temp = -6; stEnhance.contrast = 108; stEnhance.matte = 4; }
+        else if (p === 'detail') { stEnhance.bright = 102; stEnhance.temp = 0; stEnhance.contrast = 122; stEnhance.matte = 2; }
+        else { stEnhance.bright = 100; stEnhance.temp = 0; stEnhance.contrast = 100; stEnhance.matte = 0; }
+        renderStudioBlock();
+      }));
+      wrap.querySelectorAll('[data-st-sl]').forEach(sl => sl.addEventListener('input', () => {
+        stEnhance[sl.dataset.stSl] = Number(sl.value);
+        stEnhance.preset = 'custom';
+        const span = sl.nextElementSibling;
+        if (span) span.textContent = sl.dataset.stSl === 'temp' ? `${stEnhance.temp > 0 ? '+' : ''}${stEnhance.temp}` : `${stEnhance[sl.dataset.stSl]}%`;
+        applyFrontStudioCanvas(frontCv, fSrc, stEnhance);
+      }));
+      const holdBtn = wrap.querySelector('#st-hold-orig');
+      const fBadge = wrap.querySelector('#st-front-badge');
+      if (holdBtn) {
+        const setH = (on) => {
+          stEnhance.holdOrig = on;
+          if (fBadge) fBadge.textContent = on ? '원본 비교 중' : '스튜디오 보정됨';
+          applyFrontStudioCanvas(frontCv, fSrc, stEnhance);
+        };
+        ['pointerdown', 'touchstart'].forEach(ev => holdBtn.addEventListener(ev, () => setH(true), { passive: true }));
+        ['pointerup', 'pointerleave', 'pointercancel', 'touchend'].forEach(ev => holdBtn.addEventListener(ev, () => setH(false)));
+      }
+      wrap.querySelector('#st-front-file')?.addEventListener('change', async (e) => {
+        const f = e.target.files?.[0];
+        if (!f) return;
+        const comp = await compressImageFile(f, 900, 0.86);
+        if (comp) {
+          stRawFrontUrl = comp;
+          uploadedOutfitUrl = comp;
+          await MSBPhotoDB.put('__outfit_raw__', comp);
+          await MSBPhotoDB.put('__outfit__', comp);
+          renderStudioBlock();
+        }
+      });
+      wrap.querySelector('#st-save-png')?.addEventListener('click', () => {
+        const a = document.createElement('a');
+        a.download = 'my-style-book-front-look.png';
+        a.href = frontCv.toDataURL('image/png');
+        a.click();
+      });
+      wrap.querySelector('#st-apply-card')?.addEventListener('click', async () => {
+        const outUrl = exportFrontStudioDataUrl(frontCv);
+        uploadedOutfitUrl = outUrl;
+        await MSBPhotoDB.put('__outfit__', outUrl);
+        syncAllVisuals();
+      });
+    }
+
     wrap.querySelector('#ma-3d-toggle')?.addEventListener('click', () => {
       studio3dMode = !studio3dMode;
       renderStudioBlock();
@@ -5571,7 +6048,7 @@ body.mode-wizard #playbook-home {
     const checks = [];
 
     // 1. 컬러 조화
-    const isCool = (state.tone.undertone || '').includes('쿨');
+    const isCool = (typeof activeLipTone === 'function') ? (activeLipTone() === 'cool') : (state.tone.undertone || '').includes('쿨');
     const c = hexToRgbObj(item.color);
     const warmth = c.r - c.b;
     const clashStrict = r.colorStrict === '엄격' && ((isCool && warmth > 55) || (!isCool && warmth < -45));
@@ -5701,7 +6178,7 @@ body.mode-wizard #playbook-home {
     if (item.cat === '쥬얼리') return ITEM_MEDIA.neck;
     if (item.cat === '신발') return ITEM_MEDIA.shoes;
     if (item.cat === '화장품') {
-      const isCool = (state.tone.undertone || '').includes('쿨');
+      const isCool = (typeof activeLipTone === 'function') ? (activeLipTone() === 'cool') : (state.tone.undertone || '').includes('쿨');
       if ((item.subCat || '').includes('립')) return isCool ? BEAUTY_MEDIA.lipCool : BEAUTY_MEDIA.lipWarm;
       if ((item.subCat || '').includes('치크') || (item.subCat || '').includes('블러셔')) return isCool ? BEAUTY_MEDIA.blushCool : BEAUTY_MEDIA.blushWarm;
       if ((item.subCat || '').includes('아이')) return BEAUTY_MEDIA.eye;
@@ -5778,7 +6255,7 @@ body.mode-wizard #playbook-home {
           const photoCnt = pbPhotos[item.id] ? 1 : (item.cat === '옷' && uploadedOutfitUrl ? 1 : 0);
           const slotMax = item.cat === '옷' ? 6 : (item.cat === '가방' ? 4 : 3);
           const qa = qaMap[item.id] || { passed: true, hasWarn: false, hasAdj: false, status: '통과 · 4/4' };
-          const pbBadgeTxt = !qa.passed ? qa.status : (photoCnt > 0 ? `${qa.status} · ${photoCnt}장` : `${qa.status}`);
+          const pbBadgeTxt = !qa.passed ? qa.status : (photoCnt > 0 ? `${qa.status} · 정면 등록됨` : `${qa.status} · 사진 필요`);
     const thumb = defaultPbThumb(item);
     const accent = (state.tone.undertone || '').includes('쿨') ? '#B86E7D' : '#9E5A47';
     panel.innerHTML = `
@@ -5967,7 +6444,7 @@ body.mode-wizard #playbook-home {
     if (houseWrap) {
       const shadeCode = state.tone.code || (SHADE_MATRIX[resolveActiveShadeKey(state.tone)]?.code || '');
       const bmSize = typeof calcBodyScale === 'function' ? calcBodyScale().label : 'M';
-      const isCool = (state.tone.undertone || '').includes('쿨');
+      const isCool = (typeof activeLipTone === 'function') ? (activeLipTone() === 'cool') : (state.tone.undertone || '').includes('쿨');
       const beautyKw = isCool ? '쿨톤 · 로즈 핑크' : '웜·뉴트럴 · 브릭';
       const rows = [
         { k: '피부 호수', v: `${state.tone.shade} ${state.tone.undertone}${shadeCode ? ' · ' + shadeCode : ''}`, step: 4 },
@@ -5975,6 +6452,7 @@ body.mode-wizard #playbook-home {
         { k: '헤어', v: `${currentHairThumb() ? `<img class="pb-hair-mini" src="${currentHairThumb()}" alt="" />` : ''}${state.gender === 'male' ? '남성' : '여성'} · ${state.hair}`, step: 2 },
         { k: '오늘 날씨', v: `${w.cityLabel || '조치원'} · ${w.temp}℃`, step: 7 },
         { k: '뷰티 톤', v: beautyKw, step: 8 },
+        { k: '메탈 톤', v: metalHintForUndertone(state.tone.undertone).label, step: 4 },
         { k: '선호 핏', v: `${getRules().prefFit} · ${getRules().colorStrict}`, step: 6 }
       ];
       houseWrap.innerHTML = rows.map(r =>
@@ -6427,6 +6905,7 @@ body.mode-wizard #playbook-home {
     if (!stored) return;
     Object.entries(stored).forEach(([k, v]) => {
       if (k === '__outfit__') uploadedOutfitUrl = v;
+      else if (k === '__outfit_raw__') stRawFrontUrl = v;
       else pbPhotos[k] = v;
     });
     syncAllVisuals();
