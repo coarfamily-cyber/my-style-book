@@ -1,0 +1,14 @@
+{
+  "appId": "com.coarfamily.studio",
+  "appName": "Coar Family Studio",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "always"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
