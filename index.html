@@ -3295,6 +3295,56 @@ body.mode-wizard #view-cover {
   .st-fit-3col { grid-template-columns: 1fr; }
 }
 
+
+/* === v44 Simplified 6/10 Hero Mannequin Stage === */
+.sheet-stage-v21 {
+  max-height: 62vh;
+  background: #f3f2ef !important;
+  border: 1px solid #e6e5e1 !important;
+  margin: 0 auto;
+}
+.s5-ctrl-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 10px;
+  margin-top: 14px;
+}
+.s5-tool-toggles {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.s5-toggle-btn {
+  appearance: none;
+  border: 1px solid #d8d6d0;
+  background: #ffffff;
+  color: #222222;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.14s ease;
+}
+.s5-toggle-btn:hover {
+  border-color: #111111;
+}
+.s5-toggle-btn.active {
+  background: #111111;
+  border-color: #111111;
+  color: #ffffff;
+}
+.st-wrap {
+  margin-top: 16px;
+}
+.st-wrap:empty {
+  display: none;
+  margin-top: 0;
+}
+
 </style>
 </head>
 <body>
@@ -3619,6 +3669,10 @@ body.mode-wizard #view-cover {
       <div class="s9-src-seg" id="s5-cmp-seg">
         <button type="button" data-s5cmp="base">기본 M 비교</button>
         <button type="button" data-s5cmp="fit" class="active">내 체형 적용</button>
+      </div>
+      <div class="s5-tool-toggles">
+        <button type="button" class="s5-toggle-btn" id="s5-toggle-fit" aria-pressed="false">핏 진단 히트맵</button>
+        <button type="button" class="s5-toggle-btn" id="s5-toggle-photos" aria-pressed="false">정면 사진 보정</button>
       </div>
       <div class="s5-scale-summary" id="s5-scale-summary">기준 대비 너비 0% · 165cm · M</div>
     </div>
@@ -6269,7 +6323,7 @@ body.mode-wizard #view-cover {
   let studioCustom = null; // { chest, shoulder, waist, sleeve } or null
   let studioStageMode = 'heatmap';
   let studioCompareAll = false;
-  let studioTab = 'fit'; // 'fit' | 'photos'
+  let studioTab = 'none'; // 'fit' | 'photos'
   let studio3dMode = true;
   let maPendingAngle = null;
 
@@ -6522,7 +6576,23 @@ body.mode-wizard #view-cover {
         </div>
       </div>`;
     }
-    wrap.innerHTML = stepBarHtml + bodyHtml;
+    const fitBtn = document.getElementById('s5-toggle-fit');
+    const photoBtn = document.getElementById('s5-toggle-photos');
+    if (fitBtn) {
+      const on = studioTab === 'fit';
+      fitBtn.classList.toggle('active', on);
+      fitBtn.setAttribute('aria-pressed', String(on));
+    }
+    if (photoBtn) {
+      const on = studioTab === 'photos';
+      photoBtn.classList.toggle('active', on);
+      photoBtn.setAttribute('aria-pressed', String(on));
+    }
+    if (studioTab === 'none') {
+      wrap.innerHTML = '';
+      return;
+    }
+    wrap.innerHTML = bodyHtml;
 
     wrap.querySelectorAll('[data-st-tab]').forEach(b => b.addEventListener('click', () => {
       studioTab = b.dataset.stTab;
@@ -7541,6 +7611,17 @@ body.mode-wizard #view-cover {
     document.getElementById('s2h-add-form').reset();
     document.getElementById('s2h-add-fold').open = false;
     renderStep2Hair();
+  });
+
+  document.getElementById('s5-toggle-fit')?.addEventListener('click', () => {
+    studioTab = (studioTab === 'fit') ? 'none' : 'fit';
+    renderStudioBlock();
+    if (studioTab === 'fit') document.getElementById('s5-studio-wrap')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+  document.getElementById('s5-toggle-photos')?.addEventListener('click', () => {
+    studioTab = (studioTab === 'photos') ? 'none' : 'photos';
+    renderStudioBlock();
+    if (studioTab === 'photos') document.getElementById('s5-studio-wrap')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   });
 
   renderStep2Hair();
