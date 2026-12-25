@@ -1,7 +1,8 @@
-const CACHE_NAME = 'coar-family-studio-v15';
+const CACHE_NAME = 'my-style-book-v30';
 const APP_SHELL = [
   './',
   './index.html',
+  './jarvis-sync.js',
   './offline.html',
   './manifest.json',
   './assets/mannequin-f-bob.webp',
@@ -12,6 +13,17 @@ const APP_SHELL = [
   './assets/mannequin-m-fit.webp',
   './assets/lookbook-f-real.webp',
   './assets/lookbook-m-real.webp',
+  './assets/lip-warm-brick.webp',
+  './assets/lip-cool-rose.webp',
+  './assets/eye-brown-liner.webp',
+  './assets/blush-warm-peach.webp',
+  './assets/blush-cool-pink.webp',
+  './assets/item-necklace-gold.webp',
+  './assets/item-watch-silver.webp',
+  './assets/item-bag-black.webp',
+  './assets/item-shoes-loafer.webp',
+  './assets/wear-look-f.webp',
+  './assets/wear-look-m.webp',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png'
