@@ -2234,6 +2234,174 @@ body.mode-wizard #playbook-home {
   .ma-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+
+/* v34: Step 2 Hair Catalog (38+ styles, search, filter, custom add) & 6/10 3D↔Photo Slider */
+.hair-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.hair-search-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.hair-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.hair-card {
+  background: #ffffff;
+  border: 1px solid var(--line, #e6e5e1);
+  border-radius: 14px;
+  padding: 12px;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-family: inherit;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.hair-card:hover { border-color: #b7b5ae; }
+.hair-card.active {
+  border: 1.5px solid #111111;
+  box-shadow: 0 4px 12px rgba(17, 17, 17, 0.06);
+}
+.hair-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px;
+}
+.hair-card-thumb {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--surface, #f3f2ef);
+  margin-bottom: 4px;
+}
+.hair-card-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.hair-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink, #111111);
+}
+.hair-len-tag {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--muted, #6e6d68);
+  background: #f3f2ef;
+  padding: 2px 6px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.hair-trend-tag {
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #ffffff;
+  background: #111111;
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+.hair-mood {
+  font-size: 11.5px;
+  color: #4c4b46;
+}
+.hair-face {
+  font-size: 10.5px;
+  color: var(--muted, #6e6d68);
+}
+/* 13399 3D ↔ Photo drag comparison slider */
+.cmp3d-wrap {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #ecebe6;
+  background: var(--surface, #f3f2ef);
+  aspect-ratio: 3 / 4;
+  max-height: 440px;
+  margin-bottom: 12px;
+  user-select: none;
+  touch-action: none;
+}
+.cmp3d-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.cmp3d-layer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 14%;
+  display: block;
+}
+.cmp3d-left img {
+  filter: grayscale(1) contrast(1.04) brightness(1.03);
+}
+.cmp3d-right {
+  clip-path: inset(0 0 0 50%);
+}
+.cmp3d-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  background: #ffffff;
+  box-shadow: 0 0 0 1px rgba(17, 17, 17, 0.16);
+  transform: translateX(-50%);
+  pointer-events: none;
+  z-index: 4;
+}
+.cmp3d-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid #111111;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 800;
+  color: #111111;
+  cursor: ew-resize;
+  z-index: 5;
+}
+.cmp3d-badge {
+  position: absolute;
+  top: 10px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(17, 17, 17, 0.08);
+  font-size: 10px;
+  font-weight: 700;
+  color: #111111;
+  z-index: 3;
+}
+.cmp3d-badge.l { left: 10px; }
+.cmp3d-badge.r { right: 10px; }
+@media (max-width: 720px) {
+  .hair-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+}
+
 </style>
 </head>
 <body>
@@ -2247,11 +2415,11 @@ body.mode-wizard #playbook-home {
     <div class="top-right">
       <div class="mode-switch" id="mode-switch" role="tablist" aria-label="화면 전환">
         <button type="button" class="mode-tab" data-mode="home" id="tab-mode-home">플레이북 홈</button>
-        <button type="button" class="mode-tab" data-mode="wizard" id="tab-mode-wizard">기초 등록 (1~9)</button>
+        <button type="button" class="mode-tab" data-mode="wizard" id="tab-mode-wizard">기초 등록 (1~10)</button>
       </div>
-      <button type="button" class="quick-link" id="btn-skip-today" style="display:none;">오늘 코디 바로 (6단계) →</button>
+      <button type="button" class="quick-link" id="btn-skip-today" style="display:none;">오늘 코디 바로 (7단계) →</button>
       <button type="button" class="sb-btn" id="btn-open-sb">내 스타일북 (0)</button>
-      <button type="button" class="step-counter" id="step-counter" aria-haspopup="dialog" aria-expanded="false" title="단계 빠른 이동">1 / 9</button>
+      <button type="button" class="step-counter" id="step-counter" aria-haspopup="dialog" aria-expanded="false" title="단계 빠른 이동">1 / 10</button>
     </div>
   </div>
   <div class="progress-track"><div class="progress-fill" id="progress-fill" style="width:11.1%;"></div></div>
@@ -2352,11 +2520,38 @@ body.mode-wizard #playbook-home {
         <div class="gender-name">남성</div>
       </button>
     </div>
-    <div class="chips" id="s1-hair-chips"></div>
   </section>
 
-  <!-- STEP 2: 얼굴 사진 촬영 -->
+  <!-- STEP 2: 헤어 스타일 선택 (v34 NEW, 38+ built-in + custom + hair_trends.json hook) -->
   <section class="wiz-step" data-step="2">
+    <div class="step-head">
+      <h1 class="step-title">헤어 스타일 선택</h1>
+      <p class="step-sub">성별·기장·얼굴형에 맞는 스타일을 고르거나 내 헤어스타일을 직접 추가해 보세요.</p>
+    </div>
+    <div class="hair-toolbar">
+      <div class="hair-search-row">
+        <input class="input" id="s2h-search" placeholder="헤어 이름 · 분위기 · 얼굴형 검색 (예: 보브, 둥근형, 가르마)" style="flex:1;" />
+        <button type="button" class="btn btn-sm" id="s2h-btn-add">+ 직접 추가</button>
+      </div>
+      <div class="chips" id="s2h-len-chips" style="justify-content:flex-start;"></div>
+    </div>
+    <details class="fold-box" id="s2h-add-fold" style="margin-bottom:12px;">
+      <summary><span>+ 내 헤어스타일 직접 추가</span><span style="font-size:11.5px;color:#777;" id="s2h-custom-cnt">0개</span></summary>
+      <form class="inline-form" id="s2h-add-form" style="flex-wrap:wrap;">
+        <input class="input" id="s2h-new-name" placeholder="스타일 이름 (예: 사이드 허쉬펌)" required />
+        <select class="select" id="s2h-new-len"></select>
+        <input class="input" id="s2h-new-tag" placeholder="분위기 태그 (예: 시크·볼륨)" />
+        <input class="input" id="s2h-new-face" placeholder="추천 얼굴형 (예: 계란·둥근)" />
+        <label class="btn btn-sm" style="cursor:pointer;">사진 첨부<input type="file" id="s2h-new-file" accept="image/*" style="display:none;" /></label>
+        <button type="submit" class="btn btn-primary btn-sm">추가</button>
+      </form>
+    </details>
+    <div class="hair-grid" id="s2h-grid"></div>
+    <div id="s2h-trend-note" style="font-size:11px;color:#6e6d68;margin-top:10px;text-align:center;"></div>
+  </section>
+
+  <!-- STEP 3: 얼굴 사진 촬영 -->
+  <section class="wiz-step" data-step="3">
     <div class="step-head">
       <h1 class="step-title">얼굴 사진 촬영</h1>
       <p class="step-sub">자연광 정면 사진 한 장으로 피부톤을 분석해요.</p>
@@ -2379,7 +2574,7 @@ body.mode-wizard #playbook-home {
   </section>
 
   <!-- STEP 3: 피부에 맞는 화장품 호수 추천 -->
-  <section class="wiz-step" data-step="3">
+  <section class="wiz-step" data-step="4">
     <div class="step-head">
       <h1 class="step-title">피부에 맞는 화장품 호수</h1>
       <p class="step-sub">방금 분석한 피부톤 기준 추천 컬러예요.</p>
@@ -2388,7 +2583,7 @@ body.mode-wizard #playbook-home {
     <div class="rec-grid-3" id="s3-recs"></div>
     <div id="s3-color-finder"></div>
     <div id="s3-arm-swatch"></div>
-    <div class="s3-base-note">립·블러셔·아이라인은 6단계에서 옷을 고른 뒤 7단계에서 맞춰 드릴게요.</div>
+    <div class="s3-base-note">립·블러셔·아이라인은 7단계에서 옷을 고른 뒤 8단계에서 맞춰 드릴게요.</div>
     <details class="fold-box" id="s3-pouch-fold">
       <summary>
         <span>+ 내 파우치(보유 화장품) 등록</span>
@@ -2413,7 +2608,7 @@ body.mode-wizard #playbook-home {
   </section>
 
   <!-- STEP 4: 신체 사이즈 등록 -->
-  <section class="wiz-step" data-step="4">
+  <section class="wiz-step" data-step="5">
     <div class="step-head">
       <h1 class="step-title">신체 사이즈 등록</h1>
       <p class="step-sub">옷 핏과 권장 사이즈를 자동으로 계산해요.</p>
@@ -2438,7 +2633,7 @@ body.mode-wizard #playbook-home {
   </section>
 
   <!-- STEP 5: 마네킹 실사 -->
-  <section class="wiz-step" data-step="5">
+  <section class="wiz-step" data-step="6">
     <div class="step-head">
       <h1 class="step-title">마네킹 실사</h1>
       <p class="step-sub">내 성별·헤어·피부톤·체형 비율이 반영된 기본 시트예요.</p>
@@ -2472,7 +2667,7 @@ body.mode-wizard #playbook-home {
   </section>
 
   <!-- STEP 6: 입을 옷 사진 촬영 -->
-  <section class="wiz-step" data-step="6">
+  <section class="wiz-step" data-step="7">
     <div class="step-head">
       <h1 class="step-title">입을 옷 사진 촬영</h1>
       <p class="step-sub">오늘 날씨와 상황에 어울리는 옷 컬러를 추출해요.</p>
@@ -2503,7 +2698,7 @@ body.mode-wizard #playbook-home {
   </section>
 
   <!-- STEP 7: 화장 스타일 추천 -->
-  <section class="wiz-step" data-step="7">
+  <section class="wiz-step" data-step="8">
     <div class="step-head">
       <h1 class="step-title">화장 스타일 추천</h1>
       <p class="step-sub">피부톤 · 옷 3색 · 날씨 · 상황에 맞춘 6단계 루틴이에요.</p>
@@ -2513,7 +2708,7 @@ body.mode-wizard #playbook-home {
   </section>
 
   <!-- STEP 8: 악세사리 추천 -->
-  <section class="wiz-step" data-step="8">
+  <section class="wiz-step" data-step="9">
     <div class="step-head">
       <h1 class="step-title">악세사리 추천</h1>
       <p class="step-sub">내 플레이북 보유템을 먼저 매치하고 부족한 품목을 알려줘요.</p>
@@ -2588,7 +2783,7 @@ body.mode-wizard #playbook-home {
   </section>
 
   <!-- STEP 9: 최종 실사 캐릭 모습 -->
-  <section class="wiz-step" data-step="9">
+  <section class="wiz-step" data-step="10">
     <div class="step-head">
       <h1 class="step-title">최종 실사 캐릭 모습</h1>
       <p class="step-sub">올린 옷 사진과 3컬러·피부톤이 입혀진 3D 마네킹을 나란히 확인해요.</p>
@@ -2806,7 +3001,7 @@ body.mode-wizard #playbook-home {
 <script>
 (() => {
   const STORE_KEY = 'my_style_book_v17';
-  const TOTAL = 9;
+  const TOTAL = 10;
 
   const MEDIA = {
     female: {
@@ -3013,7 +3208,8 @@ body.mode-wizard #playbook-home {
     (scopeEl || document).querySelectorAll('[data-liptone]').forEach(btn => {
       btn.addEventListener('click', () => {
         lipPreviewTone = btn.dataset.liptone;
-        renderStep3(); renderStep7(); renderStep9();
+        if (typeof renderStep2Hair === 'function') renderStep2Hair();
+    renderStep3(); renderStep7(); renderStep9();
       });
     });
   }
@@ -3038,8 +3234,10 @@ body.mode-wizard #playbook-home {
   };
 
   const defaultState = () => ({
+    schemaV: 34,
     step: 1,
     setupDone: false,
+    customHairs: [],
     gender: 'female',
     hair: '단발 보브',
     tone: { shade: '21호', undertone: '뉴트럴', hex: '#E5C6B1' },
@@ -3071,7 +3269,16 @@ body.mode-wizard #playbook-home {
   function load() {
     try {
       const raw = localStorage.getItem(STORE_KEY);
-      if (raw) return { ...defaultState(), ...JSON.parse(raw) };
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        const merged = { ...defaultState(), ...parsed };
+        if (!parsed.schemaV || parsed.schemaV < 34) {
+          if (merged.step >= 2 && merged.step <= 9) merged.step = merged.step + 1;
+          merged.schemaV = 34;
+        }
+        if (!Array.isArray(merged.customHairs)) merged.customHairs = [];
+        return merged;
+      }
     } catch (e) {}
     return defaultState();
   }
@@ -4562,6 +4769,158 @@ body.mode-wizard #playbook-home {
   }
 
 
+  // v34: Extended 38-style Hair Catalog (22 female + 16 male) + Custom Add + ./data/hair_trends.json hook
+  const HAIR_CATS_F = ['전체', '숏·단발', '미디엄', '롱', '묶음·업'];
+  const HAIR_CATS_M = ['전체', '숏', '미디엄', '장발·펌'];
+  const BUILTIN_HAIRS = [
+    // 여성 (22)
+    { gender: 'female', len: '숏·단발', name: '숏컷', tag: '시크·중성', face: '계란·긴형' },
+    { gender: 'female', len: '숏·단발', name: '태슬컷', tag: '도회·칼끝', face: '계란·둥근형' },
+    { gender: 'female', len: '숏·단발', name: '칼단발 보브', tag: '미니멀·깔끔', face: '계란·각진형' },
+    { gender: 'female', len: '숏·단발', name: 'C컬 단발', tag: '러블리·단정', face: '둥근·각진형' },
+    { gender: 'female', len: '숏·단발', name: '허쉬 단발', tag: '트렌디·가벼움', face: '둥근·계란형' },
+    { gender: 'female', len: '숏·단발', name: '보니펌', tag: '볼륨·동안', face: '긴형·계란형' },
+    { gender: 'female', len: '미디엄', name: '레이어드 미디엄', tag: '내추럴·세련', face: '전체 얼굴형' },
+    { gender: 'female', len: '미디엄', name: '빌드펌', tag: '우아·S볼륨', face: '둥근·각진형' },
+    { gender: 'female', len: '미디엄', name: '중단발 C컬', tag: '데일리·단정', face: '계란·긴형' },
+    { gender: 'female', len: '미디엄', name: 'S컬 미디엄 웨이브', tag: '여성미·풍성', face: '각진·긴형' },
+    { gender: 'female', len: '미디엄', name: '젤리펌(히피)', tag: '발랄·개성', face: '계란·둥근형' },
+    { gender: 'female', len: '미디엄', name: '중단발 허쉬컷', tag: '시크·층감', face: '둥근·계란형' },
+    { gender: 'female', len: '롱', name: '롱 스트레이트', tag: '청순·모던', face: '계란·둥근형' },
+    { gender: 'female', len: '롱', name: '레이어드 롱', tag: '가벼움·세련', face: '전체 얼굴형' },
+    { gender: 'female', len: '롱', name: '엘리자벳펌', tag: '클래식·고급', face: '각진·긴형' },
+    { gender: 'female', len: '롱', name: '글램 웨이브', tag: '화려·볼륨', face: '계란·각진형' },
+    { gender: 'female', len: '롱', name: '사이드 뱅 롱', tag: '윤곽보정·우아', face: '둥근·각진형' },
+    { gender: 'female', len: '롱', name: '슬릭 롱', tag: '하이패션·매끈', face: '계란·작은얼굴' },
+    { gender: 'female', len: '묶음·업', name: '로우 번', tag: '차분·에디토리얼', face: '계란·각진형' },
+    { gender: 'female', len: '묶음·업', name: '로우 포니테일', tag: '단정·오피스', face: '전체 얼굴형' },
+    { gender: 'female', len: '묶음·업', name: '하이 포니테일', tag: '경쾌·리프팅', face: '둥근·계란형' },
+    { gender: 'female', len: '묶음·업', name: '반묶음', tag: '페미닌·부드러움', face: '계란·긴형' },
+    // 남성 (16)
+    { gender: 'male', len: '숏', name: '크롭컷', tag: '단단·스포티', face: '둥근·계란형' },
+    { gender: 'male', len: '숏', name: '아이비리그컷', tag: '클래식·깔끔', face: '계란·각진형' },
+    { gender: 'male', len: '숏', name: '버즈컷', tag: '미니멀·강렬', face: '계란·각진형' },
+    { gender: 'male', len: '숏', name: '스포츠·페이드', tag: '샤프·활동적', face: '둥근·각진형' },
+    { gender: 'male', len: '숏', name: '포마드', tag: '포멀·젠틀', face: '계란·각진형' },
+    { gender: 'male', len: '숏', name: '슬릭백', tag: '모던·성숙', face: '계란·긴형' },
+    { gender: 'male', len: '미디엄', name: '댄디컷', tag: '무난·호감', face: '긴형·계란형' },
+    { gender: 'male', len: '미디엄', name: '가르마펌', tag: '부드러움·세련', face: '둥근·계란형' },
+    { gender: 'male', len: '미디엄', name: '애즈펌', tag: '내추럴·동안', face: '긴형·각진형' },
+    { gender: 'male', len: '미디엄', name: '가일컷', tag: '샤프·트렌디', face: '둥근·각진형' },
+    { gender: 'male', len: '미디엄', name: '쉐도우펌', tag: '볼륨·캐주얼', face: '긴형·계란형' },
+    { gender: 'male', len: '미디엄', name: '스핀스왈로펌', tag: '거침·개성', face: '계란·둥근형' },
+    { gender: 'male', len: '장발·펌', name: '리프컷', tag: '감성·자연스러움', face: '각진·계란형' },
+    { gender: 'male', len: '장발·펌', name: '울프컷', tag: '스트리트·층감', face: '계란·긴형' },
+    { gender: 'male', len: '장발·펌', name: '세미 리프펌', tag: '여유·부드러움', face: '전체 얼굴형' },
+    { gender: 'male', len: '장발·펌', name: '히피 장발', tag: '자유·보헤미안', face: '계란·각진형' }
+  ];
+  let externalHairTrends = [];
+  let trendMetaNote = '';
+  let hairLenFilter = '전체';
+  let hairSearchQ = '';
+  let pendingNewHairPhoto = null;
+
+  function mergedHairList() {
+    const out = [...BUILTIN_HAIRS];
+    const seen = new Set(out.map(h => `${h.gender}:${h.name}`));
+    (externalHairTrends || []).forEach(t => {
+      if (!t || !t.name) return;
+      const g = (t.gender === 'male' || t.gender === '남성') ? 'male' : 'female';
+      const key = `${g}:${t.name}`;
+      if (seen.has(key)) return;
+      seen.add(key);
+      out.push({
+        gender: g,
+        len: t.length || t.len || (g === 'male' ? '미디엄' : '미디엄'),
+        name: t.name,
+        tag: t.tag || '트렌드',
+        face: Array.isArray(t.faceShapes) ? t.faceShapes.join('·') : (t.faceShapes || '전체'),
+        trend: t.season || 'TREND'
+      });
+    });
+    (state.customHairs || []).forEach(c => {
+      out.unshift({ ...c, custom: true });
+    });
+    return out;
+  }
+
+  function renderStep2Hair() {
+    const grid = document.getElementById('s2h-grid');
+    const lenWrap = document.getElementById('s2h-len-chips');
+    const newLenSel = document.getElementById('s2h-new-len');
+    const cntEl = document.getElementById('s2h-custom-cnt');
+    const noteEl = document.getElementById('s2h-trend-note');
+    if (!grid || !lenWrap) return;
+
+    const cats = state.gender === 'male' ? HAIR_CATS_M : HAIR_CATS_F;
+    if (!cats.includes(hairLenFilter)) hairLenFilter = '전체';
+    lenWrap.innerHTML = cats.map(c =>
+      `<button type="button" class="pb-chip${hairLenFilter === c ? ' active' : ''}" data-hlen="${c}">${c}</button>`
+    ).join('');
+    lenWrap.querySelectorAll('[data-hlen]').forEach(b => b.addEventListener('click', () => {
+      hairLenFilter = b.dataset.hlen;
+      renderStep2Hair();
+    }));
+
+    if (newLenSel) {
+      newLenSel.innerHTML = cats.filter(c => c !== '전체').map(c => `<option value="${c}">${c}</option>`).join('');
+    }
+    if (cntEl) cntEl.textContent = `${(state.customHairs || []).length}개`;
+
+    const all = mergedHairList().filter(h => h.gender === state.gender);
+    const q = hairSearchQ.trim().toLowerCase();
+    const shown = all.filter(h => {
+      if (hairLenFilter !== '전체' && h.len !== hairLenFilter) return false;
+      if (!q) return true;
+      return `${h.name} ${h.len} ${h.tag} ${h.face}`.toLowerCase().includes(q);
+    });
+
+    grid.innerHTML = shown.map(h => {
+      const act = state.hair === h.name;
+      const photo = h.photoKey ? pbPhotos[h.photoKey] : null;
+      return `<button type="button" class="hair-card${act ? ' active' : ''}" data-hpick="${h.name}">
+        ${photo ? `<div class="hair-card-thumb"><img src="${photo}" alt="${h.name}" /></div>` : ''}
+        <div class="hair-card-top">
+          <span class="hair-name">${h.name}</span>
+          <span class="hair-len-tag">${h.len}</span>
+        </div>
+        <div class="hair-mood">${h.tag} ${h.trend ? `<span class="hair-trend-tag">${h.trend}</span>` : ''}</div>
+        <div class="hair-face">추천: ${h.face}</div>
+      </button>`;
+    }).join('') || `<div class="pb-empty">검색 결과가 없어요. <strong>+ 직접 추가</strong>로 스타일을 등록해 보세요.</div>`;
+
+    grid.querySelectorAll('[data-hpick]').forEach(btn => btn.addEventListener('click', () => {
+      state.hair = btn.dataset.hpick;
+      save();
+      renderStep2Hair();
+      if (typeof renderStep6 === 'function') renderStep6();
+    }));
+
+    if (noteEl) {
+      noteEl.textContent = trendMetaNote
+        ? `외부 헤어 트렌드 연동됨 (${trendMetaNote}) · 기본 38종 + 직접 추가 지원`
+        : `기본 내장 38종 (여성 22 · 남성 16) + 직접 추가 무제한 · ./data/hair_trends.json 자동 연동 대기`;
+    }
+  }
+
+  // Non-blocking hair_trends.json fetch hook (jarvis-luna integration)
+  (function loadHairTrends() {
+    try {
+      fetch('./data/hair_trends.json', { cache: 'no-cache' })
+        .then(r => (r.ok ? r.json() : null))
+        .then(data => {
+          if (!data) return;
+          const items = Array.isArray(data) ? data : (Array.isArray(data.items) ? data.items : []);
+          if (!items.length) return;
+          externalHairTrends = items;
+          trendMetaNote = `${items.length}건 · ${data.updatedAt || '최신'}`;
+          renderStep2Hair();
+        })
+        .catch(() => {});
+    } catch (e) {}
+  })();
+
+
   // v33 Studio: 13294 Fit Heatmap + 13273/13275 Multi-Angle Studio
   const GARMENT_STD = {
     XS:  { chest: 84,  shoulder: 38, waist: 66, sleeve: 56 },
@@ -4666,6 +5025,15 @@ body.mode-wizard #playbook-home {
               <span class="hm-pin" style="left:21%;top:48%;">3</span>
               <span class="hm-pin" style="left:45%;top:57%;">4</span>
             </div>
+            <div style="font-size:11.5px;font-weight:700;color:#6e6d68;margin:12px 0 6px;">3D ↔ Photo 비교 슬라이더</div>
+            <div class="cmp3d-wrap" id="cmp3d-wrap">
+              <div class="cmp3d-layer cmp3d-left"><img src="${manSrc}" alt="3D 마네킹" /></div>
+              <div class="cmp3d-layer cmp3d-right" id="cmp3d-right"><img src="${uploadedOutfitUrl || (showSamples ? media().look : manSrc)}" alt="착용/등록 사진" style="${uploadedOutfitUrl || showSamples ? '' : 'opacity:0.4;filter:grayscale(1);'}" /></div>
+              <span class="cmp3d-badge l">3D</span>
+              <span class="cmp3d-badge r">${uploadedOutfitUrl ? 'Photo' : (showSamples ? 'Sample' : 'Photo 미등록')}</span>
+              <div class="cmp3d-line" id="cmp3d-line"></div>
+              <div class="cmp3d-handle" id="cmp3d-handle" role="slider" aria-label="3D 사진 비교">&lt;&gt;</div>
+            </div>
             <div class="hm-legend">
               <span><i class="hm-leg-dot" style="background:#ef8f6b;"></i>타이트 (&lt;2cm)</span>
               <span><i class="hm-leg-dot" style="background:#e6df89;"></i>딱 맞음 (2~8cm)</span>
@@ -4741,7 +5109,7 @@ body.mode-wizard #playbook-home {
       renderStudioBlock();
     }));
     wrap.querySelectorAll('[data-st-nav]').forEach(b => b.addEventListener('click', () => {
-      go(b.dataset.stNav === 'step2' ? 2 : 6);
+      go(b.dataset.stNav === 'step2' ? 3 : 7);
     }));
     wrap.querySelectorAll('[data-st-sz]').forEach(b => b.addEventListener('click', () => {
       studioSize = b.dataset.stSz;
@@ -4759,6 +5127,29 @@ body.mode-wizard #playbook-home {
       studio3dMode = !studio3dMode;
       renderStudioBlock();
     });
+    const cmpWrap = wrap.querySelector('#cmp3d-wrap');
+    if (cmpWrap) {
+      const rightL = cmpWrap.querySelector('#cmp3d-right');
+      const line = cmpWrap.querySelector('#cmp3d-line');
+      const handle = cmpWrap.querySelector('#cmp3d-handle');
+      let dragging = false;
+      const setPct = (clientX) => {
+        const rect = cmpWrap.getBoundingClientRect();
+        const pct = Math.max(8, Math.min(92, ((clientX - rect.left) / rect.width) * 100));
+        if (rightL) rightL.style.clipPath = `inset(0 0 0 ${pct}%)`;
+        if (line) line.style.left = `${pct}%`;
+        if (handle) handle.style.left = `${pct}%`;
+      };
+      const onDown = (e) => { dragging = true; const x = e.touches ? e.touches[0].clientX : e.clientX; setPct(x); };
+      const onMove = (e) => { if (!dragging) return; const x = e.touches ? e.touches[0].clientX : e.clientX; setPct(x); };
+      const onUp = () => { dragging = false; };
+      cmpWrap.addEventListener('pointerdown', onDown);
+      cmpWrap.addEventListener('pointermove', onMove);
+      window.addEventListener('pointerup', onUp);
+      cmpWrap.addEventListener('touchstart', onDown, { passive: true });
+      cmpWrap.addEventListener('touchmove', onMove, { passive: true });
+      window.addEventListener('touchend', onUp);
+    }
     wrap.querySelectorAll('[data-ma-key]').forEach(tile => tile.addEventListener('click', () => {
       maPendingAngle = tile.dataset.maKey;
       const fi = document.getElementById('ma-angle-file');
@@ -4870,6 +5261,11 @@ body.mode-wizard #playbook-home {
     const panel = document.getElementById('insp-panel');
     if (!bd || !panel) return;
     const match = evalWeatherMatch(item);
+          const photoCnt = pbPhotos[item.id] ? 1 : (item.cat === '옷' && uploadedOutfitUrl ? 1 : 0);
+          const slotMax = item.cat === '옷' ? 6 : (item.cat === '가방' ? 4 : 3);
+          const pbBadgeTxt = !match.ok
+            ? '사이즈 조정'
+            : (photoCnt > 0 ? `${photoCnt}장 매칭` : `사진 없음 · 0/${slotMax}`);
     const thumb = defaultPbThumb(item);
     const accent = (state.tone.undertone || '').includes('쿨') ? '#B86E7D' : '#9E5A47';
     panel.innerHTML = `
@@ -4929,7 +5325,7 @@ body.mode-wizard #playbook-home {
       save();
       bd.classList.remove('open');
       setAppMode('wizard');
-      go(9);
+      go(10);
     });
     document.getElementById('insp-edit')?.addEventListener('click', () => {
       if (item.src === 'starter') return;
@@ -5012,7 +5408,7 @@ body.mode-wizard #playbook-home {
                 ? `<img src="${thumb}" alt="${item.name}" loading="lazy" />`
                 : `<button type="button" class="pb-ph-slot" data-pb-upload="${item.id}"><span class="pb-ph-icon">+</span><span class="pb-ph-txt">사진 등록</span></button>`}
               <button type="button" class="pb-check" data-pb-check="${item.id}" aria-label="선택">${isSel ? '✓' : ''}</button>
-              <span class="pb-status-pill"><span class="pb-dot ${match.ok ? 'ok' : 'warn'}"></span>${match.label}</span>
+              <span class="pb-status-pill"><span class="pb-dot ${match.ok ? (photoCnt > 0 ? 'ok' : '') : 'warn'}" style="${match.ok && !photoCnt ? 'background:#a3a29c;' : ''}"></span>${pbBadgeTxt}</span>
             </div>
             <div class="pb-meta">
               <div class="pb-name">${item.name}</div>
@@ -5053,11 +5449,11 @@ body.mode-wizard #playbook-home {
       const isCool = (state.tone.undertone || '').includes('쿨');
       const beautyKw = isCool ? '쿨톤 · 로즈 핑크' : '웜·뉴트럴 · 브릭';
       const rows = [
-        { k: '피부 호수', v: `${state.tone.shade} ${state.tone.undertone}${shadeCode ? ' · ' + shadeCode : ''}`, step: 3 },
-        { k: '체형·사이즈', v: `${fmtDim(state.bm.height)} · ${bmSize}`, step: 4 },
-        { k: '헤어', v: `${state.gender === 'male' ? '남성' : '여성'} · ${state.hair}`, step: 1 },
-        { k: '오늘 날씨', v: `${w.cityLabel || '조치원'} · ${w.temp}℃`, step: 6 },
-        { k: '뷰티 톤', v: beautyKw, step: 7 }
+        { k: '피부 호수', v: `${state.tone.shade} ${state.tone.undertone}${shadeCode ? ' · ' + shadeCode : ''}`, step: 4 },
+        { k: '체형·사이즈', v: `${fmtDim(state.bm.height)} · ${bmSize}`, step: 5 },
+        { k: '헤어', v: `${state.gender === 'male' ? '남성' : '여성'} · ${state.hair}`, step: 2 },
+        { k: '오늘 날씨', v: `${w.cityLabel || '조치원'} · ${w.temp}℃`, step: 7 },
+        { k: '뷰티 톤', v: beautyKw, step: 8 }
       ];
       houseWrap.innerHTML = rows.map(r =>
         `<button type="button" class="pb-house-row" data-pb-jump="${r.step}">
@@ -5078,7 +5474,7 @@ body.mode-wizard #playbook-home {
   document.getElementById('tab-mode-home')?.addEventListener('click', () => setAppMode('home'));
   document.getElementById('tab-mode-wizard')?.addEventListener('click', () => setAppMode('wizard'));
   document.getElementById('pb-btn-add')?.addEventListener('click', () => openPbAddModal(null));
-  document.getElementById('pb-btn-today')?.addEventListener('click', () => { setAppMode('wizard'); go(6); });
+  document.getElementById('pb-btn-today')?.addEventListener('click', () => { setAppMode('wizard'); go(7); });
     document.getElementById('ma-angle-file')?.addEventListener('change', async (e) => {
     const file = e.target.files?.[0];
     if (!file || !maPendingAngle) return;
@@ -5168,14 +5564,15 @@ body.mode-wizard #playbook-home {
 
   const STEP_META = [
     [1, '남여 선택', '기본 설정'],
-    [2, '얼굴 사진 촬영', '톤 추출'],
-    [3, '베이스 호수 추천', '파우치'],
-    [4, '신체 사이즈 등록', 'XS~XXL'],
-    [5, '마네킹 실사', '체형 비교'],
-    [6, '입을 옷 사진', '오늘 코디'],
-    [7, '화장 스타일 추천', '뷰티 보드'],
-    [8, '악세사리 추천', '착용 맵'],
-    [9, '최종 룩북 포스터', '저장']
+    [2, '헤어 스타일', '38+종·직접추가'],
+    [3, '얼굴 사진 촬영', '톤 추출'],
+    [4, '베이스 호수 추천', 'COLOR FINDER'],
+    [5, '신체 사이즈 등록', 'XS~XXL'],
+    [6, '마네킹 실사', '히트맵·3D비교'],
+    [7, '입을 옷 사진', '오늘 코디'],
+    [8, '화장 스타일 추천', '뷰티 보드'],
+    [9, '악세사리 추천', '착용 맵'],
+    [10, '최종 룩북 포스터', '저장']
   ];
   function openJumpSheet() {
     const bd = document.getElementById('jump-backdrop');
@@ -5199,7 +5596,7 @@ body.mode-wizard #playbook-home {
     document.getElementById('step-counter')?.setAttribute('aria-expanded', 'false');
   }
 
-  document.getElementById('btn-skip-today').addEventListener('click', () => go(6));
+  document.getElementById('btn-skip-today').addEventListener('click', () => go(7));
   document.getElementById('step-counter').addEventListener('click', () => {
     const open = document.getElementById('jump-backdrop').classList.contains('open');
     open ? closeJumpSheet() : openJumpSheet();
@@ -5465,6 +5862,41 @@ body.mode-wizard #playbook-home {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   }
 
+  document.getElementById('s2h-search')?.addEventListener('input', (e) => { hairSearchQ = e.target.value; renderStep2Hair(); });
+  document.getElementById('s2h-btn-add')?.addEventListener('click', () => {
+    const fold = document.getElementById('s2h-add-fold');
+    if (fold) { fold.open = !fold.open; document.getElementById('s2h-new-name')?.focus(); }
+  });
+  document.getElementById('s2h-new-file')?.addEventListener('change', async (e) => {
+    const f = e.target.files?.[0];
+    if (!f) return;
+    pendingNewHairPhoto = await compressImageFile(f, 900, 0.82);
+  });
+  document.getElementById('s2h-add-form')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const name = document.getElementById('s2h-new-name').value.trim();
+    if (!name) return;
+    const len = document.getElementById('s2h-new-len').value || (state.gender === 'male' ? '미디엄' : '미디엄');
+    const tag = document.getElementById('s2h-new-tag').value.trim() || '내 스타일';
+    const face = document.getElementById('s2h-new-face').value.trim() || '전체 얼굴형';
+    const id = 'hair_' + Date.now();
+    let photoKey = null;
+    if (pendingNewHairPhoto) {
+      photoKey = `__hair_${id}__`;
+      pbPhotos[photoKey] = pendingNewHairPhoto;
+      await MSBPhotoDB.put(photoKey, pendingNewHairPhoto);
+      pendingNewHairPhoto = null;
+    }
+    if (!Array.isArray(state.customHairs)) state.customHairs = [];
+    state.customHairs.unshift({ id, gender: state.gender, len, name, tag, face, photoKey });
+    state.hair = name;
+    save();
+    document.getElementById('s2h-add-form').reset();
+    document.getElementById('s2h-add-fold').open = false;
+    renderStep2Hair();
+  });
+
+  renderStep2Hair();
   renderAll();
 })();
 </script>
