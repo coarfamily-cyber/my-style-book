@@ -3051,6 +3051,250 @@ body.mode-wizard #view-cover {
   }
 }
 
+
+/* === v43 Arden 3-Col Fit Studio, 4/10 Face Hero & Inspector Polish === */
+.bf-hero-img-wrap { position: relative; }
+.bf-face-pill {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  background: rgba(17, 17, 17, 0.78);
+  color: #ffffff;
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+  letter-spacing: -0.01em;
+}
+.st-fit-3col {
+  display: grid;
+  grid-template-columns: 224px minmax(0, 1.15fr) 268px;
+  gap: 16px;
+  align-items: start;
+}
+.st-rail {
+  background: #fafaf8;
+  border: 1px solid #e6e5e1;
+  border-radius: 14px;
+  padding: 13px;
+}
+.st-rail-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #111111;
+}
+.st-rail-sub {
+  font-size: 11px;
+  font-weight: 600;
+  color: #6e6d68;
+  font-variant-numeric: tabular-nums;
+}
+.st-outfit-list { display: flex; flex-direction: column; gap: 7px; margin-bottom: 14px; }
+.st-outfit-item {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) auto;
+  gap: 9px;
+  align-items: center;
+  padding: 7px;
+  background: #ffffff;
+  border: 1px solid #e6e5e1;
+  border-radius: 10px;
+}
+.st-outfit-item.primary { border-color: #111111; }
+.st-outfit-thumb {
+  width: 38px;
+  height: 44px;
+  border-radius: 6px;
+  object-fit: cover;
+  background: #f3f2ef;
+  display: block;
+}
+.st-outfit-name {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #111;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.st-outfit-role {
+  font-size: 10.5px;
+  color: #6e6d68;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.st-outfit-sz {
+  font-size: 11px;
+  font-weight: 800;
+  color: #111;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: #f3f2ef;
+  font-variant-numeric: tabular-nums;
+}
+.hm-sizes-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+  margin-bottom: 9px;
+}
+.st-cmp-toggle {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: 1px solid #d4d2cc;
+  background: #ffffff;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #111;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.14s ease;
+}
+.st-cmp-toggle.active {
+  background: #111111;
+  border-color: #111111;
+  color: #ffffff;
+}
+.st-center-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+.st-view-seg {
+  display: inline-flex;
+  background: #f0efe9;
+  padding: 2px;
+  border-radius: 999px;
+  gap: 2px;
+}
+.st-view-seg button {
+  border: none;
+  background: transparent;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #666;
+  cursor: pointer;
+  font-family: inherit;
+}
+.st-view-seg button.active {
+  background: #ffffff;
+  color: #111;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+.fit-scale-bar {
+  position: relative;
+  height: 7px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ef8f6b 0%, #e6df89 48%, #7eb4de 100%);
+  margin: 12px 2px 5px;
+}
+.fit-scale-dot {
+  position: absolute;
+  top: 50%;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #111111;
+  border: 2px solid #ffffff;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+.fit-scale-labels {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  font-size: 10.5px;
+  color: #6e6d68;
+  text-align: center;
+  margin-bottom: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.fit-scale-labels span.cur { color: #111111; font-weight: 800; }
+.hm-pin-diag {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 12px;
+}
+.hm-diag-row {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: start;
+}
+.hm-diag-part { font-size: 12px; font-weight: 700; color: #111; line-height: 1.25; }
+.hm-diag-note { font-size: 11px; color: #6e6d68; line-height: 1.3; margin-top: 1px; }
+.hm-diag-state { font-size: 11px; font-weight: 700; color: #111; white-space: nowrap; }
+.st-size-tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+  border-top: 1px solid #e6e5e1;
+  padding-top: 8px;
+}
+.st-size-tbl th {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #6e6d68;
+  text-align: right;
+  padding: 7px 2px 4px;
+}
+.st-size-tbl th:first-child,
+.st-size-tbl td:first-child { text-align: left; }
+.st-size-tbl td {
+  padding: 4px 2px;
+  text-align: right;
+  border-top: 1px solid #f0efe9;
+  color: #222;
+}
+.st-all-cmp {
+  margin-top: 12px;
+  background: #fafaf8;
+  border: 1px solid #e6e5e1;
+  border-radius: 12px;
+  padding: 11px 13px;
+  overflow-x: auto;
+}
+.st-all-cmp table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+.st-all-cmp th, .st-all-cmp td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #ecebe6;
+  text-align: center;
+  white-space: nowrap;
+}
+.st-all-cmp tr.active-row { background: #ffffff; font-weight: 800; }
+.insp-img-wrap { aspect-ratio: 3 / 4 !important; max-height: none !important; }
+.insp-diff-line {
+  margin: 8px 0 12px;
+  padding: 9px 11px;
+  border-radius: 9px;
+  background: #f3f2ef;
+  font-size: 11.5px;
+  color: #3a3935;
+  line-height: 1.45;
+}
+.insp-diff-line strong { color: #111; font-weight: 700; margin-right: 4px; }
+@media (max-width: 980px) {
+  .st-fit-3col { grid-template-columns: 1fr; }
+}
+
 </style>
 </head>
 <body>
@@ -4025,6 +4269,7 @@ body.mode-wizard #view-cover {
   }
   let state = load();
   let liveWeather = null; // memory-only, GPS never persisted
+  let memFacePreviewUrl = ''; // memory-only, never stored
   let uploadedOutfitUrl = null; // memory-only, never persisted to localStorage
   let adjSource = 'sample'; // 'my' | 'sample'
   let s5CompareMode = 'fit'; // 'fit' | 'base'
@@ -4208,7 +4453,8 @@ body.mode-wizard #view-cover {
           <button type="button" class="btn btn-primary btn-sm" id="bf-hero-jump">COLOR FINDER 바로 보기</button>
         </div>
         <div class="bf-hero-img-wrap">
-          <img src="${BEAUTY_MEDIA.hero || './assets/beauty-finder-hero.webp'}" alt="베이스 브러시 실사" />
+          <img src="${memFacePreviewUrl || BEAUTY_MEDIA.hero || './assets/beauty-finder-hero.webp'}" alt="${memFacePreviewUrl ? '내 얼굴 사진 (미저장)' : '베이스 브러시 실사'}" style="${memFacePreviewUrl ? 'object-position:center 28%;' : ''}" />
+          ${memFacePreviewUrl ? '<span class="bf-face-pill">내 사진 · 미저장</span>' : ''}
         </div>
       </div>`;
       document.getElementById('bf-hero-jump')?.addEventListener('click', () => {
@@ -4352,24 +4598,16 @@ body.mode-wizard #view-cover {
     // v33: Real-time <canvas> arm swatch comparison + collapsible photo reference
     const armWrap = document.getElementById('s3-arm-swatch');
     if (armWrap) {
-      armWrap.innerHTML = `<div class="swatch-arm-card">
-        <div class="swatch-arm-head">
-          <div class="swatch-arm-title">실시간 팔목 발색 비교 (${t.shade} · ${displayCode || t.undertone})</div>
-          <div class="swatch-arm-sub">${getBaseRx().finish} 질감 · 선택 호수 실시간 반영</div>
-        </div>
-        <canvas class="live-arm-cv" id="s3-live-arm-cv"></canvas>
-        <details class="ref-fold">
-          <summary><span>실사 참고 (팔목 발색 사진)</span><span>보기 ▾</span></summary>
-          <div class="ref-fold-body">
-            <div class="swatch-arm-stage">
-              <img class="swatch-arm-img" src="${SHADE_SWATCH_MEDIA}" alt="팔목 발색 비교 19~25호" loading="lazy" />
-              <span class="swatch-arm-tag left">COOL</span>
-              <span class="swatch-arm-tag right">WARM</span>
-            </div>
+      armWrap.innerHTML = `<details class="ref-fold" style="margin-top:10px;">
+        <summary><span>실사 팔목 발색 참고 보기</span><span>보기 ▾</span></summary>
+        <div class="ref-fold-body">
+          <div class="swatch-arm-stage">
+            <img class="swatch-arm-img" src="${SHADE_SWATCH_MEDIA}" alt="팔목 발색 비교 19~25호" loading="lazy" />
+            <span class="swatch-arm-tag left">COOL</span>
+            <span class="swatch-arm-tag right">WARM</span>
           </div>
-        </details>
-      </div>`;
-      drawArmSwatchCanvas(document.getElementById('s3-live-arm-cv'), activeKey);
+        </div>
+      </details>`;
     }
 
     document.getElementById('s3-pouch-cnt').textContent = `${state.pouch.length}개`;
@@ -6029,6 +6267,8 @@ body.mode-wizard #view-cover {
   };
   let studioSize = 'M';
   let studioCustom = null; // { chest, shoulder, waist, sleeve } or null
+  let studioStageMode = 'heatmap';
+  let studioCompareAll = false;
   let studioTab = 'fit'; // 'fit' | 'photos'
   let studio3dMode = true;
   let maPendingAngle = null;
@@ -6100,10 +6340,68 @@ body.mode-wizard #view-cover {
 
     let bodyHtml = '';
     if (studioTab === 'fit') {
+      const recSize = (typeof recSizeLabel === 'function' ? recSizeLabel() : (state.bm && state.bm.recSize) || 'M');
+      const szOrder = ['S', 'M', 'L', 'XL'];
+      const curIdx = Math.max(0, szOrder.indexOf(studioSize));
+      const dotPct = szOrder.includes(studioSize) ? (curIdx * 25 + 12.5) : 50;
+      const outfitRows = [
+        { name: state.outfitName || '메인 아우터/상의', role: '메인 · 착용 중', img: uploadedOutfitUrl || (showSamples ? media().look : manSrc), sz: studioSize, primary: true },
+        { name: (state.pinPicks && state.pinPicks.bag) || '데일리 백', role: '코디 매칭', img: ITEM_MEDIA.bag, sz: 'ONE', primary: false },
+        { name: (state.pinPicks && state.pinPicks.shoes) || '로퍼 슈즈', role: '코디 매칭', img: ITEM_MEDIA.shoes, sz: (state.bm && state.bm.foot) ? `${state.bm.foot}` : '240', primary: false }
+      ];
+      const diagWord = (meta, diff) => {
+        if (meta.label === '타이트') return `여유 ${diff >= 0 ? '+' : ''}${diff}cm · 몸에 붙는 핏`;
+        if (meta.label === '여유 있음') return `여유 +${diff}cm · 넉넉한 실루엣`;
+        return `여유 +${diff}cm · 자연스럽게 맞음`;
+      };
+      const allCmpHtml = studioCompareAll ? `<div class="st-all-cmp">
+        <div style="font-size:11.5px;font-weight:800;color:#111;margin-bottom:6px;">전 사이즈 여유 비교 (cm · 내 체형 기준)</div>
+        <table>
+          <thead><tr><th>사이즈</th><th>가슴 여유</th><th>어깨 여유</th><th>소매 여유</th><th>허리 여유</th></tr></thead>
+          <tbody>
+            ${szOrder.map(sz => {
+              const gd = GARMENT_STD[sz];
+              const rowCls = sz === studioSize ? ' class="active-row"' : '';
+              return `<tr${rowCls}>
+                <td>${sz}${sz === recSize ? ' · 권장' : ''}</td>
+                <td>${(gd.chest - bodyDims.chest) >= 0 ? '+' : ''}${(gd.chest - bodyDims.chest).toFixed(1)}</td>
+                <td>${(gd.shoulder - bodyDims.shoulder) >= 0 ? '+' : ''}${(gd.shoulder - bodyDims.shoulder).toFixed(1)}</td>
+                <td>${(gd.sleeve - bodyDims.sleeve) >= 0 ? '+' : ''}${(gd.sleeve - bodyDims.sleeve).toFixed(1)}</td>
+                <td>${(gd.waist - bodyDims.waist) >= 0 ? '+' : ''}${(gd.waist - bodyDims.waist).toFixed(1)}</td>
+              </tr>`;
+            }).join('')}
+          </tbody>
+        </table>
+      </div>` : '';
+
       bodyHtml = `<div class="st-card">
-        <div class="st-fit-grid">
+        <div class="st-fit-3col">
+          <div class="st-rail">
+            <div class="st-rail-head"><span>코디 구성</span><span class="st-rail-sub">Outfit</span></div>
+            <div class="st-outfit-list">
+              ${outfitRows.map(r => `<div class="st-outfit-item${r.primary ? ' primary' : ''}">
+                <img src="${r.img}" class="st-outfit-thumb" alt="${r.name}" />
+                <div style="min-width:0;">
+                  <div class="st-outfit-name">${r.name}</div>
+                  <div class="st-outfit-role">${r.role}</div>
+                </div>
+                <span class="st-outfit-sz">${r.sz}</span>
+              </div>`).join('')}
+            </div>
+            <div class="st-rail-head" style="margin-bottom:7px;"><span>사이즈 선택</span><span class="st-rail-sub">내 권장: ${recSize}</span></div>
+            <div class="hm-sizes-4">${szOrder.map(sz => `<button type="button" class="hm-sz-btn${studioSize === sz ? ' active' : ''}" data-st-sz="${sz}">${sz}</button>`).join('')}</div>
+            <button type="button" class="st-cmp-toggle${studioCompareAll ? ' active' : ''}" id="st-cmp-all-btn">${studioCompareAll ? '전 사이즈 비교 닫기' : '전 사이즈 비교'}</button>
+          </div>
+
           <div>
-            <div class="hm-stage">
+            <div class="st-center-top">
+              <div style="font-size:11.5px;font-weight:700;color:#6e6d68;">${state.outfitName || '착용 의상'} · Size ${studioSize} 핏 히트맵</div>
+              <div class="st-view-seg">
+                <button type="button" class="${studioStageMode === 'heatmap' ? 'active' : ''}" data-st-stage="heatmap">3D 히트맵</button>
+                <button type="button" class="${studioStageMode === 'slider' ? 'active' : ''}" data-st-stage="slider">3D ↔ 정면</button>
+              </div>
+            </div>
+            ${studioStageMode === 'heatmap' ? `<div class="hm-stage">
               <img class="hm-base-img" src="${manSrc}" alt="3D 마네킹 핏 히트맵" />
               <svg class="hm-svg" viewBox="0 0 100 133" aria-hidden="true">
                 <defs>
@@ -6122,34 +6420,52 @@ body.mode-wizard #view-cover {
               <span class="hm-pin" style="left:69%;top:26%;">2</span>
               <span class="hm-pin" style="left:21%;top:48%;">3</span>
               <span class="hm-pin" style="left:45%;top:57%;">4</span>
-            </div>
-            <div style="font-size:11.5px;font-weight:700;color:#6e6d68;margin:12px 0 6px;">3D ↔ Photo 비교 슬라이더</div>
-            <div class="cmp3d-wrap" id="cmp3d-wrap">
+            </div>` : `<div class="cmp3d-wrap" id="cmp3d-wrap">
               <div class="cmp3d-layer cmp3d-left"><img src="${manSrc}" alt="3D 마네킹" /></div>
               <div class="cmp3d-layer cmp3d-right" id="cmp3d-right"><img src="${uploadedOutfitUrl || (showSamples ? media().look : manSrc)}" alt="착용/등록 사진" style="${uploadedOutfitUrl || showSamples ? '' : 'opacity:0.4;filter:grayscale(1);'}" /></div>
               <span class="cmp3d-badge l">3D</span>
               <span class="cmp3d-badge r">${uploadedOutfitUrl ? 'Photo' : (showSamples ? 'Sample' : 'Photo 미등록')}</span>
               <div class="cmp3d-line" id="cmp3d-line"></div>
               <div class="cmp3d-handle" id="cmp3d-handle" role="slider" aria-label="3D 사진 비교">&lt;&gt;</div>
-            </div>
+            </div>`}
             <div class="hm-legend">
               <span><i class="hm-leg-dot" style="background:#ef8f6b;"></i>타이트 (&lt;2cm)</span>
               <span><i class="hm-leg-dot" style="background:#e6df89;"></i>딱 맞음 (2~8cm)</span>
               <span><i class="hm-leg-dot" style="background:#7eb4de;"></i>여유 있음 (&gt;8cm)</span>
             </div>
           </div>
-          <div>
-            <div style="font-size:12px;font-weight:700;color:#6e6d68;margin-bottom:6px;">의류 사이즈 선택 (XS~XXL)</div>
-            <div class="hm-sizes">${sizesHtml}</div>
-            ${specs.map(s => `<div class="hm-spec-row">
-              <span class="hm-spec-num">${s.n}</span>
-              <span style="font-weight:600;color:#222;">${s.lbl}</span>
-              <span><input type="number" class="hm-spec-input" data-st-dim="${s.key}" value="${s.val}" step="1" /> cm</span>
-              <span class="hm-chip" style="background:${s.meta.color};">${s.diff >= 0 ? '+' : ''}${s.diff} · ${s.meta.label}</span>
-            </div>`).join('')}
+
+          <div class="st-rail">
+            <div class="st-rail-head"><span>모델 핏 진단</span><span class="st-rail-sub">Size ${studioSize}</span></div>
+            <div class="fit-scale-bar"><span class="fit-scale-dot" style="left:${dotPct}%;"></span></div>
+            <div class="fit-scale-labels">
+              ${szOrder.map(sz => `<span class="${sz === studioSize ? 'cur' : ''}">${sz}${sz === recSize ? '·내 사이즈' : ''}</span>`).join('')}
+            </div>
+            <div class="hm-pin-diag">
+              ${specs.map(s => `<div class="hm-diag-row">
+                <span class="hm-spec-num">${s.n}</span>
+                <div>
+                  <div class="hm-diag-part">${s.lbl}</div>
+                  <div class="hm-diag-note">${diagWord(s.meta, s.diff)}</div>
+                </div>
+                <span class="hm-diag-state" style="color:${s.meta.label === '타이트' ? '#b84a2a' : (s.meta.label === '여유 있음' ? '#2c648f' : '#5e5b16')};">${s.meta.label}</span>
+              </div>`).join('')}
+            </div>
+            <table class="st-size-tbl">
+              <thead><tr><th>치수 비교표 (cm)</th><th>의류</th><th>내 치수</th><th>여유</th></tr></thead>
+              <tbody>
+                ${specs.map(s => `<tr>
+                  <td>${s.lbl.split('/')[0]}</td>
+                  <td><input type="number" class="hm-spec-input" data-st-dim="${s.key}" value="${s.val}" step="1" style="width:48px;" /></td>
+                  <td>${bodyDims[s.key]}</td>
+                  <td style="font-weight:700;">${s.diff >= 0 ? '+' : ''}${s.diff}</td>
+                </tr>`).join('')}
+              </tbody>
+            </table>
             <div class="hm-diag">${diagText}</div>
           </div>
         </div>
+        ${allCmpHtml}
       </div>`;
     } else {
       const frontSrc = stRawFrontUrl || uploadedOutfitUrl || (showSamples ? media().look : manSrc);
@@ -6220,6 +6536,14 @@ body.mode-wizard #view-cover {
       studioCustom = null;
       renderStudioBlock();
     }));
+    wrap.querySelectorAll('[data-st-stage]').forEach(b => b.addEventListener('click', () => {
+      studioStageMode = b.dataset.stStage;
+      renderStudioBlock();
+    }));
+    wrap.querySelector('#st-cmp-all-btn')?.addEventListener('click', () => {
+      studioCompareAll = !studioCompareAll;
+      renderStudioBlock();
+    });
     wrap.querySelectorAll('[data-st-dim]').forEach(inp => inp.addEventListener('input', () => {
       const val = Number(inp.value);
       if (!val || val < 20) return;
@@ -6589,17 +6913,18 @@ body.mode-wizard #view-cover {
         <span class="insp-badge" id="insp-badge">${match.ok ? '● 매칭' : '● 주의'} · ${item.color}</span>
       </div>
       <div class="insp-swatches">
-        <div class="insp-sw"><div class="insp-sw-chip" style="background:${item.color};"></div><div class="insp-sw-lbl">아이템 · ${item.color}</div></div>
-        <div class="insp-sw"><div class="insp-sw-chip" style="background:${state.tone.hex};"></div><div class="insp-sw-lbl">내 피부 · ${state.tone.hex}</div></div>
-        <div class="insp-sw"><div class="insp-sw-chip" style="background:${accent};"></div><div class="insp-sw-lbl">포인트 · ${accent}</div></div>
+        <div class="insp-sw"><div class="insp-sw-chip" style="background:${item.color};filter:saturate(0.8) brightness(1.06);"></div><div class="insp-sw-lbl">원본 · ${item.color}</div></div>
+        <div class="insp-sw"><div class="insp-sw-chip" style="background:${item.color};"></div><div class="insp-sw-lbl">보정본 · ${item.color}</div></div>
+        <div class="insp-sw"><div class="insp-sw-chip" style="background:${state.tone.hex};"></div><div class="insp-sw-lbl">기준 · ${state.tone.shade}</div></div>
       </div>
+      <div class="insp-diff-line"><strong>차이 원인</strong>${match.ok ? `내 피부(${state.tone.shade} ${state.tone.undertone}) 기준 대비 채도·명도 밸런스가 안정적이에요.` : `조명 편차로 원본이 다소 옅게 보일 수 있어 기준(${state.tone.shade})에 맞춰 보정했어요.`}</div>
       <div class="qa-checklist">${evaluateItemQA(item, collectPlaybookItems()).checks.map(c =>
         `<div class="qa-row"><span class="qa-lbl">${c.label}</span><span class="qa-state ${c.state}">${c.state === 'ok' ? '✓ ' : (c.state === 'adj' ? '△ ' : '! ')}${c.txt}</span><span class="qa-why">${c.reason}</span></div>`
       ).join('')}</div>
       <div class="insp-actions">
         <button type="button" class="btn btn-primary btn-sm" id="insp-apply-today">오늘 코디에 적용</button>
         <div class="insp-row-actions">
-          <button type="button" class="btn btn-sm" id="insp-hold-orig">길게 눌러 원본</button>
+          <button type="button" class="btn btn-sm" id="insp-hold-orig">길게 눌러 원본 보기</button>
           <button type="button" class="btn btn-sm" id="insp-edit" ${item.src === 'starter' ? 'disabled' : ''}>수정</button>
           <button type="button" class="btn btn-sm" id="insp-del" ${item.src === 'starter' ? 'disabled' : ''}>삭제</button>
         </div>
@@ -6958,7 +7283,9 @@ body.mode-wizard #view-cover {
       const r = Math.max(220/img.width, 220/img.height);
       const dw = img.width*r, dh = img.height*r;
       ctx.drawImage(img, (220-dw)/2, (220-dh)/2, dw, dh);
+      try { memFacePreviewUrl = cv.toDataURL('image/jpeg', 0.85); } catch (e) { memFacePreviewUrl = ''; }
       analyzeCanvasPixels(cv);
+      if (typeof renderStep3 === 'function') renderStep3();
       URL.revokeObjectURL(url);
     };
     img.src = url;
