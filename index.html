@@ -2525,6 +2525,94 @@ body.mode-wizard #playbook-home {
   .hair-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
 }
 
+
+/* v36: Editable House style rules modal & 4-point QA checklist */
+.qa-checklist {
+  border-top: 1px solid #efeee9;
+  border-bottom: 1px solid #efeee9;
+  padding: 6px 0;
+  display: flex;
+  flex-direction: column;
+}
+.qa-row {
+  display: grid;
+  grid-template-columns: 62px 58px 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 0;
+  border-top: 1px solid #f4f3ee;
+  font-size: 11.5px;
+}
+.qa-row:first-child { border-top: none; }
+.qa-lbl { font-weight: 700; color: #111111; }
+.qa-state {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 999px;
+  text-align: center;
+  white-space: nowrap;
+}
+.qa-state.ok { background: #eef5f0; color: #256440; }
+.qa-state.warn { background: #fbf1eb; color: #a14b18; }
+.qa-state.adj { background: #f8f5dc; color: #6e5c0a; }
+.qa-why { color: #4c4b46; font-size: 11px; line-height: 1.35; }
+.hs-rule-grp {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.hs-rule-lbl {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #444;
+}
+.hs-seg {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.hs-seg-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+}
+.hs-opt {
+  border: 1px solid var(--line, #e6e5e1);
+  background: #fafaf8;
+  color: #444;
+  border-radius: 9px;
+  padding: 7px 6px;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+}
+.hs-opt.active {
+  background: #111111;
+  border-color: #111111;
+  color: #ffffff;
+}
+.hs-chk-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 12px;
+  color: #222;
+}
+.hs-chk-row label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.pb-trend-line {
+  font-size: 11px;
+  color: var(--muted, #6e6d68);
+  margin-top: 3px;
+  font-variant-numeric: tabular-nums;
+}
+
 </style>
 </head>
 <body>
@@ -2553,6 +2641,7 @@ body.mode-wizard #playbook-home {
     <div>
       <h1 class="pb-title">내 스타일 플레이북</h1>
       <div class="pb-summary" id="pb-summary">총 0개 아이템 · 0개 카테고리</div>
+      <div class="pb-trend-line" id="pb-trend-line" style="display:none;"></div>
     </div>
     <div class="pb-head-actions">
       <button type="button" class="btn btn-sm" id="pb-btn-add">+ 아이템 등록</button>
@@ -2562,6 +2651,7 @@ body.mode-wizard #playbook-home {
   <div class="pb-toolbar">
     <div class="pb-filters" id="pb-filters"></div>
     <div class="pb-select-meta">
+      <button type="button" class="pb-toggle-btn" id="pb-btn-qa-only" aria-pressed="false">검수 필요만 보기</button>
       <button type="button" class="pb-toggle-btn" id="pb-btn-samples" aria-pressed="false">샘플 미리보기: OFF</button>
       <span class="pb-sel-pill" id="pb-sel-count">0개 선택됨</span>
       <button type="button" class="btn btn-sm" id="pb-btn-clear-sel" style="padding:4px 9px;font-size:11.5px;">선택 해제</button>
@@ -2572,7 +2662,7 @@ body.mode-wizard #playbook-home {
     <aside class="pb-side" aria-label="내 스타일 기준">
       <div class="pb-side-head">
         <div class="pb-side-title">내 스타일 기준</div>
-        <div class="pb-side-en">House style</div>
+        <button type="button" class="btn btn-sm" id="hs-btn-open" style="padding:3px 9px;font-size:11px;">규칙 편집</button>
       </div>
       <div id="pb-house-rows"></div>
     </aside>
@@ -2583,6 +2673,55 @@ body.mode-wizard #playbook-home {
 <!-- 13309 Style Detail Inspector -->
 <div class="insp-backdrop" id="insp-backdrop" role="dialog" aria-modal="true" aria-label="아이템 상세">
   <div class="insp-panel" id="insp-panel"></div>
+</div>
+
+<!-- Editable House Style Rules Modal (v36) -->
+<div class="pb-modal-bg" id="hs-modal" role="dialog" aria-modal="true" aria-label="House style 규칙 편집">
+  <div class="pb-modal-card">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <strong style="font-size:15px;">House style 규칙 편집</strong>
+      <button type="button" class="btn btn-sm" id="hs-btn-close" style="padding:4px 10px;">닫기</button>
+    </div>
+    <div class="hs-rule-grp">
+      <div class="hs-rule-lbl">선호 핏 (허용 여유 cm 자동 연동)</div>
+      <div class="hs-seg" id="hs-fit-seg">
+        <button type="button" class="hs-opt" data-hs-fit="슬림">슬림</button>
+        <button type="button" class="hs-opt" data-hs-fit="스탠다드">스탠다드</button>
+        <button type="button" class="hs-opt" data-hs-fit="오버핏">오버핏</button>
+      </div>
+    </div>
+    <div class="hs-rule-grp">
+      <div class="hs-rule-lbl">피할 소재 / 날씨 제한</div>
+      <div class="hs-chk-row">
+        <label><input type="checkbox" data-hs-mat="스웨이드" /> 스웨이드(비·눈)</label>
+        <label><input type="checkbox" data-hs-mat="린넨" /> 린넨(혹한)</label>
+        <label><input type="checkbox" data-hs-mat="실크" /> 실크(강수 시)</label>
+      </div>
+    </div>
+    <div class="hs-rule-grp">
+      <div class="hs-rule-lbl">컬러 하모니 엄격도</div>
+      <div class="hs-seg-2" id="hs-color-seg">
+        <button type="button" class="hs-opt" data-hs-col="기본">기본</button>
+        <button type="button" class="hs-opt" data-hs-col="엄격">엄격</button>
+      </div>
+    </div>
+    <div class="hs-rule-grp">
+      <div class="hs-rule-lbl">TPO 기본 기준</div>
+      <select class="select" id="hs-tpo-sel">
+        <option value="데일리">데일리</option>
+        <option value="오피스">오피스</option>
+        <option value="포멀">포멀</option>
+        <option value="주말 캐주얼">주말 캐주얼</option>
+      </select>
+    </div>
+    <label style="display:flex;align-items:center;gap:8px;font-size:12px;color:#222;cursor:pointer;">
+      <input type="checkbox" id="hs-dup-chk" /> 동일 카테고리·유사 색 중복 경고
+    </label>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:4px;">
+      <button type="button" class="btn btn-sm" id="hs-btn-reset">규칙 초기화</button>
+      <button type="button" class="btn btn-primary btn-sm" id="hs-btn-save">저장 · 전체 재검수</button>
+    </div>
+  </div>
 </div>
 
 <!-- Add / Edit Item Modal -->
@@ -3361,6 +3500,7 @@ body.mode-wizard #playbook-home {
     step: 1,
     setupDone: false,
     customHairs: [],
+    houseRules: { prefFit: '스탠다드', avoidMaterials: ['스웨이드', '린넨', '실크'], colorStrict: '기본', warnDup: true, defaultTpo: '데일리' },
     gender: 'female',
     hair: '단발 보브',
     tone: { shade: '21호', undertone: '뉴트럴', hex: '#E5C6B1' },
@@ -5026,7 +5166,41 @@ body.mode-wizard #playbook-home {
     ).join('');
     lenWrap.querySelectorAll('[data-hlen]').forEach(b => b.addEventListener('click', () => {
       hairLenFilter = b.dataset.hlen;
-      renderStep2Hair();
+      document.getElementById('pb-btn-qa-only')?.addEventListener('click', (e) => {
+    pbQaOnly = !pbQaOnly;
+    e.currentTarget.classList.toggle('on', pbQaOnly);
+    e.currentTarget.setAttribute('aria-pressed', pbQaOnly ? 'true' : 'false');
+    e.currentTarget.textContent = pbQaOnly ? '검수 필요만 보기: ON' : '검수 필요만 보기';
+    renderPlaybookHome();
+  });
+  document.getElementById('hs-btn-open')?.addEventListener('click', openHouseRulesModal);
+  document.getElementById('hs-btn-close')?.addEventListener('click', () => document.getElementById('hs-modal')?.classList.remove('open'));
+  document.querySelectorAll('#hs-fit-seg [data-hs-fit]').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('#hs-fit-seg [data-hs-fit]').forEach(x => x.classList.toggle('active', x === b));
+  }));
+  document.querySelectorAll('#hs-color-seg [data-hs-col]').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('#hs-color-seg [data-hs-col]').forEach(x => x.classList.toggle('active', x === b));
+  }));
+  document.getElementById('hs-btn-reset')?.addEventListener('click', () => {
+    state.houseRules = DEFAULT_HOUSE_RULES();
+    save();
+    openHouseRulesModal();
+    syncAllVisuals();
+  });
+  document.getElementById('hs-btn-save')?.addEventListener('click', () => {
+    const prefFit = document.querySelector('#hs-fit-seg .hs-opt.active')?.dataset.hsFit || '스탠다드';
+    const colorStrict = document.querySelector('#hs-color-seg .hs-opt.active')?.dataset.hsCol || '기본';
+    const avoidMaterials = Array.from(document.querySelectorAll('[data-hs-mat]:checked')).map(c => c.dataset.hsMat);
+    const defaultTpo = document.getElementById('hs-tpo-sel')?.value || '데일리';
+    const warnDup = !!document.getElementById('hs-dup-chk')?.checked;
+    state.houseRules = { prefFit, avoidMaterials, colorStrict, warnDup, defaultTpo };
+    state.tpo = defaultTpo;
+    save();
+    document.getElementById('hs-modal')?.classList.remove('open');
+    syncAllVisuals();
+  });
+
+  renderStep2Hair();
     }));
 
     if (newLenSel) {
@@ -5134,9 +5308,10 @@ body.mode-wizard #playbook-home {
   let maPendingAngle = null;
 
   function fitColor(diff) {
-    // diff = garment - body (cm)
-    if (diff < 2) return { color: '#ef8f6b', label: '타이트' };
-    if (diff <= 8) return { color: '#e6df89', label: '딱 맞음' };
+    const r = (typeof getRules === 'function') ? getRules() : { prefFit: '스탠다드' };
+    const [lo, hi] = (typeof fitRangeForRule === 'function') ? fitRangeForRule(r.prefFit) : [2, 8];
+    if (diff < lo) return { color: '#ef8f6b', label: '타이트' };
+    if (diff <= hi) return { color: '#e6df89', label: '딱 맞음' };
     return { color: '#7eb4de', label: '여유 있음' };
   }
 
@@ -5355,6 +5530,148 @@ body.mode-wizard #playbook-home {
   }
 
 
+  // v36: Editable House style rules & 4-point automated QA engine
+  const DEFAULT_HOUSE_RULES = () => ({
+    prefFit: '스탠다드',
+    avoidMaterials: ['스웨이드', '린넨', '실크'],
+    colorStrict: '기본',
+    warnDup: true,
+    defaultTpo: '데일리'
+  });
+  let pbQaOnly = false;
+  let externalStyleTrend = null;
+
+  function getRules() {
+    if (!state.houseRules) state.houseRules = DEFAULT_HOUSE_RULES();
+    return state.houseRules;
+  }
+
+  function hexToRgbObj(hex) {
+    const h = String(hex || '#888888').replace('#', '');
+    if (h.length !== 6) return { r: 136, g: 136, b: 136 };
+    return {
+      r: parseInt(h.slice(0, 2), 16) || 0,
+      g: parseInt(h.slice(2, 4), 16) || 0,
+      b: parseInt(h.slice(4, 6), 16) || 0
+    };
+  }
+  function rgbDist(h1, h2) {
+    const a = hexToRgbObj(h1), b = hexToRgbObj(h2);
+    return Math.sqrt((a.r - b.r) ** 2 + (a.g - b.g) ** 2 + (a.b - b.b) ** 2);
+  }
+  function fitRangeForRule(pref) {
+    if (pref === '슬림') return [0, 5];
+    if (pref === '오버핏') return [6, 14];
+    return [2, 8];
+  }
+
+  function evaluateItemQA(item, allItems) {
+    const r = getRules();
+    const w = getWeather();
+    const checks = [];
+
+    // 1. 컬러 조화
+    const isCool = (state.tone.undertone || '').includes('쿨');
+    const c = hexToRgbObj(item.color);
+    const warmth = c.r - c.b;
+    const clashStrict = r.colorStrict === '엄격' && ((isCool && warmth > 55) || (!isCool && warmth < -45));
+    const clashBase = item.status === '주의' && item.cat === '화장품';
+    if (clashBase) {
+      checks.push({ label: '컬러 조화', state: 'warn', txt: '주의', reason: '피부톤 불일치로 표시된 화장품이에요.' });
+    } else if (clashStrict) {
+      checks.push({ label: '컬러 조화', state: 'warn', txt: '주의', reason: `엄격 기준: ${state.tone.undertone}과 대비가 큰 색감.` });
+    } else {
+      checks.push({ label: '컬러 조화', state: 'ok', txt: '통과', reason: `${state.tone.shade} ${state.tone.undertone}과 무난히 조화돼요.` });
+    }
+
+    // 2. 핏 여유 (cm)
+    const [minEase, maxEase] = fitRangeForRule(r.prefFit);
+    if (item.cat === '옷' && typeof currentGarmentDims === 'function') {
+      const g = currentGarmentDims();
+      const bodyChest = Number((state.bm && state.bm.chest) || 84);
+      const ease = +(g.chest - bodyChest).toFixed(1);
+      if (ease < minEase) {
+        checks.push({ label: '핏 여유', state: 'adj', txt: '조정', reason: `${r.prefFit} 기준 여유 부족(${ease >= 0 ? '+' : ''}${ease}cm).` });
+      } else if (ease > maxEase + 6) {
+        checks.push({ label: '핏 여유', state: 'adj', txt: '조정', reason: `${r.prefFit} 기준 여유 과다(+${ease}cm).` });
+      } else {
+        checks.push({ label: '핏 여유', state: 'ok', txt: '통과', reason: `${r.prefFit} 적정 범위(+${ease}cm).` });
+      }
+    } else {
+      checks.push({ label: '핏 여유', state: 'ok', txt: '통과', reason: '사이즈 제한 없는 소품/뷰티 품목.' });
+    }
+
+    // 3. 날씨·소재 적합
+    const matTxt = `${item.name} ${item.material || ''}`;
+    const avoid = r.avoidMaterials || [];
+    if (avoid.includes('스웨이드') && w.precip >= 40 && /스웨이드/.test(matTxt)) {
+      checks.push({ label: '날씨·소재', state: 'warn', txt: '주의', reason: `강수 ${w.precip}% — 스웨이드 오염 위험.` });
+    } else if (avoid.includes('린넨') && w.temp <= 6 && /린넨/.test(matTxt)) {
+      checks.push({ label: '날씨·소재', state: 'warn', txt: '주의', reason: `기온 ${w.temp}℃ — 린넨 소재 보온 부족.` });
+    } else if (avoid.includes('실크') && w.precip >= 40 && /실크/.test(matTxt)) {
+      checks.push({ label: '날씨·소재', state: 'warn', txt: '주의', reason: `강수 ${w.precip}% — 실크 물얼룩 주의.` });
+    } else {
+      checks.push({ label: '날씨·소재', state: 'ok', txt: '통과', reason: `오늘 날씨(${w.temp}℃ · 강수 ${w.precip}%) 적합.` });
+    }
+
+    // 4. 중복/보유 여부
+    if (r.warnDup && Array.isArray(allItems)) {
+      const dup = allItems.find(o => o.id !== item.id && o.cat === item.cat && rgbDist(o.color, item.color) < 38);
+      if (dup) {
+        checks.push({ label: '중복 검사', state: 'warn', txt: '주의', reason: `유사 색 ${item.cat} 보유 중 (${dup.name}).` });
+      } else {
+        checks.push({ label: '중복 검사', state: 'ok', txt: '통과', reason: '동일 카테고리·유사 색 중복 없음.' });
+      }
+    } else {
+      checks.push({ label: '중복 검사', state: 'ok', txt: '통과', reason: '중복 경고 규칙 OFF.' });
+    }
+
+    const score = checks.filter(c => c.state === 'ok').length;
+    const hasWarn = checks.some(c => c.state === 'warn');
+    const hasAdj = checks.some(c => c.state === 'adj');
+    const status = hasAdj ? '사이즈 조정' : (hasWarn ? '주의' : `통과 · ${score}/4`);
+    return { score, passed: score === 4, hasWarn, hasAdj, status, checks };
+  }
+
+  function openHouseRulesModal() {
+    const r = getRules();
+    document.querySelectorAll('#hs-fit-seg [data-hs-fit]').forEach(b => {
+      b.classList.toggle('active', b.dataset.hsFit === r.prefFit);
+    });
+    document.querySelectorAll('#hs-color-seg [data-hs-col]').forEach(b => {
+      b.classList.toggle('active', b.dataset.hsCol === r.colorStrict);
+    });
+    document.querySelectorAll('[data-hs-mat]').forEach(cb => {
+      cb.checked = (r.avoidMaterials || []).includes(cb.dataset.hsMat);
+    });
+    const tpoSel = document.getElementById('hs-tpo-sel');
+    if (tpoSel) tpoSel.value = r.defaultTpo || '데일리';
+    const dupChk = document.getElementById('hs-dup-chk');
+    if (dupChk) dupChk.checked = r.warnDup !== false;
+    document.getElementById('hs-modal')?.classList.add('open');
+  }
+
+  // Non-blocking ./data/style_trends.json fetch hook (jarvis-luna v3.2)
+  (function loadStyleTrends() {
+    try {
+      fetch('./data/style_trends.json', { cache: 'no-cache' })
+        .then(r => (r.ok ? r.json() : null))
+        .then(data => {
+          if (!data) return;
+          externalStyleTrend = data;
+          const el = document.getElementById('pb-trend-line');
+          if (el) {
+            const dt = data.updatedAt || '';
+            const kw = Array.isArray(data.keywords) ? ` · ${data.keywords.slice(0, 3).join(', ')}` : '';
+            el.textContent = `최신 트렌드 반영됨${dt ? ' · ' + dt : ''}${kw}`;
+            el.style.display = '';
+          }
+        })
+        .catch(() => {});
+    } catch (e) {}
+  })();
+
+
   // v32: Two-mode Playbook Home state & rendering
   let appMode = state.setupDone ? 'home' : 'wizard';
   let pbCatFilter = '전체';
@@ -5460,9 +5777,8 @@ body.mode-wizard #playbook-home {
     const match = evalWeatherMatch(item);
           const photoCnt = pbPhotos[item.id] ? 1 : (item.cat === '옷' && uploadedOutfitUrl ? 1 : 0);
           const slotMax = item.cat === '옷' ? 6 : (item.cat === '가방' ? 4 : 3);
-          const pbBadgeTxt = !match.ok
-            ? '사이즈 조정'
-            : (photoCnt > 0 ? `${photoCnt}장 매칭` : `사진 없음 · 0/${slotMax}`);
+          const qa = qaMap[item.id] || { passed: true, hasWarn: false, hasAdj: false, status: '통과 · 4/4' };
+          const pbBadgeTxt = !qa.passed ? qa.status : (photoCnt > 0 ? `${qa.status} · ${photoCnt}장` : `${qa.status}`);
     const thumb = defaultPbThumb(item);
     const accent = (state.tone.undertone || '').includes('쿨') ? '#B86E7D' : '#9E5A47';
     panel.innerHTML = `
@@ -5482,7 +5798,9 @@ body.mode-wizard #playbook-home {
         <div class="insp-sw"><div class="insp-sw-chip" style="background:${state.tone.hex};"></div><div class="insp-sw-lbl">내 피부 · ${state.tone.hex}</div></div>
         <div class="insp-sw"><div class="insp-sw-chip" style="background:${accent};"></div><div class="insp-sw-lbl">포인트 · ${accent}</div></div>
       </div>
-      <div class="insp-why-box">${match.why}</div>
+      <div class="qa-checklist">${evaluateItemQA(item, collectPlaybookItems()).checks.map(c =>
+        `<div class="qa-row"><span class="qa-lbl">${c.label}</span><span class="qa-state ${c.state}">${c.state === 'ok' ? '✓ ' : (c.state === 'adj' ? '△ ' : '! ')}${c.txt}</span><span class="qa-why">${c.reason}</span></div>`
+      ).join('')}</div>
       <div class="insp-actions">
         <button type="button" class="btn btn-primary btn-sm" id="insp-apply-today">오늘 코디에 적용</button>
         <div class="insp-row-actions">
@@ -5586,7 +5904,13 @@ body.mode-wizard #playbook-home {
       });
     }
 
-    const shown = pbCatFilter === '전체' ? items : items.filter(i => i.cat === pbCatFilter);
+    const qaMap = {};
+    items.forEach(it => { qaMap[it.id] = evaluateItemQA(it, items); });
+    const shown = items.filter(i => {
+      if (pbCatFilter !== '전체' && i.cat !== pbCatFilter) return false;
+      if (pbQaOnly && qaMap[i.id].passed) return false;
+      return true;
+    });
     const selEl = document.getElementById('pb-sel-count');
     if (selEl) selEl.textContent = `${pbSelected.size}개 선택됨`;
 
@@ -5605,7 +5929,7 @@ body.mode-wizard #playbook-home {
                 ? `<img src="${thumb}" alt="${item.name}" loading="lazy" />`
                 : `<button type="button" class="pb-ph-slot" data-pb-upload="${item.id}"><span class="pb-ph-icon">+</span><span class="pb-ph-txt">사진 등록</span></button>`}
               <button type="button" class="pb-check" data-pb-check="${item.id}" aria-label="선택">${isSel ? '✓' : ''}</button>
-              <span class="pb-status-pill"><span class="pb-dot ${match.ok ? (photoCnt > 0 ? 'ok' : '') : 'warn'}" style="${match.ok && !photoCnt ? 'background:#a3a29c;' : ''}"></span>${pbBadgeTxt}</span>
+              <span class="pb-status-pill"><span class="pb-dot ${qa.passed ? 'ok' : 'warn'}"></span>${pbBadgeTxt}</span>
             </div>
             <div class="pb-meta">
               <div class="pb-name">${item.name}</div>
@@ -5650,7 +5974,8 @@ body.mode-wizard #playbook-home {
         { k: '체형·사이즈', v: `${fmtDim(state.bm.height)} · ${bmSize}`, step: 5 },
         { k: '헤어', v: `${currentHairThumb() ? `<img class="pb-hair-mini" src="${currentHairThumb()}" alt="" />` : ''}${state.gender === 'male' ? '남성' : '여성'} · ${state.hair}`, step: 2 },
         { k: '오늘 날씨', v: `${w.cityLabel || '조치원'} · ${w.temp}℃`, step: 7 },
-        { k: '뷰티 톤', v: beautyKw, step: 8 }
+        { k: '뷰티 톤', v: beautyKw, step: 8 },
+        { k: '선호 핏', v: `${getRules().prefFit} · ${getRules().colorStrict}`, step: 6 }
       ];
       houseWrap.innerHTML = rows.map(r =>
         `<button type="button" class="pb-house-row" data-pb-jump="${r.step}">
