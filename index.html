@@ -2905,6 +2905,152 @@ body.mode-wizard #playbook-home {
   .mb3-name { font-size: 11px; }
 }
 
+
+/* === v42 Editorial Main Cover (#view-cover) === */
+body.mode-cover .dot-nav,
+body.mode-cover .wizard-main,
+body.mode-cover .wiz-footer,
+body.mode-cover .progress-track,
+body.mode-cover #step-counter,
+body.mode-cover #btn-skip-today,
+body.mode-cover #playbook-home {
+  display: none !important;
+}
+body.mode-home #view-cover,
+body.mode-wizard #view-cover {
+  display: none !important;
+}
+#view-cover {
+  min-height: calc(100vh - 58px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 24px 40px;
+  background: var(--bg, #f6f6f3);
+}
+.cover-spread {
+  width: 100%;
+  max-width: 1060px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 52px;
+  align-items: center;
+}
+.cover-media-frame {
+  width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #e9e8e3;
+  box-shadow: 0 24px 60px rgba(17, 17, 17, 0.12);
+  aspect-ratio: 912 / 1088;
+  max-height: 78vh;
+  margin: 0 auto;
+}
+.cover-media-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 35%;
+}
+.cover-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 18px;
+  padding: 8px 4px;
+}
+.cover-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #6b6a65;
+}
+.cover-title {
+  margin: 0;
+  font-family: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif;
+  font-size: clamp(40px, 5.2vw, 64px);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  color: #111111;
+}
+.cover-sub {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #55544f;
+  max-width: 340px;
+}
+.cover-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+.cover-btn-primary {
+  appearance: none;
+  border: 1px solid #111111;
+  background: #111111;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  padding: 13px 28px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.14s ease, opacity 0.14s ease;
+}
+.cover-btn-primary:hover { opacity: 0.9; transform: translateY(-1px); }
+.cover-btn-outline {
+  appearance: none;
+  border: 1px solid #c9c7c1;
+  background: #ffffff;
+  color: #111111;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  padding: 13px 24px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+.cover-btn-outline:hover { border-color: #111111; background: #fbfbfa; }
+@media (max-width: 820px) {
+  #view-cover {
+    min-height: calc(100vh - 54px);
+    padding: 18px 18px 32px;
+    align-items: flex-start;
+  }
+  .cover-spread {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    max-width: 480px;
+  }
+  .cover-media-frame {
+    max-height: 58vh;
+    border-radius: 16px;
+  }
+  .cover-copy {
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding: 0 4px;
+  }
+  .cover-actions {
+    justify-content: center;
+    width: 100%;
+  }
+  .cover-btn-primary,
+  .cover-btn-outline {
+    padding: 12px 22px;
+    font-size: 13.5px;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -2917,6 +3063,7 @@ body.mode-wizard #playbook-home {
     </button>
     <div class="top-right">
       <div class="mode-switch" id="mode-switch" role="tablist" aria-label="화면 전환">
+        <button type="button" class="mode-tab" data-mode="cover" id="tab-mode-cover">커버</button>
         <button type="button" class="mode-tab" data-mode="home" id="tab-mode-home">플레이북 홈</button>
         <button type="button" class="mode-tab" data-mode="wizard" id="tab-mode-wizard">기초 등록 (1~10)</button>
       </div>
@@ -2927,6 +3074,23 @@ body.mode-wizard #playbook-home {
   </div>
   <div class="progress-track"><div class="progress-fill" id="progress-fill" style="width:11.1%;"></div></div>
 </header>
+
+<section id="view-cover" aria-label="My style book. 메인 커버">
+  <div class="cover-spread">
+    <div class="cover-media-frame">
+      <img src="./assets/main-cover.webp" class="cover-media-img" alt="My style book. 메인 커버" />
+    </div>
+    <div class="cover-copy">
+      <span class="cover-eyebrow">Personal Style Archive</span>
+      <h1 class="cover-title">My style book.</h1>
+      <p class="cover-sub">내 피부톤, 체형, 헤어, 옷장을 하나의 에디토리얼 플레이북으로.</p>
+      <div class="cover-actions">
+        <button type="button" class="cover-btn-primary" id="cover-btn-start">시작하기</button>
+        <button type="button" class="cover-btn-outline" id="cover-btn-playbook">내 플레이북 보기</button>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="playbook-home" aria-label="내 스타일 플레이북">
   <div class="pb-head">
@@ -6390,12 +6554,15 @@ body.mode-wizard #playbook-home {
   }
 
   function setAppMode(nextMode) {
-    appMode = nextMode === 'home' ? 'home' : 'wizard';
+    appMode = (nextMode === 'cover' || nextMode === 'home') ? nextMode : 'wizard';
+    document.body.classList.toggle('mode-cover', appMode === 'cover');
     document.body.classList.toggle('mode-home', appMode === 'home');
     document.body.classList.toggle('mode-wizard', appMode === 'wizard');
+    document.getElementById('tab-mode-cover')?.classList.toggle('active', appMode === 'cover');
     document.getElementById('tab-mode-home')?.classList.toggle('active', appMode === 'home');
     document.getElementById('tab-mode-wizard')?.classList.toggle('active', appMode === 'wizard');
     if (appMode === 'home') renderPlaybookHome();
+    if (appMode === 'cover' || appMode === 'home') window.scrollTo({ top: 0, behavior: 'auto' });
   }
 
   function openInspector(item) {
@@ -6622,6 +6789,9 @@ body.mode-wizard #playbook-home {
   }
 
   // Wire v32 Playbook Home controls
+  document.getElementById('tab-mode-cover')?.addEventListener('click', () => setAppMode('cover'));
+  document.getElementById('cover-btn-start')?.addEventListener('click', () => { setAppMode('wizard'); go(1); });
+  document.getElementById('cover-btn-playbook')?.addEventListener('click', () => setAppMode('home'));
   document.getElementById('tab-mode-home')?.addEventListener('click', () => setAppMode('home'));
   document.getElementById('tab-mode-wizard')?.addEventListener('click', () => setAppMode('wizard'));
   document.getElementById('pb-btn-add')?.addEventListener('click', () => openPbAddModal(null));
@@ -6709,8 +6879,7 @@ body.mode-wizard #playbook-home {
 
   // Bind global controls
   document.getElementById('btn-home').addEventListener('click', () => {
-    if (state.setupDone) setAppMode('home');
-    else go(1);
+    if (typeof setAppMode === 'function') setAppMode('cover');
   });
 
   const STEP_META = [
@@ -7051,7 +7220,7 @@ body.mode-wizard #playbook-home {
   renderAll();
 })();
 </script>
-<script>if(typeof setAppMode==='function') setAppMode(state.setupDone ? 'home' : 'wizard');
+<script>if(typeof setAppMode==='function') setAppMode('cover');
   MSBPhotoDB.getAll().then((stored) => {
     if (!stored) return;
     Object.entries(stored).forEach(([k, v]) => {
