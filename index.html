@@ -3605,7 +3605,9 @@ body.mode-wizard #playbook-home {
     eyeCool: './assets/eye-cool-espresso.webp',
     hero: './assets/beauty-finder-hero.webp',
     blushWarm: './assets/blush-warm-peach.webp',
-    blushCool: './assets/blush-cool-pink.webp'
+    blushCool: './assets/blush-cool-pink.webp',
+    lipWarm: './assets/lip-warm-brick.webp',
+    lipCool: './assets/lip-cool-rose.webp'
   };
   const ITEM_MEDIA = {
     neck: './assets/item-necklace-gold.webp',
@@ -5452,7 +5454,7 @@ body.mode-wizard #playbook-home {
     const isCool = pal.isCool;
     const eyeSrc = isCool ? (BEAUTY_MEDIA.eyeCool || BEAUTY_MEDIA.eye) : BEAUTY_MEDIA.eye;
     const blushSrc = isCool ? BEAUTY_MEDIA.blushCool : BEAUTY_MEDIA.blushWarm;
-    const lipSrc = isCool ? BEAUTY_MEDIA.lipCool : BEAUTY_MEDIA.lipWarm;
+    const lipSrc = isCool ? (BEAUTY_MEDIA.lipCool || LIP_MEDIA.cool) : (BEAUTY_MEDIA.lipWarm || LIP_MEDIA.warm);
     const panels = [
       { cat: '아이라인', src: eyeSrc, name: pal.eye.name, hex: pal.eye.hex },
       { cat: '볼터치', src: blushSrc, name: pal.blush.name, hex: pal.blush.hex },
