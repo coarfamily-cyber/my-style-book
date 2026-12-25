@@ -1,4 +1,4 @@
-const CACHE_NAME = 'coar-family-studio-v13';
+const CACHE_NAME = 'coar-family-studio-v14';
 const APP_SHELL = [
   './',
   './index.html',
