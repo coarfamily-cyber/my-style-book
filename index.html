@@ -2402,6 +2402,129 @@ body.mode-wizard #playbook-home {
   .hair-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 }
 
+
+/* v35: Visual-first 3:4 studio mannequin hair cards (replacing text-heavy 13413 layout) */
+.hair-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.hair-card {
+  background: #ffffff;
+  border: 1px solid var(--line, #e6e5e1);
+  border-radius: 14px;
+  padding: 0;
+  overflow: hidden;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  font-family: inherit;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+.hair-card:hover {
+  border-color: #b7b5ae;
+  box-shadow: 0 6px 18px rgba(17, 17, 17, 0.05);
+}
+.hair-card.active {
+  border: 2px solid #111111;
+  box-shadow: 0 6px 18px rgba(17, 17, 17, 0.08);
+}
+.hair-photo-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background: var(--surface, #f3f2ef);
+  overflow: hidden;
+}
+.hair-photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+}
+.hair-sel-dot {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #111111;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+}
+.hair-ref-pill {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(17, 17, 17, 0.08);
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #444;
+}
+.hair-cap {
+  padding: 9px 10px 10px;
+}
+.hair-cap-name {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink, #111111);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.hair-cap-sub {
+  font-size: 10.5px;
+  color: var(--muted, #6e6d68);
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.hair-more-fold {
+  margin-top: 14px;
+  border: 1px solid var(--line, #e6e5e1);
+  border-radius: 14px;
+  background: #fafaf8;
+  padding: 2px 12px 12px;
+}
+.hair-more-fold summary {
+  list-style: none;
+  padding: 11px 2px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #333;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hair-more-fold summary::-webkit-details-marker { display: none; }
+.pb-hair-mini {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 18%;
+  border: 1px solid rgba(17, 17, 17, 0.12);
+  vertical-align: middle;
+  margin-right: 5px;
+}
+@media (max-width: 720px) {
+  .hair-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+}
+
 </style>
 </head>
 <body>
@@ -4758,7 +4881,7 @@ body.mode-wizard #playbook-home {
       { lbl: '시계', src: findUserPhoto(['시계'])?.src || (showSamples ? ITEM_MEDIA.wrist : null), col: '#C8C8CC' },
       { lbl: '쥬얼리', src: findUserPhoto(['쥬얼리'])?.src || (showSamples ? ITEM_MEDIA.neck : null), col: '#C8A66A' },
       { lbl: '신발', src: findUserPhoto(['신발'])?.src || (showSamples ? ITEM_MEDIA.shoes : null), col: '#222222' },
-      { lbl: '립', src: showSamples ? (pal.isCool ? BEAUTY_MEDIA.lipCool : BEAUTY_MEDIA.lipWarm) : null, col: pal.lip.hex }
+      { lbl: '헤어', src: currentHairThumb(), col: '#EAE6DE' }
     ];
     host.innerHTML = `<div class="s9-collage">${tiles.map(t =>
       `<div class="s9-col-tile" style="background:${t.col};">
@@ -4770,6 +4893,50 @@ body.mode-wizard #playbook-home {
 
 
   // v34: Extended 38-style Hair Catalog (22 female + 16 male) + Custom Add + ./data/hair_trends.json hook
+  const HAIR_MEDIA = {
+    '숏컷': './assets/hair-f-short.webp',
+    '태슬컷': './assets/hair-f-tassel.webp',
+    '칼단발 보브': './assets/hair-f-bob.webp',
+    'C컬 단발': './assets/hair-f-cbob.webp',
+    '허쉬 단발': './assets/hair-f-hushbob.webp',
+    '보니펌': './assets/hair-f-bonnie.webp',
+    '레이어드 미디엄': './assets/hair-f-layered-mid.webp',
+    '빌드펌': './assets/hair-f-build.webp',
+    '중단발 C컬': './assets/hair-f-mid-c.webp',
+    'S컬 미디엄 웨이브': './assets/hair-f-mid-s.webp',
+    '젤리펌(히피)': './assets/hair-f-jelly.webp',
+    '중단발 허쉬컷': './assets/hair-f-mid-hush.webp',
+    '롱 스트레이트': './assets/hair-f-long-straight.webp',
+    '레이어드 롱': './assets/hair-f-long-layered.webp',
+    '엘리자벳펌': './assets/hair-f-elizabeth.webp',
+    '글램 웨이브': './assets/hair-f-glam.webp',
+    '로우 번': './assets/hair-f-lowbun.webp',
+    '로우 포니테일': './assets/hair-f-ponytail.webp',
+    '크롭컷': './assets/hair-m-crop.webp',
+    '아이비리그컷': './assets/hair-m-ivy.webp',
+    '포마드': './assets/hair-m-pomade.webp',
+    '댄디컷': './assets/hair-m-dandy.webp',
+    '가르마펌': './assets/hair-m-part.webp',
+    '리프컷': './assets/hair-m-leaf.webp'
+  };
+  const HAIR_REF_MEDIA = {
+    '애즈펌': './assets/hair-m-part.webp',
+    '가일컷': './assets/hair-m-ivy.webp',
+    '쉐도우펌': './assets/hair-m-dandy.webp',
+    '스핀스왈로펌': './assets/hair-m-crop.webp',
+    '울프컷': './assets/hair-m-leaf.webp',
+    '세미 리프펌': './assets/hair-m-leaf.webp',
+    '슬릭백': './assets/hair-m-pomade.webp',
+    '사이드 뱅 롱': './assets/hair-f-long-layered.webp',
+    '슬릭 롱': './assets/hair-f-long-straight.webp',
+    '하이 포니테일': './assets/hair-f-ponytail.webp',
+    '반묶음': './assets/hair-f-long-layered.webp'
+  };
+  function currentHairThumb() {
+    const custom = (state.customHairs || []).find(c => c.name === state.hair);
+    if (custom && custom.photoKey && pbPhotos[custom.photoKey]) return pbPhotos[custom.photoKey];
+    return HAIR_MEDIA[state.hair] || HAIR_REF_MEDIA[state.hair] || null;
+  }
   const HAIR_CATS_F = ['전체', '숏·단발', '미디엄', '롱', '묶음·업'];
   const HAIR_CATS_M = ['전체', '숏', '미디엄', '장발·펌'];
   const BUILTIN_HAIRS = [
@@ -4869,37 +5036,67 @@ body.mode-wizard #playbook-home {
 
     const all = mergedHairList().filter(h => h.gender === state.gender);
     const q = hairSearchQ.trim().toLowerCase();
-    const shown = all.filter(h => {
+    const filtered = all.filter(h => {
       if (hairLenFilter !== '전체' && h.len !== hairLenFilter) return false;
       if (!q) return true;
       return `${h.name} ${h.len} ${h.tag} ${h.face}`.toLowerCase().includes(q);
     });
 
-    grid.innerHTML = shown.map(h => {
-      const act = state.hair === h.name;
-      const photo = h.photoKey ? pbPhotos[h.photoKey] : null;
-      return `<button type="button" class="hair-card${act ? ' active' : ''}" data-hpick="${h.name}">
-        ${photo ? `<div class="hair-card-thumb"><img src="${photo}" alt="${h.name}" /></div>` : ''}
-        <div class="hair-card-top">
-          <span class="hair-name">${h.name}</span>
-          <span class="hair-len-tag">${h.len}</span>
-        </div>
-        <div class="hair-mood">${h.tag} ${h.trend ? `<span class="hair-trend-tag">${h.trend}</span>` : ''}</div>
-        <div class="hair-face">추천: ${h.face}</div>
-      </button>`;
-    }).join('') || `<div class="pb-empty">검색 결과가 없어요. <strong>+ 직접 추가</strong>로 스타일을 등록해 보세요.</div>`;
+    const primary = [];
+    const variants = [];
+    filtered.forEach(h => {
+      const hasOwnImg = !!(h.photoKey && pbPhotos[h.photoKey]) || !!HAIR_MEDIA[h.name];
+      if (hasOwnImg || q) primary.push(h);
+      else variants.push(h);
+    });
 
-    grid.querySelectorAll('[data-hpick]').forEach(btn => btn.addEventListener('click', () => {
+    const cardHtml = (h, isRef = false) => {
+      const act = state.hair === h.name;
+      const ownSrc = (h.photoKey && pbPhotos[h.photoKey]) || HAIR_MEDIA[h.name] || null;
+      const refSrc = !ownSrc ? (HAIR_REF_MEDIA[h.name] || null) : null;
+      const imgSrc = ownSrc || refSrc;
+      return `<button type="button" class="hair-card${act ? ' active' : ''}" data-hpick="${h.name}">
+        <div class="hair-photo-box">
+          ${imgSrc
+            ? `<img src="${imgSrc}" alt="${h.name}" loading="lazy" />`
+            : `<div class="pb-ph-slot" style="cursor:pointer;"><span class="pb-ph-icon">+</span><span class="pb-ph-txt">내 사진 등록</span></div>`}
+          ${act ? `<span class="hair-sel-dot">✓</span>` : ''}
+          ${(isRef || (!ownSrc && refSrc)) ? `<span class="hair-ref-pill">참고 컷</span>` : ''}
+        </div>
+        <div class="hair-cap">
+          <div class="hair-cap-name">${h.name}</div>
+          <div class="hair-cap-sub">${h.len} · ${h.face}</div>
+        </div>
+      </button>`;
+    };
+
+    const existingFold = document.getElementById('s2h-more-fold');
+    if (existingFold) existingFold.remove();
+
+    grid.innerHTML = primary.map(h => cardHtml(h, false)).join('') || `<div class="pb-empty">검색 결과가 없어요. <strong>+ 직접 추가</strong>로 스타일을 등록해 보세요.</div>`;
+
+    if (variants.length && !q) {
+      const fold = document.createElement('details');
+      fold.className = 'hair-more-fold';
+      fold.id = 's2h-more-fold';
+      fold.innerHTML = `<summary><span>더 많은 변형 스타일 보기 (${variants.length}종)</span><span style="color:#6e6d68;">펼치기 ▾</span></summary>
+        <div class="hair-grid">${variants.map(h => cardHtml(h, true)).join('')}</div>`;
+      grid.parentNode.insertBefore(fold, noteEl);
+    }
+
+    document.querySelectorAll('[data-hpick]').forEach(btn => btn.addEventListener('click', () => {
       state.hair = btn.dataset.hpick;
       save();
       renderStep2Hair();
       if (typeof renderStep6 === 'function') renderStep6();
+      if (typeof renderPlaybookHome === 'function' && appMode === 'home') renderPlaybookHome();
     }));
 
     if (noteEl) {
+      const imgCount = state.gender === 'male' ? 6 : 18;
       noteEl.textContent = trendMetaNote
-        ? `외부 헤어 트렌드 연동됨 (${trendMetaNote}) · 기본 38종 + 직접 추가 지원`
-        : `기본 내장 38종 (여성 22 · 남성 16) + 직접 추가 무제한 · ./data/hair_trends.json 자동 연동 대기`;
+        ? `외부 트렌드 연동됨 (${trendMetaNote}) · 대표 실사 ${imgCount}종 + 변형 스타일`
+        : `대표 실사 마네킹 ${imgCount}종 · 전체 38종 + 직접 추가 무제한`;
     }
   }
 
@@ -5451,7 +5648,7 @@ body.mode-wizard #playbook-home {
       const rows = [
         { k: '피부 호수', v: `${state.tone.shade} ${state.tone.undertone}${shadeCode ? ' · ' + shadeCode : ''}`, step: 4 },
         { k: '체형·사이즈', v: `${fmtDim(state.bm.height)} · ${bmSize}`, step: 5 },
-        { k: '헤어', v: `${state.gender === 'male' ? '남성' : '여성'} · ${state.hair}`, step: 2 },
+        { k: '헤어', v: `${currentHairThumb() ? `<img class="pb-hair-mini" src="${currentHairThumb()}" alt="" />` : ''}${state.gender === 'male' ? '남성' : '여성'} · ${state.hair}`, step: 2 },
         { k: '오늘 날씨', v: `${w.cityLabel || '조치원'} · ${w.temp}℃`, step: 7 },
         { k: '뷰티 톤', v: beautyKw, step: 8 }
       ];
