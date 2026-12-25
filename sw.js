@@ -1,4 +1,4 @@
-const CACHE_NAME = 'my-style-book-v31';
+const CACHE_NAME = 'my-style-book-v33';
 const APP_SHELL = [
   './',
   './index.html',
@@ -24,6 +24,7 @@ const APP_SHELL = [
   './assets/item-shoes-loafer.webp',
   './assets/wear-look-f.webp',
   './assets/wear-look-m.webp',
+  './assets/shade-arm-swatch.webp',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png'
