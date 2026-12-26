@@ -5422,6 +5422,190 @@ body.mode-cover .topbar-subbar {
     z-index:2;
   }
   #s6-studio-host .v60-tint-svg path{transition:fill .22s ease,fill-opacity .22s ease;}
+
+  /* === v84: Visual saved-closet card grid (13403/13405 style) + boosted garment tint === */
+  #s6-studio-host .v83-mono-base{
+    filter:grayscale(1) brightness(1.07) contrast(1.06) !important;
+  }
+  #s6-studio-host .v60-tint-svg{
+    mix-blend-mode:multiply;
+    filter:saturate(1.22);
+    z-index:2;
+  }
+  .v84-wardrobe-drawer{
+    margin-top:6px;
+    padding:10px;
+    border:1px solid #e6e2da;
+    border-radius:12px;
+    background:#faf9f6;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+  }
+  .v84-filter-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:4px;
+  }
+  .v84-filter-pill{
+    border:1px solid #ded9cf;
+    background:#fff;
+    color:#5d574e;
+    border-radius:999px;
+    padding:3px 9px;
+    font-size:10.5px;
+    font-weight:700;
+    cursor:pointer;
+    transition:all .15s ease;
+  }
+  .v84-filter-pill.on{
+    background:#1b1a17;
+    border-color:#1b1a17;
+    color:#fff;
+  }
+  .v84-card-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:7px;
+  }
+  .v84-item-card{
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    padding:5px;
+    border:1px solid #e6e2da;
+    border-radius:10px;
+    background:#fff;
+    text-align:left;
+    cursor:pointer;
+    transition:border-color .15s ease, box-shadow .15s ease, transform .12s ease;
+  }
+  .v84-item-card:hover{
+    border-color:#c8c1b4;
+    transform:translateY(-1px);
+  }
+  .v84-item-card.on{
+    border-color:#1b1a17;
+    box-shadow:0 0 0 1px #1b1a17;
+  }
+  .v84-card-thumb{
+    position:relative;
+    width:100%;
+    aspect-ratio:1/1;
+    border-radius:7px;
+    background:#f5f3ef;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    margin-bottom:5px;
+  }
+  .v84-card-thumb img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+  }
+  .v84-card-thumb svg{
+    width:68%;
+    height:68%;
+    display:block;
+  }
+  .v84-check-badge{
+    position:absolute;
+    top:5px;
+    right:5px;
+    width:16px;
+    height:16px;
+    border-radius:4px;
+    border:1px solid rgba(27,26,23,.22);
+    background:rgba(255,255,255,.92);
+    color:transparent;
+    font-size:10px;
+    font-weight:900;
+    line-height:1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:3;
+    pointer-events:none;
+  }
+  .v84-item-card.on .v84-check-badge,
+  .v64-shoe-opt.on .v84-check-badge,
+  .v73-acc-btn.on .v84-check-badge{
+    background:#1b1a17;
+    border-color:#1b1a17;
+    color:#fff;
+  }
+  .v84-card-title{
+    font-size:10.5px;
+    font-weight:700;
+    color:#1b1a17;
+    line-height:1.25;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .v84-card-sub{
+    font-size:9px;
+    color:#787166;
+    line-height:1.25;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    margin-top:1px;
+  }
+  .v84-add-details{
+    border:1px dashed #d8d2c7;
+    border-radius:9px;
+    background:#fff;
+    padding:6px 8px;
+  }
+  .v84-add-details > summary{
+    font-size:10.5px;
+    font-weight:700;
+    color:#5d574e;
+    cursor:pointer;
+    list-style:none;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+  .v84-add-details > summary::-webkit-details-marker{display:none;}
+  .v84-add-details[open] > summary{margin-bottom:7px;}
+  /* Upgrade right-column shoe & accessory cards to crisp 13403/13405 style */
+  .v64-shoe-opt{
+    position:relative;
+    border:1px solid #e6e2da !important;
+    border-radius:9px !important;
+    background:#fff !important;
+    padding:5px !important;
+  }
+  .v64-shoe-opt.on{
+    border-color:#1b1a17 !important;
+    box-shadow:0 0 0 1px #1b1a17;
+    background:#fff !important;
+    color:#1b1a17 !important;
+  }
+  .v73-acc-btn{
+    position:relative;
+    border:1px solid #e6e2da !important;
+    border-radius:9px !important;
+    background:#fff !important;
+    color:#1b1a17 !important;
+    padding:5px !important;
+  }
+  .v73-acc-btn.on{
+    border-color:#1b1a17 !important;
+    box-shadow:0 0 0 1px #1b1a17;
+    background:#fff !important;
+    color:#1b1a17 !important;
+  }
+  .v73-acc-btn.on span{
+    color:#1b1a17 !important;
+    font-weight:800 !important;
+  }
+
 </style>
 </head>
 <body>
@@ -9271,6 +9455,30 @@ body.mode-cover .topbar-subbar {
     return out;
   }
 
+  // === v84: Starter saved closet items merged with user IndexedDB items ===
+  const V84_STARTER_CLOSET = [
+    { id: 'st_o1', name: 'Lune 레더 재킷',       hex: '#EAE6DE', slot: 'outer',  design: '크롭·레더 재킷' },
+    { id: 'st_o2', name: '엘리너 울 카멜 코트',   hex: '#B89778', slot: 'outer',  design: '롱코트·트렌치' },
+    { id: 'st_o3', name: '메이브 버건디 코트',   hex: '#6E2231', slot: 'outer',  design: '오버핏·하프코트' },
+    { id: 'st_o4', name: '존 더블 블랙 코트',     hex: '#1C1C1E', slot: 'outer',  design: '롱코트·트렌치' },
+    { id: 'st_t1', name: '리브드 터틀넥',         hex: '#2E3A4E', slot: 'top',    design: '터틀넥' },
+    { id: 'st_t2', name: '캐시미어 아이보리 니트', hex: '#F0ECE3', slot: 'top',    design: '라운드 니트' },
+    { id: 'st_t3', name: '올리브 울 가디건',      hex: '#596348', slot: 'top',    design: '가디건' },
+    { id: 'st_b1', name: '레더 펜슬 스커트',     hex: '#1C1C1E', slot: 'bottom', design: '펜슬·미디 스커트' },
+    { id: 'st_b2', name: '딥 인디고 데님 팬츠',   hex: '#3D5570', slot: 'bottom', design: '데님 팬츠' },
+    { id: 'st_b3', name: '차콜 와이드 슬랙스',    hex: '#3B3E44', slot: 'bottom', design: '와이드 슬랙스' }
+  ];
+  function v84GetClosetItems() {
+    const userSaved = v53GetSavedItems();
+    const out = userSaved.map(it => ({ ...it, isUser: true }));
+    const seen = new Set(out.map(it => (it.name || '').trim() + '|' + (it.hex || '').toUpperCase()));
+    V84_STARTER_CLOSET.forEach(it => {
+      const k = it.name.trim() + '|' + it.hex.toUpperCase();
+      if (!seen.has(k)) { seen.add(k); out.push({ ...it, photoKey: null, isUser: false }); }
+    });
+    return out;
+  }
+
   function v53BuildLeftRailHTML(curSize, rec) {
     const slotDefs = [
       { key: 'outer',  role: '아우터' },
@@ -9288,27 +9496,40 @@ body.mode-cover .topbar-subbar {
         const isOpen = v53State.openSlot === key;
         const cachedUrl = sl.photoKey ? v53ImgCache[sl.photoKey] : null;
         const thumbHTML = cachedUrl ? `<img src="${cachedUrl}" alt="${sl.name}">` : v53MiniSvg(key, sl.hex, (sl.name || '') + ' ' + (sl.design || ''));
-        const drawerHTML = !isOpen ? '' : `<div class="v53-drawer">
-          <div class="v53-drawer-h"><span>${role} 컬러 선택</span><button type="button" style="border:0;background:none;font-size:11px;font-weight:700;color:#625c53;cursor:pointer;" data-v53-close="1">닫기</button></div>
-          <div class="v54-drawer-h" style="font-size:10.5px;font-weight:800;color:#514b42;"><span>디자인 · 실루엣 태그</span></div>
-          <div class="v54-dtag-row">
-            ${V54_DESIGNS[key].map(dg => `<button type="button" class="v54-dtag${(sl.design || V54_DESIGNS[key][0]) === dg ? ' on' : ''}" data-v54-design="${key}" data-design="${dg}">${dg}</button>`).join('')}
+        const activeFilter = (v53State.closetFilter && v53State.openSlot === key) ? v53State.closetFilter : key;
+        const closetAll = v84GetClosetItems();
+        const filteredCloset = activeFilter === 'all' ? closetAll : closetAll.filter(it => it.slot === activeFilter);
+        const slotNameMap = { outer: '아우터', top: '상의', bottom: '하의' };
+        const drawerHTML = !isOpen ? '' : `<div class="v84-wardrobe-drawer">
+          <div class="v53-drawer-h"><span>내 옷장 · ${role} (${filteredCloset.length})</span><button type="button" style="border:0;background:none;font-size:11px;font-weight:700;color:#625c53;cursor:pointer;" data-v53-close="1">닫기</button></div>
+          <div class="v84-filter-row">
+            ${[['all','전체'],['outer','아우터'],['top','상의'],['bottom','하의']].map(([fk, fl]) => `<button type="button" class="v84-filter-pill${activeFilter === fk ? ' on' : ''}" data-v84-filter="${fk}">${fl}</button>`).join('')}
           </div>
-          <label class="v53-upload-btn" style="margin:2px 0 0;">+ 옷 사진에서 색상 추출<input type="file" accept="image/*" style="display:none;" data-v53-upload="${key}"></label>
-          ${savedAll.length ? `<div class="v53-drawer-h" style="margin-top:2px;"><span>내 북 옷장 (${savedAll.length})</span></div>
-            <div class="v53-saved-row">
-              ${savedAll.map(it => {
-                const u = v53ImgCache[it.photoKey];
-                return `<button type="button" class="v53-saved-chip" data-v53-pick-saved="${key}" data-key="${it.photoKey}" data-hex="${it.hex}" data-name="${it.name}">
-                  ${u ? `<img src="${u}" alt="${it.name}">` : `<div style="width:44px;height:44px;border-radius:5px;background:${it.hex};"></div>`}
-                  <small>${it.name}</small>
-                </button>`;
-              }).join('')}
-            </div>` : `<div style="font-size:11px;color:#787166;">사진을 올리면 스티커 없이 대표 #HEX 색상만 마네킹에 자연스럽게 입혀요.</div>`}
-          <div class="v53-drawer-h" style="margin-top:2px;"><span>기본 코디 프리셋</span></div>
-          <div class="v53-preset-grid">
-            ${V53_PRESETS[key].map(p => `<button type="button" class="v53-preset" data-v53-preset="${key}" data-hex="${p.hex}" data-name="${p.name}"><i style="background:${p.hex};"></i><span>${p.name}</span></button>`).join('')}
+          <div class="v84-card-grid">
+            ${filteredCloset.map(it => {
+              const u = it.photoKey ? v53ImgCache[it.photoKey] : null;
+              const targetSlot = it.slot || key;
+              const curSl = v53State.slots[targetSlot] || {};
+              const isEquipped = (curSl.name === it.name && (curSl.hex || '').toUpperCase() === (it.hex || '').toUpperCase()) || (it.photoKey && curSl.photoKey === it.photoKey);
+              const cnameItem = typeof colorName === 'function' ? colorName(it.hex) : it.hex;
+              const thumb = u ? `<img src="${u}" alt="${it.name}">` : v53MiniSvg(targetSlot, it.hex, (it.name || '') + ' ' + (it.design || ''));
+              return `<button type="button" class="v84-item-card${isEquipped ? ' on' : ''}" data-v53-pick-saved="${targetSlot}" data-key="${it.photoKey || ''}" data-hex="${it.hex}" data-name="${it.name}" data-design="${it.design || ''}" title="${it.name}">
+                <span class="v84-check-badge">✓</span>
+                <div class="v84-card-thumb">${thumb}</div>
+                <div class="v84-card-title">${it.name}</div>
+                <div class="v84-card-sub">${slotNameMap[targetSlot] || role} · ${cnameItem}</div>
+              </button>`;
+            }).join('')}
           </div>
+          <details class="v84-add-details">
+            <summary><span>새 옷 등록 / 색상 수정</span><span style="font-size:10px;color:#8a8275;">실루엣 · 사진 추출</span></summary>
+            <div style="display:flex;flex-direction:column;gap:7px;">
+              <div class="v54-dtag-row">
+                ${V54_DESIGNS[key].map(dg => `<button type="button" class="v54-dtag${(sl.design || V54_DESIGNS[key][0]) === dg ? ' on' : ''}" data-v54-design="${key}" data-design="${dg}">${dg}</button>`).join('')}
+              </div>
+              <label class="v53-upload-btn" style="margin:0;">+ 옷 사진에서 색상 추출<input type="file" accept="image/*" style="display:none;" data-v53-upload="${key}"></label>
+            </div>
+          </details>
         </div>`;
         return `<button type="button" class="v53-slot-btn${isOpen ? ' open' : ''}" data-v53-toggle="${key}">
             <div class="v53-thumb">${thumbHTML}</div>
@@ -9334,6 +9555,7 @@ body.mode-cover .topbar-subbar {
     host.querySelectorAll('[data-v53-toggle]').forEach(btn => btn.addEventListener('click', () => {
       const k = btn.dataset.v53Toggle;
       v53State.openSlot = (v53State.openSlot === k) ? null : k;
+      v53State.closetFilter = v53State.openSlot || null;
       if (v53State.openSlot) {
         const saved = v53GetSavedItems();
         let anyNew = false;
@@ -9369,14 +9591,23 @@ body.mode-cover .topbar-subbar {
       v53SyncColorsAndSave();
       renderColorStyleStudio();
     }));
+    host.querySelectorAll('[data-v84-filter]').forEach(btn => btn.addEventListener('click', (ev) => {
+      ev.stopPropagation();
+      v53State.closetFilter = btn.dataset.v84Filter || 'all';
+      renderColorStyleStudio();
+    }));
     host.querySelectorAll('[data-v53-pick-saved]').forEach(btn => btn.addEventListener('click', async () => {
       const k = btn.dataset.v53PickSaved;
-      const pk = btn.dataset.key;
+      const pk = btn.dataset.key || null;
+      if (typeof v58State !== 'undefined') v58State.tintActive = true;
       v53State.slots[k].name = btn.dataset.name || '내 옷걸이';
       v53State.slots[k].hex = btn.dataset.hex || '#8B8568';
-      v53State.slots[k].photoKey = pk;
+      if (btn.dataset.design) v53State.slots[k].design = btn.dataset.design;
+      v53State.slots[k].photoKey = pk || null;
       v53State.openSlot = null;
-      await v53LoadPhoto(pk);
+      v53State.closetFilter = null;
+      if (pk) await v53LoadPhoto(pk);
+      if (typeof v82AutoSelectMannequinFromSlots === 'function') v82AutoSelectMannequinFromSlots();
       csState.mode = 'color';
       v53SyncColorsAndSave();
       renderColorStyleStudio();
@@ -10145,10 +10376,10 @@ body.mode-cover .topbar-subbar {
     if (h.length !== 6) return 0.52;
     const r = parseInt(h.slice(0,2), 16), g = parseInt(h.slice(2,4), 16), b = parseInt(h.slice(4,6), 16);
     const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
-    if (lum < 0.25) return 0.72; // Obsidian / Black / Deep Navy
-    if (lum < 0.55) return 0.62; // Navy / Burgundy / Brown / Charcoal / Denim
-    if (lum < 0.80) return 0.50; // Beige / Camel / Sage / Olive
-    return 0.34;                 // Cream / Ivory / White
+    if (lum < 0.25) return 0.82; // Obsidian / Black / Deep Navy
+    if (lum < 0.55) return 0.74; // Navy / Burgundy / Brown / Charcoal / Denim
+    if (lum < 0.80) return 0.58; // Beige / Camel / Sage / Olive
+    return 0.36;                 // Cream / Ivory / White
   }
 
   function v60BuildTintOverlay(presetObj, cols) {
@@ -10160,7 +10391,7 @@ body.mode-cover .topbar-subbar {
     if (tp.outer && cols.outer) layers.push(`<path d="${tp.outer}" fill="${cols.outer}" fill-opacity="${v83TintOpacity(cols.outer)}"/>`);
     if (!layers.length) return '';
     return `<svg class="v60-tint-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-      <defs><filter id="v83-feather" x="-6%" y="-6%" width="112%" height="112%"><feGaussianBlur stdDeviation="0.85"/></filter></defs>
+      <defs><filter id="v83-feather" x="-6%" y="-6%" width="112%" height="112%"><feGaussianBlur stdDeviation="0.65"/></filter></defs>
       <g filter="url(#v83-feather)">${layers.join('')}</g>
     </svg>`;
   }
@@ -10312,6 +10543,7 @@ body.mode-cover .topbar-subbar {
         ${V73_ACCS.map(a => {
           const on = sel.includes(a.id);
           return `<button type="button" class="v73-acc-btn${on ? ' on' : ''}" data-v73-acc="${a.id}" aria-pressed="${on ? 'true' : 'false'}" title="${a.name}">
+            <span class="v84-check-badge">✓</span>
             <img src="${sm[a.srcKey] || ''}" alt="${a.name}" />
             <span>${a.short}</span>
           </button>`;
@@ -10615,6 +10847,7 @@ body.mode-cover .topbar-subbar {
           ${V64_SHOE_ORDER.map(sid => {
             const sh = V64_SHOES[sid];
             return `<button type="button" class="v64-shoe-opt${sid===curShoe.id?' on':''}" data-v64-shoe="${sid}">
+              <span class="v84-check-badge">✓</span>
               <img src="${STUDIO_MEDIA[sh.srcKey]}" alt="${sh.name}">
               <span>${sh.name}</span>
             </button>`;

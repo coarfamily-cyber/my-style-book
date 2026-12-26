@@ -1,4 +1,4 @@
-const CACHE_NAME = 'my-style-book-v83';
+const CACHE_NAME = 'my-style-book-v84';
 const APP_SHELL = [
   './',
   './index.html',
