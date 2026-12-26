@@ -3792,6 +3792,234 @@ body.mode-cover .topbar-subbar {
   .c3-title { font-size: 18px; }
 }
 
+
+/* === v49 3-Column Color & Style Preview Studio (SVG Silhouette + Live Dye + Room cm) === */
+.cs-card {
+  margin-top: 16px;
+  background: #ffffff;
+  border: 1px solid #e6e5e1;
+  border-radius: 18px;
+  padding: 18px;
+}
+.cs-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.cs-title { font-size: 15px; font-weight: 800; color: #111; letter-spacing: -0.02em; }
+.cs-sub { font-size: 11.5px; color: #6e6d68; margin-top: 2px; }
+.cs-grid {
+  display: grid;
+  grid-template-columns: 236px minmax(0, 1.12fr) 264px;
+  gap: 16px;
+  align-items: start;
+}
+.cs-rail {
+  background: #fafaf8;
+  border: 1px solid #e6e5e1;
+  border-radius: 14px;
+  padding: 13px;
+}
+.cs-rail-h {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 8px;
+}
+.cs-rail-h span:last-child { font-size: 10.5px; font-weight: 600; color: #6e6d68; font-variant-numeric: tabular-nums; }
+.cs-grp-lbl {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #6e6d68;
+  margin: 10px 0 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.cs-color-dot {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  vertical-align: middle;
+}
+.cs-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.cs-chip {
+  appearance: none;
+  border: 1px solid #dfddd7;
+  background: #ffffff;
+  color: #333;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 9px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.14s ease;
+}
+.cs-chip.active {
+  background: #111111;
+  border-color: #111111;
+  color: #ffffff;
+}
+.cs-swap-btn {
+  width: 100%;
+  margin-top: 11px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #cfcdc6;
+  background: #ffffff;
+  color: #111;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+}
+.cs-swap-btn:hover { border-color: #111; }
+.cs-sz-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+  margin-top: 4px;
+}
+.cs-stage {
+  position: relative;
+  border-radius: 16px;
+  background: radial-gradient(circle at 50% 28%, #faf9f6 0%, #efeee9 100%);
+  border: 1px solid #e6e5e1;
+  padding: 16px 12px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 410px;
+}
+.cs-svg-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 280 / 380;
+}
+.cs-svg-wrap svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.cs-pin {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1.5px solid #ffffff;
+  background: #111111;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22);
+  font-family: inherit;
+  transition: transform 0.14s ease, background 0.14s ease;
+}
+.cs-pin.active {
+  transform: translate(-50%, -50%) scale(1.22);
+  background: #b84a2a;
+}
+.cs-stage-bar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  color: #6e6d68;
+  margin-top: 8px;
+}
+.cs-diag-row {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: start;
+  padding: 7px 6px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: background 0.14s ease;
+}
+.cs-diag-row:hover, .cs-diag-row.active {
+  background: #efeee9;
+}
+.cs-diag-row .num {
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: #111;
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+.cs-diag-row.active .num { background: #b84a2a; }
+.cs-diag-t { font-size: 12px; font-weight: 700; color: #111; line-height: 1.25; }
+.cs-diag-d { font-size: 10.5px; color: #6e6d68; margin-top: 1px; font-variant-numeric: tabular-nums; }
+.cs-diag-s { font-size: 10.5px; font-weight: 800; white-space: nowrap; }
+.cs-mini-tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+  margin-top: 10px;
+  font-variant-numeric: tabular-nums;
+  border-top: 1px solid #e6e5e1;
+}
+.cs-mini-tbl th {
+  text-align: right;
+  font-size: 10px;
+  font-weight: 600;
+  color: #6e6d68;
+  padding: 6px 2px 4px;
+}
+.cs-mini-tbl th:first-child, .cs-mini-tbl td:first-child { text-align: left; }
+.cs-mini-tbl td {
+  text-align: right;
+  padding: 4px 2px;
+  border-top: 1px solid #efeee9;
+  color: #222;
+}
+.cs-mini-inp {
+  width: 44px;
+  text-align: right;
+  border: 1px solid #dfddd7;
+  border-radius: 5px;
+  padding: 2px 4px;
+  font-size: 10.5px;
+  font-variant-numeric: tabular-nums;
+  background: #fff;
+  font-family: inherit;
+}
+.cs-jump-btn {
+  margin-top: 12px;
+  width: 100%;
+}
+@media (max-width: 980px) {
+  .cs-grid { grid-template-columns: 1fr; }
+  .cs-stage { min-height: 340px; }
+}
+
 </style>
 </head>
 <body>
@@ -4122,6 +4350,7 @@ body.mode-cover .topbar-subbar {
         <div id="s6-swatches"></div>
         <div style="font-size:12px;font-weight:700;color:#666;margin-top:14px;">내 옷장 빠른 선택</div>
         <div class="closet-chips" id="s6-closet-chips"></div>
+        <button type="button" class="btn btn-sm cs-jump-btn" id="btn-s6-open-cs">색상·스타일 미리보기 (9단계) →</button>
       </div>
     </div>
   </section>
@@ -4379,6 +4608,7 @@ body.mode-cover .topbar-subbar {
     </details>
 
     <div class="demo-disclaimer">실제 AI 착장 실사 합성은 추후 서버 연동 시 추가됩니다.</div>
+      <div id="cs-studio-host"></div>
       <div id="s9-flatlay-grid-wrap"></div>
     <div class="daily-cal-card" id="daily-cal-card">
       <div class="daily-cal-head">
@@ -5717,6 +5947,7 @@ body.mode-cover .topbar-subbar {
       bindLipToggle(s9Lip);
     }
     if (typeof renderStep9Collage === 'function') renderStep9Collage();
+    if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
     if (typeof renderFlatlayGrid === 'function') renderFlatlayGrid();
     if (typeof renderDailyCalendarCard === 'function') renderDailyCalendarCard();
     const isCool = state.tone.undertone.includes('쿨');
@@ -6905,6 +7136,216 @@ body.mode-cover .topbar-subbar {
       ).join('');
     }
   }
+  
+  // === v49 3-Column Color & Style Preview Studio (Minimal SVG + Live 3-Color + Room cm) ===
+  let csState = {
+    outer: 'jacket',   // 'jacket' | 'coat' | 'none'
+    top: 'knit',       // 'knit' | 'shirt'
+    bottom: 'pants',   // 'pants' | 'skirt'
+    swap: 0,
+    size: 'M',
+    showPins: true,
+    activePin: 1,
+    custom: null
+  };
+  const CS_STD = {
+    S:  { chest: 92,  shoulder: 40, sleeve: 59, length: 64 },
+    M:  { chest: 98,  shoulder: 42, sleeve: 61, length: 67 },
+    L:  { chest: 104, shoulder: 44, sleeve: 63, length: 70 },
+    XL: { chest: 112, shoulder: 47, sleeve: 65, length: 73 }
+  };
+  function csAssignedColors() {
+    const base = (state.outfitColors && state.outfitColors.length >= 3)
+      ? state.outfitColors.slice(0, 3)
+      : ['#EAE6DE', '#2E3A4E', '#1C1C1E'];
+    const s = csState.swap % 3;
+    const rot = [base[s], base[(s + 1) % 3], base[(s + 2) % 3]];
+    return { outer: rot[0], top: rot[1], bottom: rot[2] };
+  }
+  function csBuildSvg(cols) {
+    const isMale = state.gender === 'male';
+    const skin = (state.tone && state.tone.hex) || '#E5C6B1';
+    const hair = isMale ? '#2c2926' : '#3a3531';
+    const stroke = 'rgba(28, 28, 30, 0.42)';
+
+    // Bottom (pants or skirt)
+    let bottomSvg = '';
+    if (csState.bottom === 'skirt' && !isMale) {
+      bottomSvg = `<path d="M108 192 L172 192 L182 296 L98 296 Z" fill="${cols.bottom}" stroke="${stroke}" stroke-width="1.2" stroke-linejoin="round"/>
+        <line x1="140" y1="224" x2="140" y2="296" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+        <rect x="116" y="296" width="16" height="58" rx="6" fill="${skin}" opacity="0.72"/>
+        <rect x="148" y="296" width="16" height="58" rx="6" fill="${skin}" opacity="0.72"/>`;
+    } else {
+      bottomSvg = `<path d="M106 192 L174 192 L179 348 L149 348 L140 236 L131 348 L101 348 Z" fill="${cols.bottom}" stroke="${stroke}" stroke-width="1.2" stroke-linejoin="round"/>
+        <line x1="106" y1="202" x2="174" y2="202" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>`;
+    }
+
+    // Top (knit or shirt)
+    const collar = csState.top === 'knit'
+      ? `<rect x="124" y="64" width="32" height="19" rx="5" fill="${cols.top}" stroke="${stroke}" stroke-width="1.1"/>`
+      : `<path d="M123 70 L140 84 L157 70 L160 80 L140 94 L120 80 Z" fill="${cols.top}" stroke="${stroke}" stroke-width="1.1"/>`;
+    const topBody = `<path d="M${isMale ? 92 : 98} 82 L${isMale ? 188 : 182} 82 L${isMale ? 174 : 172} 195 L${isMale ? 106 : 108} 195 Z" fill="${cols.top}" stroke="${stroke}" stroke-width="1.2" stroke-linejoin="round"/>${collar}`;
+
+    // Sleeves for top (when no outer)
+    const topSleeves = csState.outer === 'none'
+      ? `<path d="M${isMale ? 92 : 98} 82 L${isMale ? 68 : 74} 196 L${isMale ? 90 : 94} 198 L${isMale ? 105 : 108} 118 Z" fill="${cols.top}" stroke="${stroke}" stroke-width="1.1"/>
+         <path d="M${isMale ? 188 : 182} 82 L${isMale ? 212 : 206} 196 L${isMale ? 190 : 186} 198 L${isMale ? 175 : 172} 118 Z" fill="${cols.top}" stroke="${stroke}" stroke-width="1.1"/>`
+      : '';
+
+    // Outer (tailored jacket or long coat)
+    let outerSvg = '';
+    if (csState.outer === 'jacket' || csState.outer === 'coat') {
+      const hemY = csState.outer === 'coat' ? 298 : 210;
+      const sxL = isMale ? 88 : 94, sxR = isMale ? 192 : 186;
+      const slL = isMale ? 64 : 70, slR = isMale ? 216 : 210;
+      outerSvg = `
+        <path d="M${sxL} 80 L124 78 L126 ${hemY} L${sxL + 8} ${hemY} L${sxL + 12} 122 Z" fill="${cols.outer}" stroke="${stroke}" stroke-width="1.25" stroke-linejoin="round"/>
+        <path d="M${sxR} 80 L156 78 L154 ${hemY} L${sxR - 8} ${hemY} L${sxR - 12} 122 Z" fill="${cols.outer}" stroke="${stroke}" stroke-width="1.25" stroke-linejoin="round"/>
+        <path d="M${sxL} 80 L${slL} 200 L${slL + 22} 204 L${sxL + 14} 122 Z" fill="${cols.outer}" stroke="${stroke}" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M${sxR} 80 L${slR} 200 L${slR - 22} 204 L${sxR - 14} 122 Z" fill="${cols.outer}" stroke="${stroke}" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M124 78 L112 118 L125 138" fill="none" stroke="${stroke}" stroke-width="1.2"/>
+        <path d="M156 78 L168 118 L155 138" fill="none" stroke="${stroke}" stroke-width="1.2"/>
+        ${csState.outer === 'coat' ? `<rect x="100" y="182" width="26" height="8" rx="3" fill="${cols.outer}" stroke="${stroke}" stroke-width="0.9"/><rect x="154" y="182" width="26" height="8" rx="3" fill="${cols.outer}" stroke="${stroke}" stroke-width="0.9"/>` : ''}`;
+    }
+
+    // Minimal editorial head + hair + shoes
+    const hairSvg = isMale
+      ? `<path d="M121 36 C121 16, 159 16, 159 36 C156 26, 124 26, 121 36 Z" fill="${hair}"/>`
+      : `<path d="M115 44 C114 14, 166 14, 165 44 C166 64, 160 76, 154 80 C158 64, 158 46, 156 34 C146 28, 134 28, 124 34 C122 46, 122 64, 126 80 C120 76, 114 64, 115 44 Z" fill="${hair}"/>`;
+
+    return `<svg viewBox="0 0 280 380" role="img" aria-label="색상·스타일 미리보기 실루엣">
+      <ellipse cx="140" cy="360" rx="58" ry="8" fill="rgba(17,17,17,0.09)"/>
+      ${hairSvg}
+      <rect x="131" y="56" width="18" height="22" rx="6" fill="${skin}" opacity="0.88"/>
+      <ellipse cx="140" cy="40" rx="17" ry="21" fill="${skin}" stroke="rgba(28,28,30,0.16)" stroke-width="1"/>
+      ${bottomSvg}
+      ${topBody}
+      ${topSleeves}
+      ${outerSvg}
+      <rect x="103" y="348" width="26" height="10" rx="5" fill="#1c1c1e"/>
+      <rect x="151" y="348" width="26" height="10" rx="5" fill="#1c1c1e"/>
+    </svg>`;
+  }
+
+  function renderColorStyleStudio() {
+    const host = document.getElementById('cs-studio-host');
+    if (!host) return;
+    const cols = csAssignedColors();
+    const bm = state.bm || { height: 165, chest: 84, waist: 66 };
+    const body = {
+      chest: Number(bm.chest || 84),
+      shoulder: Number(bm.shoulder || Math.round((bm.chest || 84) * 0.45 + 2)),
+      sleeve: Number(bm.sleeve || Math.round((bm.height || 165) * 0.355)),
+      length: Number(Math.round((bm.height || 165) * 0.39))
+    };
+    const std = CS_STD[csState.size] || CS_STD.M;
+    const g = csState.custom ? { ...std, ...csState.custom } : { ...std };
+    const judge = (diff, kind) => {
+      if (kind === 'chest') return diff < 6 ? { label: 'Fitted', col: '#b84a2a' } : (diff > 16 ? { label: 'Loose', col: '#2c648f' } : { label: 'Natural', col: '#5e5b16' });
+      if (kind === 'shoulder') return diff < 1 ? { label: 'Fitted', col: '#b84a2a' } : (diff > 4 ? { label: 'Loose', col: '#2c648f' } : { label: 'Natural', col: '#5e5b16' });
+      if (kind === 'sleeve') return diff < 0 ? { label: 'Fitted', col: '#b84a2a' } : (diff > 3 ? { label: 'Loose', col: '#2c648f' } : { label: 'Natural', col: '#5e5b16' });
+      return diff < 1 ? { label: 'Fitted', col: '#b84a2a' } : (diff > 6 ? { label: 'Loose', col: '#2c648f' } : { label: 'Natural', col: '#5e5b16' });
+    };
+    const rows = [
+      { n: 1, key: 'chest', label: '가슴', g: g.chest, b: body.chest, diff: +(g.chest - body.chest).toFixed(1) },
+      { n: 2, key: 'shoulder', label: '어깨', g: g.shoulder, b: body.shoulder, diff: +(g.shoulder - body.shoulder).toFixed(1) },
+      { n: 3, key: 'sleeve', label: '소매', g: g.sleeve, b: body.sleeve, diff: +(g.sleeve - body.sleeve).toFixed(1) },
+      { n: 4, key: 'length', label: '기장', g: g.length, b: body.length, diff: +(g.length - body.length).toFixed(1) }
+    ].map(r => ({ ...r, ...judge(r.diff, r.key) }));
+
+    const szList = ['S', 'M', 'L', 'XL'];
+    const dotPct = szList.indexOf(csState.size) * 25 + 12.5;
+    const pinCoords = [
+      { n: 1, x: 54, y: 31 },
+      { n: 2, x: 67, y: 22 },
+      { n: 3, x: 24, y: 41 },
+      { n: 4, x: 46, y: csState.outer === 'coat' ? 77 : 54 }
+    ];
+
+    host.innerHTML = `<div class="cs-card">
+      <div class="cs-head">
+        <div>
+          <div class="cs-title">색상·스타일 미리보기</div>
+          <div class="cs-sub">원단 주름 없이 추출 컬러 3색과 스타일 실루엣 · Room(cm) 핏만 깔끔하게 확인해요.</div>
+        </div>
+        <button type="button" class="btn btn-sm" id="cs-toggle-pins">${csState.showPins ? '핀 숨기기' : '핀 보이기'}</button>
+      </div>
+      <div class="cs-grid">
+        <div class="cs-rail">
+          <div class="cs-rail-h"><span>Outfit &amp; Style</span><span>${state.gender === 'male' ? '남성' : '여성'}</span></div>
+          <div class="cs-grp-lbl"><span>아우터</span><i class="cs-color-dot" style="background:${cols.outer};"></i></div>
+          <div class="cs-chip-row">
+            ${[['jacket','테일러드 재킷'],['coat','코트·트렌치'],['none','없음']].map(([v,l]) => `<button type="button" class="cs-chip${csState.outer===v?' active':''}" data-cs-outer="${v}">${l}</button>`).join('')}
+          </div>
+          <div class="cs-grp-lbl"><span>상의</span><i class="cs-color-dot" style="background:${cols.top};"></i></div>
+          <div class="cs-chip-row">
+            ${[['knit','니트·터틀넥'],['shirt','셔츠·블라우스']].map(([v,l]) => `<button type="button" class="cs-chip${csState.top===v?' active':''}" data-cs-top="${v}">${l}</button>`).join('')}
+          </div>
+          <div class="cs-grp-lbl"><span>하의</span><i class="cs-color-dot" style="background:${cols.bottom};"></i></div>
+          <div class="cs-chip-row">
+            ${[['pants','스트레이트 팬츠'],['skirt','미디·펜슬 스커트']].map(([v,l]) => `<button type="button" class="cs-chip${csState.bottom===v?' active':''}" data-cs-bottom="${v}">${l}</button>`).join('')}
+          </div>
+          <button type="button" class="cs-swap-btn" id="cs-btn-swap">추출 3색 배색 스왑 (순환)</button>
+          <div class="cs-grp-lbl" style="margin-top:12px;"><span>사이즈</span><span>Size ${csState.size}</span></div>
+          <div class="cs-sz-grid">
+            ${szList.map(sz => `<button type="button" class="cs-chip${csState.size===sz?' active':''}" data-cs-sz="${sz}" style="text-align:center;">${sz}</button>`).join('')}
+          </div>
+        </div>
+
+        <div class="cs-stage">
+          <div class="cs-svg-wrap">
+            ${csBuildSvg(cols)}
+            ${csState.showPins ? pinCoords.map(p => `<button type="button" class="cs-pin${csState.activePin===p.n?' active':''}" data-cs-pin="${p.n}" style="left:${p.x}%;top:${p.y}%;" aria-label="핀 ${p.n}">${p.n}</button>`).join('') : ''}
+          </div>
+          <div class="cs-stage-bar">
+            <span>Color &amp; Style Preview</span>
+            <span>${cols.outer.toUpperCase()} · ${cols.top.toUpperCase()} · ${cols.bottom.toUpperCase()}</span>
+          </div>
+        </div>
+
+        <div class="cs-rail">
+          <div class="cs-rail-h"><span>How it fits</span><span>Size ${csState.size}</span></div>
+          <div class="fit-scale-bar"><span class="fit-scale-dot" style="left:${dotPct}%;"></span></div>
+          <div class="fit-scale-labels">${szList.map(sz => `<span class="${sz===csState.size?'cur':''}">${sz}</span>`).join('')}</div>
+          ${rows.map(r => `<div class="cs-diag-row${csState.activePin===r.n?' active':''}" data-cs-pin="${r.n}">
+            <span class="num">${r.n}</span>
+            <div>
+              <div class="cs-diag-t">${r.label}</div>
+              <div class="cs-diag-d">Room ${r.diff>=0?'+':''}${r.diff} cm</div>
+            </div>
+            <span class="cs-diag-s" style="color:${r.col};">${r.label === 'Loose' ? 'Loose' : (r.label === 'Fitted' ? 'Fitted' : 'Natural')}</span>
+          </div>`).join('')}
+          <table class="cs-mini-tbl">
+            <thead><tr><th>Size chart (cm)</th><th>의류</th><th>내 치수</th><th>Room</th></tr></thead>
+            <tbody>
+              ${rows.map(r => `<tr>
+                <td>${r.label}</td>
+                <td><input type="number" class="cs-mini-inp" data-cs-dim="${r.key}" value="${r.g}" step="1" /></td>
+                <td>${r.b}</td>
+                <td style="font-weight:700;">${r.diff>=0?'+':''}${r.diff}</td>
+              </tr>`).join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>`;
+
+    host.querySelector('#cs-toggle-pins')?.addEventListener('click', () => { csState.showPins = !csState.showPins; renderColorStyleStudio(); });
+    host.querySelector('#cs-btn-swap')?.addEventListener('click', () => { csState.swap = (csState.swap + 1) % 3; renderColorStyleStudio(); });
+    host.querySelectorAll('[data-cs-outer]').forEach(b => b.addEventListener('click', () => { csState.outer = b.dataset.csOuter; renderColorStyleStudio(); }));
+    host.querySelectorAll('[data-cs-top]').forEach(b => b.addEventListener('click', () => { csState.top = b.dataset.csTop; renderColorStyleStudio(); }));
+    host.querySelectorAll('[data-cs-bottom]').forEach(b => b.addEventListener('click', () => { csState.bottom = b.dataset.csBottom; renderColorStyleStudio(); }));
+    host.querySelectorAll('[data-cs-sz]').forEach(b => b.addEventListener('click', () => { csState.size = b.dataset.csSz; csState.custom = null; renderColorStyleStudio(); }));
+    host.querySelectorAll('[data-cs-pin]').forEach(b => b.addEventListener('click', () => { csState.activePin = Number(b.dataset.csPin); renderColorStyleStudio(); }));
+    host.querySelectorAll('[data-cs-dim]').forEach(inp => inp.addEventListener('input', () => {
+      const v = Number(inp.value);
+      if (!v || v < 20) return;
+      if (!csState.custom) csState.custom = { ...CS_STD[csState.size] };
+      csState.custom[inp.dataset.csDim] = v;
+      renderColorStyleStudio();
+    }));
+  }
+
   function renderFlatlayGrid() {
     const host = document.getElementById('s9-flatlay-grid-wrap');
     if (!host) return;
@@ -8705,6 +9146,7 @@ body.mode-cover .topbar-subbar {
     e.target.value = '';
   });
 
+  document.getElementById('btn-s6-open-cs')?.addEventListener('click', () => { if (typeof go === 'function') go(9); });
   renderStep2Hair();
   renderAll();
 })();
@@ -8730,6 +9172,6 @@ body.mode-cover .topbar-subbar {
     if (typeof renderGarmentLayer === 'function') renderGarmentLayer();
     if (typeof hasAnyDressedGarment === 'function' && hasAnyDressedGarment()) updateCompositeSnapshot();
   });</script>
-<script src="./jarvis-sync.js" defer></script>
+  <script src="./jarvis-sync.js" defer></script>
 </body>
 </html>
