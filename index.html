@@ -5216,6 +5216,81 @@ body.mode-cover .topbar-subbar {
     font-size:10.5px;font-weight:700;cursor:pointer;white-space:nowrap;
   }
   .v74-pair-reset:hover{border-color:#1B1A17;color:#1B1A17;}
+
+  /* === v75: Before -> After Style Upgrade Card === */
+  .v75-up-card{
+    background:#fff;border:1px solid #E4DFD6;border-radius:18px;
+    padding:14px;margin-bottom:16px;
+  }
+  .v75-up-head{
+    display:flex;justify-content:space-between;align-items:center;gap:8px;
+    flex-wrap:wrap;margin-bottom:11px;
+  }
+  .v75-up-title b{display:block;font-size:13.5px;font-weight:800;color:#1B1A17;}
+  .v75-up-title span{display:block;font-size:11px;color:#6E685F;margin-top:1px;}
+  .v75-up-toggle{
+    display:inline-flex;gap:4px;background:#F1EEE8;padding:3px;border-radius:999px;
+  }
+  .v75-up-tab{
+    border:none;background:transparent;color:#4E4942;font-size:11px;font-weight:700;
+    padding:4px 10px;border-radius:999px;cursor:pointer;white-space:nowrap;
+  }
+  .v75-up-tab.active{background:#1B1A17;color:#fff;}
+  .v75-up-grid{
+    display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:stretch;
+  }
+  @media (max-width:680px){
+    .v75-up-grid{grid-template-columns:1fr;}
+    .v75-up-arrow{display:none;}
+  }
+  .v75-up-arrow{
+    display:flex;align-items:center;justify-content:center;
+    font-size:18px;font-weight:800;color:#8E877C;padding:0 2px;
+  }
+  .v75-up-side{
+    background:#FAF9F6;border:1px solid #E8E3DA;border-radius:14px;
+    padding:10px;display:flex;flex-direction:column;gap:8px;
+  }
+  .v75-up-side.after{
+    background:#F4F1EA;border-color:#CFC8BC;
+  }
+  .v75-up-badge{
+    display:inline-flex;align-self:flex-start;align-items:center;gap:5px;
+    font-size:10px;font-weight:800;letter-spacing:0.06em;
+    padding:2px 8px;border-radius:999px;background:#E5E0D7;color:#4A453E;
+  }
+  .v75-up-side.after .v75-up-badge{background:#1B1A17;color:#fff;}
+  .v75-up-body{
+    display:grid;grid-template-columns:92px 1fr;gap:10px;align-items:center;
+  }
+  .v75-up-img{
+    width:92px;aspect-ratio:2/3;object-fit:cover;border-radius:10px;
+    background:#E3DFDC;display:block;border:1px solid rgba(0,0,0,.06);
+  }
+  .v75-up-info b{display:block;font-size:12.5px;color:#1B1A17;margin-bottom:3px;}
+  .v75-up-info p{margin:0;font-size:11px;line-height:1.45;color:#5A554D;}
+  .v75-up-minis{
+    display:flex;flex-wrap:wrap;gap:5px;margin-top:7px;
+  }
+  .v75-up-mini{
+    display:inline-flex;align-items:center;gap:4px;
+    background:#fff;border:1px solid #E3DFD7;border-radius:8px;
+    padding:2px 6px 2px 3px;font-size:10px;font-weight:700;color:#3E3A34;
+  }
+  .v75-up-mini img{
+    width:20px;height:20px;border-radius:5px;object-fit:cover;background:#E3DFDC;display:block;
+  }
+  .v75-up-actions{
+    display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center;
+  }
+  .v75-up-btn{
+    flex:1;min-width:190px;border:none;border-radius:10px;padding:9px 12px;
+    background:#1B1A17;color:#fff;font-size:12px;font-weight:700;cursor:pointer;
+  }
+  .v75-up-btn.ghost{
+    flex:0 0 auto;min-width:0;background:#F1EEE8;color:#3E3A34;border:1px solid #DDD7CD;
+  }
+  .v75-up-btn:hover{opacity:.9;}
 </style>
 </head>
 <body>
@@ -5665,6 +5740,7 @@ body.mode-cover .topbar-subbar {
     </div>
 
     <div id="v72-ed-flatlay-host"></div>
+    <div id="v75-upgrade-host"></div>
     <div id="cs-studio-host" style="margin-bottom:16px;"></div>
 
     <!-- v50 Clean 3colors combination card (no burned-in subtitle screenshot as default hero!) -->
@@ -7434,6 +7510,7 @@ body.mode-cover .topbar-subbar {
 
   function renderStep9() {
     try { if (typeof v72RenderEditorialFlatlay === "function") v72RenderEditorialFlatlay(); } catch (_) {}
+    try { if (typeof v75RenderUpgradeCard === "function") v75RenderUpgradeCard(); } catch (_) {}
     const sampleLook = media().look;
     const hasMy = !!uploadedOutfitUrl;
     if (!hasMy) adjSource = 'sample';
@@ -12568,6 +12645,144 @@ function v58GoToStep6() {
     });
   }
   try { v72RenderEditorialFlatlay(); } catch (_) {}
+
+  // === v75: Style Upgrade (Before -> After) Recommendation Card ===
+  const V75_BEFORE = {
+    label: 'BEFORE · 편안한 데일리',
+    title: '반팔 티셔츠 + 와이드 슬랙스',
+    desc: '가볍고 활동적인 기본 캐주얼 실루엣에 스니커즈로 편안함을 살린 조합이에요.',
+    preset: 'teeWide',
+    imgKey: 'teeWide',
+    shoe: 'sneakers',
+    shoeLabel: '운동화',
+    shoeKey: 'shoeSneakers',
+    accs: ['hat'],
+    accItems: [{ label: '모자', key: 'accHat' }],
+    outer:  { name: '라이트 그레이 탑', hex: '#EAE6DF' },
+    top:    { name: '소프트 차콜 티',   hex: '#55595F' },
+    bottom: { name: '딥 네이비 팬츠',   hex: '#3C4B5E' }
+  };
+  const V75_AFTER_OPTIONS = {
+    classic: {
+      id: 'classic',
+      tab: '크롭재킷 + 로퍼',
+      label: 'AFTER · 클래식 업그레이드',
+      title: '하이웨이스트 + 크롭 슈러그/재킷',
+      desc: '허리선을 높여 비율을 정돈하고 로퍼·가죽 숄더백·시계·머플러로 단정한 엘레강스 무드를 완성해요.',
+      preset: 'cropJacketDenim',
+      imgKey: 'cropJacketDenim',
+      shoe: 'loafers',
+      shoeLabel: '로퍼',
+      shoeKey: 'shoeLoafers',
+      accs: ['bag', 'sunglasses', 'scarf'],
+      accItems: [
+        { label: '가방', key: 'accBag' },
+        { label: '시계·선글라스', key: 'accSunglassesWatch' },
+        { label: '머플러', key: 'accScarf' }
+      ],
+      outer:  { name: '블랙 크롭 재킷', hex: '#24262B' },
+      top:    { name: '크림 이너',      hex: '#EDE6D8' },
+      bottom: { name: '하이웨이스트 데님', hex: '#4B647F' }
+    },
+    elegance: {
+      id: 'elegance',
+      tab: '크롭가디건 + 하이힐',
+      label: 'AFTER · 엘레강스 업그레이드',
+      title: '크롭 가디건 + 미니스커트',
+      desc: '크롭 기장의 슈러그/가디건으로 상체를 컴팩트하게 잡고 하이힐·숄더백·주얼리로 포인트를 줘요.',
+      preset: 'cardiganMini',
+      imgKey: 'cardiganMini',
+      shoe: 'heels',
+      shoeLabel: '하이힐',
+      shoeKey: 'shoeHeels',
+      accs: ['bag', 'sunglasses'],
+      accItems: [
+        { label: '가방', key: 'accBag' },
+        { label: '시계·선글라스', key: 'accSunglassesWatch' }
+      ],
+      outer:  { name: '버건디 크롭 가디건', hex: '#6E2231' },
+      top:    { name: '아이보리 이너',     hex: '#F2ECE2' },
+      bottom: { name: '블랙 미니스커트',   hex: '#2A2C30' }
+    }
+  };
+  let v75AfterMode = 'classic';
+
+  function v75ApplyLook(cfg) {
+    if (typeof v58State !== 'undefined') {
+      v58State.shoe = cfg.shoe;
+      v58State.accs = cfg.accs.slice();
+    }
+    if (typeof v74ApplyCustomColors === 'function') {
+      v74ApplyCustomColors(cfg.outer, cfg.top, cfg.bottom, cfg.preset, true, null);
+    } else if (typeof v58GoToStep6 === 'function') {
+      v58GoToStep6();
+    }
+  }
+
+  function v75RenderUpgradeCard() {
+    const host = document.getElementById('v75-upgrade-host');
+    if (!host) return;
+    const sm = (typeof STUDIO_MEDIA !== 'undefined') ? STUDIO_MEDIA : {};
+    const after = V75_AFTER_OPTIONS[v75AfterMode] || V75_AFTER_OPTIONS.classic;
+    const renderMinis = (obj) => {
+      const all = [{ label: obj.shoeLabel, key: obj.shoeKey }].concat(obj.accItems || []);
+      return `<div class="v75-up-minis">${all.map(m =>
+        `<span class="v75-up-mini"><img src="${sm[m.key] || ''}" alt="${m.label}" />${m.label}</span>`
+      ).join('')}</div>`;
+    };
+    host.innerHTML = `
+      <div class="v75-up-card">
+        <div class="v75-up-head">
+          <div class="v75-up-title">
+            <b>캐주얼 → 엘레강스 전환 추천</b>
+            <span>스타일 업그레이드 (Before → After) · 하이웨이스트 + 크롭 + 클래식 악세사리</span>
+          </div>
+          <div class="v75-up-toggle" role="tablist" aria-label="전환 스타일 선택">
+            ${Object.values(V75_AFTER_OPTIONS).map(o =>
+              `<button type="button" class="v75-up-tab ${o.id === after.id ? 'active' : ''}" data-v75-mode="${o.id}">${o.tab}</button>`
+            ).join('')}
+          </div>
+        </div>
+        <div class="v75-up-grid">
+          <div class="v75-up-side">
+            <span class="v75-up-badge">${V75_BEFORE.label}</span>
+            <div class="v75-up-body">
+              <img class="v75-up-img" src="${sm[V75_BEFORE.imgKey] || ''}" alt="${V75_BEFORE.title}" />
+              <div class="v75-up-info">
+                <b>${V75_BEFORE.title}</b>
+                <p>${V75_BEFORE.desc}</p>
+                ${renderMinis(V75_BEFORE)}
+              </div>
+            </div>
+          </div>
+          <div class="v75-up-arrow" aria-hidden="true">→</div>
+          <div class="v75-up-side after">
+            <span class="v75-up-badge">${after.label}</span>
+            <div class="v75-up-body">
+              <img class="v75-up-img" src="${sm[after.imgKey] || ''}" alt="${after.title}" />
+              <div class="v75-up-info">
+                <b>${after.title}</b>
+                <p>${after.desc}</p>
+                ${renderMinis(after)}
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="v75-up-actions">
+          <button type="button" class="v75-up-btn ghost" id="v75-btn-try-before">BEFORE 입혀보기</button>
+          <button type="button" class="v75-up-btn" id="v75-btn-try-after">이 전환 코디 6 / 9에 입혀보기 →</button>
+        </div>
+      </div>`;
+    host.querySelectorAll('[data-v75-mode]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        v75AfterMode = btn.dataset.v75Mode;
+        v75RenderUpgradeCard();
+      });
+    });
+    host.querySelector('#v75-btn-try-before')?.addEventListener('click', () => v75ApplyLook(V75_BEFORE));
+    host.querySelector('#v75-btn-try-after')?.addEventListener('click', () => v75ApplyLook(after));
+  }
+  try { v75RenderUpgradeCard(); } catch (_) {}
 </script>
   <script src="./jarvis-sync.js" defer></script>
 </body>

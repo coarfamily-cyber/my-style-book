@@ -1,13 +1,26 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-26T03:01:00Z",
+  "updatedAt": "2026-12-26T03:13:30Z",
   "team": "fashion_styling_curator",
   "teamLabel": "패션 스타일링 큐레이터",
   "policy": "public_rss_and_verified_official_channels_only",
-  "totalCollected": 46,
+  "totalCollected": 55,
   "magazineFeedsOk": 9,
   "magazineFeedsTotal": 15,
   "stylingArticles": [
+    {
+      "title": "Effortless Style Transformation",
+      "source": "The Fashion Diary",
+      "region": "youtube",
+      "sourceKind": "lookbook_youtube",
+      "url": "https://www.youtube.com/watch?v=gGQRJY9KaLE",
+      "publishedAt": null,
+      "categories": [
+        "silhouette",
+        "tpo_office",
+        "accessories"
+      ]
+    },
     {
       "title": "5 Zara Jacket Outfits With Jeans, Pants and a Skirt",
       "source": "Outfit Idea Book",
@@ -547,9 +560,135 @@
         "winter_outer",
         "accessories"
       ]
+    },
+    {
+      "title": "Add personal style to any basic wardrobe: 44 outfit ideas",
+      "source": "Wonder Wardrobe - Daria Andronescu",
+      "region": "youtube",
+      "sourceKind": "lookbook_youtube",
+      "url": "https://www.youtube.com/watch?v=j4yrUhzfiaw",
+      "publishedAt": "2019-03-28",
+      "categories": [
+        "layering",
+        "silhouette",
+        "tpo_office"
+      ],
+      "transformation": "basic_to_chic"
+    },
+    {
+      "title": "These 4 fashion mistakes make you look older (+ easy fixes!)",
+      "source": "Justine Leconte officiel",
+      "region": "youtube",
+      "sourceKind": "lookbook_youtube",
+      "url": "https://www.youtube.com/watch?v=xpzk_wwnxpc",
+      "publishedAt": "2024-06-30",
+      "categories": [
+        "silhouette",
+        "color_pairing"
+      ],
+      "transformation": "wardrobe_upgrade"
+    },
+    {
+      "title": "5 Winter Work Outfits From Monday to Friday",
+      "source": "Outfit Idea Book",
+      "region": "youtube",
+      "sourceKind": "lookbook_youtube",
+      "url": "https://www.youtube.com/shorts/420sQlgk4aY",
+      "publishedAt": "2026-12-17",
+      "categories": [
+        "tpo_office",
+        "winter_outer"
+      ],
+      "transformation": "casual_to_elegant"
+    },
+    {
+      "title": "여름 내내 입던 청바지 가을에 티 안나게 재탕하는 법",
+      "source": "ELLE KOREA",
+      "region": "kr",
+      "sourceKind": "magazine_search_verified",
+      "url": "https://www.elle.co.kr/article/1888473",
+      "publishedAt": "2025-09-24",
+      "categories": [
+        "layering",
+        "tpo_office"
+      ],
+      "transformation": "basic_to_chic"
+    },
+    {
+      "title": "수트 이렇게 입으면 절대 뻔하지 않아요 (출근룩 업그레이드 가이드)",
+      "source": "ELLE KOREA",
+      "region": "kr",
+      "sourceKind": "magazine_search_verified",
+      "url": "https://www.elle.co.kr/article/1889264",
+      "publishedAt": "2025-10-10",
+      "categories": [
+        "tpo_office",
+        "silhouette"
+      ],
+      "transformation": "casual_to_elegant"
+    },
+    {
+      "title": "직장인이 꼭 저장해야할 여름 오피스 출근룩 모음 6",
+      "source": "Cosmopolitan Korea",
+      "region": "kr",
+      "sourceKind": "magazine_search_verified",
+      "url": "https://www.cosmopolitan.co.kr/article/1903808",
+      "publishedAt": "2026-06-03",
+      "categories": [
+        "tpo_office",
+        "silhouette"
+      ],
+      "transformation": "casual_to_elegant"
+    },
+    {
+      "title": "Your Knee-High Boots Deserve Better Than the Same Outfit on Repeat",
+      "source": "Harper's Bazaar",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.harpersbazaar.com/fashion/trends/a74633402/knee-high-boots-outfits/",
+      "publishedAt": "Tue, 22 Dec 2026 13:00:00 +0000",
+      "categories": [
+        "accessories",
+        "winter_outer"
+      ],
+      "transformation": "wardrobe_upgrade"
+    },
+    {
+      "title": "Jennifer Lawrence Unapologetically Mixes Patterns and Prints on a Casual New York City Outing",
+      "source": "Harper's Bazaar",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.harpersbazaar.com/celebrity/latest/a74761615/jennifer-lawrence-mixes-patterns-and-prints-nyc-street-style-photos/",
+      "publishedAt": "Mon, 21 Dec 2026 18:23:06 +0000",
+      "categories": [
+        "color_pairing",
+        "layering"
+      ],
+      "transformation": "basic_to_chic"
     }
   ],
   "verifiedFormulas": [
+    {
+      "id": "tfd_01",
+      "category": "silhouette",
+      "title": "캐주얼 → 엘레강스 전환 (Effortless Style Transformation)",
+      "formula": "캐주얼 → 엘레강스 전환: 하이웨이스트 트라우저 + 크롭 슈러그/가디건 + 클래식 악세사리",
+      "bestFor": [
+        "silhouette",
+        "tpo_office",
+        "accessories"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "transformation": "casual_to_elegant",
+      "channel": "The Fashion Diary",
+      "season": "All-season",
+      "key_colors": [
+        "neutral"
+      ],
+      "source": "The Fashion Diary",
+      "sourceUrl": "https://www.youtube.com/watch?v=gGQRJY9KaLE"
+    },
     {
       "id": "oib_01",
       "category": "color_pairing",
@@ -1021,6 +1160,89 @@
       "origin": "extracted_from_article",
       "source": "Cosmopolitan Korea",
       "sourceUrl": "https://www.cosmopolitan.co.kr/article/1915473"
+    },
+    {
+      "id": "ww_01",
+      "category": "layering",
+      "title": "베이직 옷장 확장 공식 (상의 2 + 하의 3 + 블레이저 2 → 44룩)",
+      "formula": "기존 베이직 옷장에 포인트 상의 2벌 + 하의 3벌 + 블레이저 2벌을 추가해 44가지 착장으로 전환",
+      "bestFor": [
+        "layering",
+        "silhouette",
+        "tpo_office"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "transformation": "basic_to_chic",
+      "channel": "Wonder Wardrobe - Daria Andronescu",
+      "season": "All-season",
+      "key_colors": [
+        "neutral",
+        "accent"
+      ],
+      "source": "Wonder Wardrobe - Daria Andronescu",
+      "sourceUrl": "https://www.youtube.com/watch?v=j4yrUhzfiaw"
+    },
+    {
+      "id": "elle_01",
+      "category": "tpo_office",
+      "title": "화이트 티 + 청바지 → 출근·주말 겸용 룩 전환",
+      "formula": "화이트 티셔츠 + 스트레이트 청바지 + 테일러드 블레이저 1벌 추가만으로 캐주얼→포멀 전환",
+      "bestFor": [
+        "tpo_office",
+        "layering"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "magazine_search_verified",
+      "transformation": "basic_to_chic",
+      "channel": "ELLE KOREA",
+      "season": "All-season",
+      "key_colors": [
+        "white",
+        "denim blue"
+      ],
+      "source": "ELLE KOREA",
+      "sourceUrl": "https://www.elle.co.kr/article/1888473"
+    },
+    {
+      "id": "elle_02",
+      "category": "tpo_office",
+      "title": "클래식 수트 → 감각적 오피스룩 업그레이드",
+      "formula": "뻔한 수트 착장에 이너 핏·소재 변주로 세련된 출근룩 업그레이드",
+      "bestFor": [
+        "tpo_office",
+        "silhouette"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "magazine_search_verified",
+      "transformation": "casual_to_elegant",
+      "channel": "ELLE KOREA",
+      "season": "F/W",
+      "key_colors": [
+        "neutral"
+      ],
+      "source": "ELLE KOREA",
+      "sourceUrl": "https://www.elle.co.kr/article/1889264"
+    },
+    {
+      "id": "cosmo_01",
+      "category": "silhouette",
+      "title": "오버사이즈 셔츠 + 버뮤다 팬츠 (꾸안꾸 오피스룩)",
+      "formula": "넉넉한 실루엣 셔츠 + 미디 길이 버뮤다 팬츠로 단정함과 캐주얼 밸런스 전환",
+      "bestFor": [
+        "tpo_office",
+        "silhouette"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "magazine_search_verified",
+      "transformation": "casual_to_elegant",
+      "channel": "Cosmopolitan Korea",
+      "season": "S/S",
+      "key_colors": [
+        "neutral"
+      ],
+      "source": "Cosmopolitan Korea",
+      "sourceUrl": "https://www.cosmopolitan.co.kr/article/1903808"
     }
   ],
   "magazineFeedStatus": [
