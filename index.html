@@ -5606,6 +5606,51 @@ body.mode-cover .topbar-subbar {
     font-weight:800 !important;
   }
 
+
+  /* === v85: Crisp white checkmark badge on selected shoe/acc/closet cards; hide unselected === */
+  .v84-check-badge,
+  #s6-studio-host .v64-shoe-opt .v84-check-badge,
+  #s6-studio-host .v73-acc-btn .v84-check-badge,
+  #s6-studio-host .v84-item-card .v84-check-badge{
+    position:absolute !important;
+    top:5px !important;
+    right:5px !important;
+    width:17px !important;
+    height:17px !important;
+    border-radius:4px !important;
+    border:none !important;
+    background:#1b1a17 !important;
+    color:#ffffff !important;
+    opacity:0 !important;
+    display:flex !important;
+    align-items:center !important;
+    justify-content:center !important;
+    font-size:11px !important;
+    font-weight:900 !important;
+    line-height:1 !important;
+    z-index:4 !important;
+    pointer-events:none !important;
+    padding:0 !important;
+    box-shadow:0 1px 3px rgba(0,0,0,.18) !important;
+  }
+  .v84-item-card.on .v84-check-badge,
+  .v64-shoe-opt.on .v84-check-badge,
+  .v73-acc-btn.on .v84-check-badge,
+  #s6-studio-host .v64-shoe-opt.on .v84-check-badge,
+  #s6-studio-host .v73-acc-btn.on .v84-check-badge,
+  #s6-studio-host .v84-item-card.on .v84-check-badge{
+    opacity:1 !important;
+    background:#1b1a17 !important;
+    color:#ffffff !important;
+  }
+  .v84-check-badge svg{
+    width:11px !important;
+    height:11px !important;
+    display:block !important;
+    stroke:#ffffff !important;
+    fill:none !important;
+  }
+
 </style>
 </head>
 <body>
@@ -9514,7 +9559,7 @@ body.mode-cover .topbar-subbar {
               const cnameItem = typeof colorName === 'function' ? colorName(it.hex) : it.hex;
               const thumb = u ? `<img src="${u}" alt="${it.name}">` : v53MiniSvg(targetSlot, it.hex, (it.name || '') + ' ' + (it.design || ''));
               return `<button type="button" class="v84-item-card${isEquipped ? ' on' : ''}" data-v53-pick-saved="${targetSlot}" data-key="${it.photoKey || ''}" data-hex="${it.hex}" data-name="${it.name}" data-design="${it.design || ''}" title="${it.name}">
-                <span class="v84-check-badge">✓</span>
+                <span class="v84-check-badge"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6.3L4.9 9L9.8 3.2" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span>
                 <div class="v84-card-thumb">${thumb}</div>
                 <div class="v84-card-title">${it.name}</div>
                 <div class="v84-card-sub">${slotNameMap[targetSlot] || role} · ${cnameItem}</div>
@@ -10131,8 +10176,8 @@ body.mode-cover .topbar-subbar {
       ],
       tintPaths: {
         outer: 'M35,22 L44,20 L46,43 L46,72 L34,72 L35,51 L30,53 L31,35 Z M65,22 L56,20 L54,43 L54,72 L66,72 L65,51 L70,53 L69,35 Z',
-        top: 'M45,19 L55,19 L54,42 L46,42 Z',
-        bottom: 'M44,43 L56,43 L59,86 L41,86 Z'
+        top: 'M45.5,19.5 L54.5,19.5 L53.8,42 L46.2,42 Z',
+        bottom: 'M44.5,43 L55.5,43 L55.2,71 L44.8,71 Z M38.8,71.5 L47.1,71.5 L46.4,86.2 L39.0,86.2 Z M52.6,71.5 L61.0,71.5 L60.8,86.2 L53.4,86.2 Z'
       }
     },
     knitSkirt: {
@@ -10543,7 +10588,7 @@ body.mode-cover .topbar-subbar {
         ${V73_ACCS.map(a => {
           const on = sel.includes(a.id);
           return `<button type="button" class="v73-acc-btn${on ? ' on' : ''}" data-v73-acc="${a.id}" aria-pressed="${on ? 'true' : 'false'}" title="${a.name}">
-            <span class="v84-check-badge">✓</span>
+            <span class="v84-check-badge"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6.3L4.9 9L9.8 3.2" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span>
             <img src="${sm[a.srcKey] || ''}" alt="${a.name}" />
             <span>${a.short}</span>
           </button>`;
@@ -10847,7 +10892,7 @@ body.mode-cover .topbar-subbar {
           ${V64_SHOE_ORDER.map(sid => {
             const sh = V64_SHOES[sid];
             return `<button type="button" class="v64-shoe-opt${sid===curShoe.id?' on':''}" data-v64-shoe="${sid}">
-              <span class="v84-check-badge">✓</span>
+              <span class="v84-check-badge"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6.3L4.9 9L9.8 3.2" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span>
               <img src="${STUDIO_MEDIA[sh.srcKey]}" alt="${sh.name}">
               <span>${sh.name}</span>
             </button>`;
