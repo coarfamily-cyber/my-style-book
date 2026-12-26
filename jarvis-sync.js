@@ -166,15 +166,21 @@
 
   function mount() {
     injectStyles();
+    if (document.getElementById('btn-jarvis-sync')) return;
     const sbBtn = document.getElementById('btn-open-sb');
-    if (!sbBtn || document.getElementById('btn-jarvis-sync')) return;
+    const topbarIn = document.querySelector('.topbar-in');
+    if (!sbBtn && !topbarIn) return;
 
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.id = 'btn-jarvis-sync';
     btn.className = 'jl-btn';
-    btn.innerHTML = '<span class="jl-dot" id="jl-sync-dot"></span><span id="jl-btn-label">JARVIS 14팀</span>';
-    sbBtn.parentElement.insertBefore(btn, sbBtn);
+    btn.innerHTML = '<span class="jl-dot" id="jl-sync-dot"></span><span id="jl-btn-label">JARVIS 15팀</span>';
+    if (sbBtn && sbBtn.parentElement) {
+      sbBtn.parentElement.insertBefore(btn, sbBtn);
+    } else {
+      topbarIn.appendChild(btn);
+    }
 
     const modal = document.createElement('div');
     modal.id = 'jl-modal';
