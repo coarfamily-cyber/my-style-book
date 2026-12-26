@@ -6200,6 +6200,126 @@ body.mode-cover .topbar-subbar {
     text-align:right;
   }
 
+
+  /* === v91: All 11 personal-stylist upgrades (clean editorial aesthetic) === */
+  .v91-gate-pill{
+    display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;
+    background:#f3efe7;border:1px solid #e4ddd1;border-radius:999px;
+    padding:4px 10px;font-size:10.5px;font-weight:700;color:#3d3832;
+    margin-bottom:8px;
+  }
+  .v91-gate-pill b{color:#1b1a17;}
+  .v91-diurnal-pill{
+    display:flex;align-items:center;gap:7px;
+    background:#faf6ee;border:1px solid #e7dcc8;border-radius:10px;
+    padding:6px 10px;font-size:11px;font-weight:700;color:#5a4632;
+    margin-bottom:9px;
+  }
+  .v91-tpo-row{
+    display:flex;flex-wrap:wrap;align-items:center;gap:5px;
+    margin-bottom:9px;
+  }
+  .v91-tpo-chip{
+    border:1px solid #dfd9cf;background:#fff;color:#58524a;
+    border-radius:999px;padding:4px 9px;font-size:10.5px;font-weight:700;
+    cursor:pointer;transition:all .14s ease;
+  }
+  .v91-tpo-chip.on{background:#1b1a17;border-color:#1b1a17;color:#fff;}
+  .v91-ics-btn{
+    border:1px dashed #b9b0a1;background:#faf9f6;color:#4a443c;
+    border-radius:999px;padding:4px 10px;font-size:10px;font-weight:700;
+    cursor:pointer;margin-left:auto;display:inline-flex;align-items:center;gap:4px;
+  }
+  .v91-cal-hint{
+    font-size:10.5px;color:#3a4a3a;background:#eef3ec;border:1px solid #d5e0d1;
+    border-radius:8px;padding:5px 9px;margin-bottom:8px;font-weight:600;
+  }
+  .v91-action-row{
+    display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px;
+  }
+  .v91-btn-ghost{
+    border:1px solid #d8d1c5;background:#fff;color:#2b2824;
+    border-radius:9px;padding:7px 11px;font-size:11px;font-weight:700;
+    cursor:pointer;transition:all .14s ease;
+  }
+  .v91-btn-ghost:hover{background:#f5f2ec;}
+  .v91-btn-ghost.on{background:#1b1a17;border-color:#1b1a17;color:#fff;}
+  .v91-meta-bar{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+    gap:8px;margin-top:8px;padding-top:8px;border-top:1px solid #ece7de;
+    font-size:10px;color:#787166;
+  }
+  .v91-card{
+    background:#fff;border:1px solid #e6e2da;border-radius:16px;
+    padding:15px 16px;margin:12px 0;
+    box-shadow:0 2px 10px rgba(27,26,23,.04);
+  }
+  .v91-card-h{
+    display:flex;align-items:center;justify-content:space-between;gap:8px;
+    flex-wrap:wrap;margin-bottom:10px;
+  }
+  .v91-card-h h3{margin:0;font-size:14.5px;font-weight:800;color:#1b1a17;letter-spacing:-0.015em;}
+  .v91-card-sub{font-size:10.5px;color:#787166;font-weight:600;}
+  .v91-mk-grid{
+    display:grid;grid-template-columns:repeat(auto-fit, minmax(135px, 1fr));gap:8px;
+  }
+  .v91-mk-box{
+    background:#faf9f6;border:1px solid #ece7de;border-radius:11px;
+    padding:9px 10px;display:flex;align-items:center;gap:9px;
+  }
+  .v91-mk-dot{
+    width:26px;height:26px;border-radius:999px;flex-shrink:0;
+    border:1px solid rgba(27,26,23,.14);
+  }
+  .v91-mk-info{min-width:0;flex:1;}
+  .v91-mk-info small{display:block;font-size:9.5px;font-weight:700;color:#857d71;}
+  .v91-mk-info b{display:block;font-size:11px;font-weight:800;color:#1b1a17;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .v91-mk-tag{
+    display:inline-block;margin-top:2px;font-size:9px;font-weight:700;
+    padding:1px 6px;border-radius:999px;background:#e8e2d7;color:#4a443c;
+  }
+  .v91-mk-tag.owned{background:#1b1a17;color:#fff;}
+  .v91-details{
+    margin-top:10px;border:1px dashed #d6cfc3;border-radius:10px;
+    background:#faf9f6;padding:7px 11px;
+  }
+  .v91-details > summary{
+    font-size:11px;font-weight:700;color:#4c463f;cursor:pointer;list-style:none;
+    display:flex;align-items:center;justify-content:space-between;
+  }
+  .v91-details > summary::-webkit-details-marker{display:none;}
+  .v91-details[open] > summary{margin-bottom:8px;}
+  .v91-form-row{
+    display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px;
+  }
+  .v91-inp{
+    border:1px solid #d9d2c7;background:#fff;border-radius:8px;
+    padding:5px 8px;font-size:11px;color:#1b1a17;
+  }
+  .v91-chip-list{display:flex;flex-wrap:wrap;gap:5px;}
+  .v91-owned-chip{
+    display:inline-flex;align-items:center;gap:5px;
+    background:#fff;border:1px solid #e4ddd1;border-radius:999px;
+    padding:3px 8px;font-size:10px;font-weight:700;color:#2b2824;
+  }
+  .v91-owned-chip i{width:10px;height:10px;border-radius:999px;display:inline-block;border:1px solid rgba(0,0,0,.12);}
+  .v91-owned-chip button{border:0;background:none;color:#8a8275;font-size:11px;cursor:pointer;padding:0 1px;line-height:1;}
+  .v91-jw-chips{display:flex;flex-wrap:wrap;gap:6px;}
+  .v91-jw-pill{
+    display:inline-flex;align-items:center;gap:5px;
+    background:#faf9f6;border:1px solid #e2dbd0;border-radius:999px;
+    padding:5px 10px;font-size:11px;font-weight:700;color:#1b1a17;
+  }
+  .v91-gap-grid{display:grid;grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));gap:8px;}
+  .v91-gap-card{
+    background:#faf9f6;border:1px solid #e5dfd5;border-radius:11px;
+    padding:10px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;
+  }
+  .v91-gap-num{
+    background:#1b1a17;color:#fff;font-size:10.5px;font-weight:800;
+    border-radius:999px;padding:3px 9px;white-space:nowrap;flex-shrink:0;
+  }
+
 </style>
 </head>
 <body>
@@ -6526,6 +6646,9 @@ body.mode-cover .topbar-subbar {
     <div id="v77-s9-daily-host"></div>
     <div id="v90-stylist-host"></div>
     <div id="s6-studio-host" style="margin-bottom:12px;"></div>
+    <div id="v91-makeup-rx"></div>
+    <div id="v91-jewelry-host"></div>
+    <div id="v91-gap-host"></div>
     <div id="v86-rec-host"></div>
     <div id="v86-closet-host"></div>
     <div id="v72-ed-flatlay-host"></div>
@@ -13758,11 +13881,11 @@ function v58GoToStep6() {
     { id: 'jeju',    name: '제주',         lat: 33.50, lon: 126.53 }
   ];
   const V90_W_PRESETS = [
-    { id: 'freeze', label: '영하 한파',     temp: -4, feels: -8, wind: 4.5, precip: 15, code: 3,  tag: '한파' },
-    { id: 'chilly', label: '쌀쌀(1~9°C)',   temp: 5,  feels: 3,  wind: 2.8, precip: 20, code: 2,  tag: '쌀쌀' },
-    { id: 'mild',   label: '선선(10~18°C)', temp: 14, feels: 13, wind: 2.0, precip: 10, code: 1,  tag: '선선' },
-    { id: 'warm',   label: '따뜻(19°C+)',   temp: 22, feels: 22, wind: 1.5, precip: 5,  code: 0,  tag: '따뜻' },
-    { id: 'rain',   label: '비/눈',         temp: 3,  feels: 0,  wind: 4.2, precip: 80, code: 61, tag: '비/눈' }
+    { id: 'freeze', label: '영하 한파',     temp: -4, feels: -8, tmin: -8, tmax: 1,  wind: 4.5, precip: 15, code: 3,  tag: '한파' },
+    { id: 'chilly', label: '쌀쌀(1~9°C)',   temp: 5,  feels: 3,  tmin: -1, tmax: 9,  wind: 2.8, precip: 20, code: 2,  tag: '쌀쌀' },
+    { id: 'mild',   label: '선선(10~18°C)', temp: 14, feels: 13, tmin: 8,  tmax: 19, wind: 2.0, precip: 10, code: 1,  tag: '선선' },
+    { id: 'warm',   label: '따뜻(19°C+)',   temp: 22, feels: 22, tmin: 16, tmax: 25, wind: 1.5, precip: 5,  code: 0,  tag: '따뜻' },
+    { id: 'rain',   label: '비/눈',         temp: 3,  feels: 0,  tmin: 0,  tmax: 6,  wind: 4.2, precip: 80, code: 61, tag: '비/눈' }
   ];
   let v90CityId = 'sejong';
   let v90WeatherMode = 'chilly'; // preset id or 'live'
@@ -13869,7 +13992,7 @@ function v58GoToStep6() {
     v90LiveStatus = `${label} 실시간 날씨 불러오는 중...`;
     v90RenderStylistHub();
     try {
-      const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(3)}&longitude=${lon.toFixed(3)}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,precipitation_probability&timezone=auto`;
+      const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(3)}&longitude=${lon.toFixed(3)}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,precipitation_probability&daily=temperature_2m_max,temperature_2m_min&timezone=auto`;
       const res = await fetch(url, { cache: 'no-store' });
       if (!res.ok) throw new Error('HTTP ' + res.status);
       const data = await res.json();
@@ -13883,6 +14006,8 @@ function v58GoToStep6() {
         wind: Number(cur.wind_speed_10m ?? 0).toFixed(1),
         precip: Math.round(cur.precipitation_probability ?? 0),
         code: Number(cur.weather_code ?? 0),
+        tmax: (data.daily && data.daily.temperature_2m_max && data.daily.temperature_2m_max[0] != null) ? Math.round(data.daily.temperature_2m_max[0]) : Math.round(cur.temperature_2m + 5),
+        tmin: (data.daily && data.daily.temperature_2m_min && data.daily.temperature_2m_min[0] != null) ? Math.round(data.daily.temperature_2m_min[0]) : Math.round(cur.temperature_2m - 4),
         source: 'live'
       };
       v90WeatherMode = 'live';
@@ -13993,7 +14118,439 @@ function v58GoToStep6() {
     });
   }
 
-  try { v90RenderStylistHub(); v86RenderClosetHub(); v86RenderRecsHub(); } catch(_) {}
+  
+  // === v91: 11-Feature Personal Stylist Suite (zero server, localStorage persisted) ===
+  const V91_STORE_KEY = 'msb_v91_state';
+  const V91_TPOS = ['출근 · 미팅', '데이트', '하객 · 모임', '여행', '데일리', '카페', '운동'];
+  const V91_DEFAULT_POUCH = [
+    { id: 'p_base1', cat: '베이스', name: '세미매트 쿠션 21N', hex: '#E8CFC0', tone: '뉴트럴' },
+    { id: 'p_base2', cat: '베이스', name: '글로우 세럼 파데 21W', hex: '#ECD1BA', tone: '웜톤' },
+    { id: 'p_eye1',  cat: '아이',   name: '소프트 토프 팔레트', hex: '#A48C7D', tone: '뉴트럴' },
+    { id: 'p_eye2',  cat: '아이',   name: '모브 애쉬 섀도우',   hex: '#9E8892', tone: '쿨톤' },
+    { id: 'p_chk1',  cat: '치크',   name: '로즈 베이지 블러셔', hex: '#D7A39A', tone: '웜톤' },
+    { id: 'p_chk2',  cat: '치크',   name: '페일 핑크 블러셔',   hex: '#DFB6C0', tone: '쿨톤' },
+    { id: 'p_lip1',  cat: '립',     name: 'MLBB 로즈 틴트',     hex: '#B36C6E', tone: '뉴트럴' },
+    { id: 'p_lip2',  cat: '립',     name: '코랄 피치 립밤',     hex: '#CF7E68', tone: '웜톤' },
+    { id: 'p_lip3',  cat: '립',     name: '모브 와인 립스틱',   hex: '#8C4E5B', tone: '쿨톤' }
+  ];
+  const V91_DEFAULT_JEWELRY = [
+    { id: 'j1', cat: '귀걸이', name: '미니 후프 귀걸이', metal: '실버' },
+    { id: 'j2', cat: '목걸이', name: '슬림 체인 목걸이', metal: '골드' },
+    { id: 'j3', cat: '반지',   name: '씬 레이어드 링',   metal: '실버' },
+    { id: 'j4', cat: '시계',   name: '레더 스트랩 워치', metal: '실버' },
+    { id: 'j5', cat: '팔찌',   name: '체인 브레이슬릿',  metal: '골드' },
+    { id: 'j6', cat: '발찌',   name: '심플 닷 발찌',     metal: '로즈골드' }
+  ];
+
+  function v91TodayStr() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  }
+  function v91LoadState() {
+    try {
+      const raw = localStorage.getItem(V91_STORE_KEY);
+      if (raw) {
+        const p = JSON.parse(raw);
+        return {
+          tpo: p.tpo || '데일리',
+          wornLog: Array.isArray(p.wornLog) ? p.wornLog : [],
+          prefs: p.prefs && typeof p.prefs === 'object' ? p.prefs : { likes: {}, passes: {} },
+          pouch: Array.isArray(p.pouch) && p.pouch.length ? p.pouch : V91_DEFAULT_POUCH.slice(),
+          jewelry: Array.isArray(p.jewelry) && p.jewelry.length ? p.jewelry : V91_DEFAULT_JEWELRY.slice(),
+          calHint: p.calHint || null,
+          lastAutoDate: p.lastAutoDate || '',
+          notifEnabled: !!p.notifEnabled,
+          skipOffset: Number(p.skipOffset || 0)
+        };
+      }
+    } catch (_) {}
+    return {
+      tpo: '데일리',
+      wornLog: [],
+      prefs: { likes: {}, passes: {} },
+      pouch: V91_DEFAULT_POUCH.slice(),
+      jewelry: V91_DEFAULT_JEWELRY.slice(),
+      calHint: null,
+      lastAutoDate: '',
+      notifEnabled: false,
+      skipOffset: 0
+    };
+  }
+  let v91State = v91LoadState();
+  function v91SaveState() {
+    try { localStorage.setItem(V91_STORE_KEY, JSON.stringify(v91State)); } catch (_) {}
+  }
+
+  // #7: 3-day worn cooldown set
+  function v91GetCooldownSet() {
+    const today = new Date(v91TodayStr() + 'T00:00:00');
+    const set = new Set();
+    (v91State.wornLog || []).forEach(entry => {
+      if (!entry || !entry.date || !Array.isArray(entry.items)) return;
+      const d = new Date(entry.date + 'T00:00:00');
+      const diff = Math.round((today - d) / 86400000);
+      if (diff >= 0 && diff < 3) entry.items.forEach(n => set.add(String(n)));
+    });
+    return set;
+  }
+
+  // #6: Zero-server .ics parser -> auto-detect today's TPO
+  function v91ParseIcsToday(text) {
+    const todayCompact = v91TodayStr().replace(/-/g, '');
+    const blocks = String(text || '').split('BEGIN:VEVENT').slice(1);
+    const matches = [];
+    blocks.forEach(blk => {
+      const sumM = blk.match(/SUMMARY(?:;[^:]*)?:([^\r\n]+)/i);
+      const dtM = blk.match(/DTSTART(?:;[^:]*)?:(\d{8})(?:T(\d{4}))?/i);
+      if (!sumM || !dtM) return;
+      if (dtM[1] !== todayCompact) return;
+      const hhmm = dtM[2] ? `${dtM[2].slice(0,2)}:${dtM[2].slice(2,4)}` : '종일';
+      matches.push({ summary: sumM[1].trim(), time: hhmm });
+    });
+    const kwMap = [
+      ['결혼', '하객 · 모임'], ['하객', '하객 · 모임'], ['파티', '하객 · 모임'], ['모임', '하객 · 모임'],
+      ['미팅', '출근 · 미팅'], ['회의', '출근 · 미팅'], ['출근', '출근 · 미팅'], ['발표', '출근 · 미팅'],
+      ['데이트', '데이트'], ['기념일', '데이트'], ['저녁', '데이트'],
+      ['여행', '여행'], ['공항', '여행'], ['출장', '여행'],
+      ['운동', '운동'], ['헬스', '운동'], ['러닝', '운동'], ['필라테스', '운동'], ['요가', '운동'],
+      ['카페', '카페'], ['브런치', '카페']
+    ];
+    for (const ev of matches) {
+      for (const [kw, tpo] of kwMap) {
+        if (ev.summary.includes(kw)) return { ...ev, tpo };
+      }
+    }
+    return matches[0] ? { ...matches[0], tpo: v91State.tpo } : null;
+  }
+
+  // #4: Body & Hair pre-gate context
+  function v91GetBodyHairGate() {
+    const h = (typeof state !== 'undefined' && state.hair) ? state.hair : '단발 보브';
+    const bm = (typeof state !== 'undefined' && state.bm) ? state.bm : {};
+    const height = bm.height || 165;
+    const bodyLabel = (typeof v67GetAutoBodyType === 'function')
+      ? ((typeof V67_BODY_TYPES !== 'undefined' && V67_BODY_TYPES[v67GetAutoBodyType()]) ? V67_BODY_TYPES[v67GetAutoBodyType()].label : '표준')
+      : '표준';
+    const ratioNote = height < 160 ? '크롭·하이웨이스트로 다리 비율 보완' : height > 168 ? '롱코트·와이드핏으로 세로선 강조' : '표준 기장·미디 실루엣 균형';
+    const hairNote = (h.includes('단발') || h.includes('보브') || h.includes('숏'))
+      ? '목선 노출·미니 귀걸이·숄칼라 조화'
+      : (h.includes('포니') || h.includes('번') ? '하이넥·시계/귀걸이 포인트' : '오픈 카라·롱 실루엣 조화');
+    return { hair: h, height, bodyLabel, ratioNote, hairNote };
+  }
+
+  // #5: Daily auto-refresh check
+  function v91CheckDailyAutoRefresh() {
+    const today = v91TodayStr();
+    if (v91State.lastAutoDate !== today) {
+      v91State.lastAutoDate = today;
+      v91State.skipOffset = 0;
+      v91SaveState();
+    }
+  }
+
+  // #1 + #8: Live Outfit- & Skin-Tone-Matched Makeup Recommendation using owned 내 파우치
+  function v91RenderMakeupRx() {
+    const host = document.getElementById('v91-makeup-rx');
+    if (!host) return;
+    const tone = (typeof v90GetToneProfile === 'function') ? v90GetToneProfile() : { label: '뉴트럴', group: 'neutral' };
+    const slots = (typeof v53State !== 'undefined' && v53State.slots) ? v53State.slots : {};
+    const outerHex = (slots.outer && slots.outer.hex) ? slots.outer.hex : '#3B3E44';
+    const outerLum = (() => {
+      const h = outerHex.replace('#', '');
+      if (h.length !== 6) return 0.5;
+      return (0.299*parseInt(h.slice(0,2),16) + 0.587*parseInt(h.slice(2,4),16) + 0.114*parseInt(h.slice(4,6),16)) / 255;
+    })();
+    const tpo = v91State.tpo || '데일리';
+    const baseMood = (tpo === '출근 · 미팅' || tpo === '하객 · 모임' || outerLum < 0.35) ? '세미매트 정돈' : (tpo === '카페' || tpo === '데이트' ? '내추럴 글로우' : '가벼운 톤업');
+
+    function pickCat(cat, fallbackName, fallbackHex) {
+      const owned = (v91State.pouch || []).filter(p => p.cat === cat);
+      const hit = owned.find(p => p.tone === tone.label || (tone.group === 'warm' && p.tone === '웜톤') || (tone.group === 'cool' && p.tone === '쿨톤') || p.tone === '뉴트럴') || owned[0];
+      if (hit) return { name: hit.name, hex: hit.hex, owned: true, tone: hit.tone };
+      return { name: fallbackName, hex: fallbackHex, owned: false, tone: tone.label };
+    }
+    const recs = [
+      { cat: '베이스', sub: baseMood, ...pickCat('베이스', `${baseMood} 21호`, '#E8CFC0') },
+      { cat: '아이',   sub: outerLum < 0.35 ? '음영 포인트' : '데일리 음영', ...pickCat('아이', '소프트 음영 팔레트', '#A48C7D') },
+      { cat: '치크',   sub: tone.group === 'cool' ? '맑은 핑크기' : '은은한 생기기', ...pickCat('치크', '소프트 로즈 블러셔', tone.group === 'cool' ? '#DFB6C0' : '#D7A39A') },
+      { cat: '립',     sub: (tpo === '데이트' || tpo === '하객 · 모임') ? '포인트 발색' : '데일리 발색', ...pickCat('립', 'MLBB 로즈', tone.group === 'cool' ? '#8C4E5B' : '#B36C6E') }
+    ];
+
+    host.innerHTML = `<section class="v91-card" aria-label="옷·배색 맞춤 화장 추천 및 내 파우치">
+      <div class="v91-card-h">
+        <h3>옷·배색 맞춤 화장 추천</h3>
+        <span class="v91-card-sub">${tone.label} · ${tpo} · 상단 컬러 필 실시간 연동</span>
+      </div>
+      <div class="v91-mk-grid">
+        ${recs.map(r => `<div class="v91-mk-box">
+          <span class="v91-mk-dot" style="background:${r.hex};"></span>
+          <div class="v91-mk-info">
+            <small>${r.cat} · ${r.sub}</small>
+            <b>${r.name}</b>
+            <span class="v91-mk-tag${r.owned ? ' owned' : ''}">${r.owned ? '파우치 보유' : '추천 컬러'}</span>
+          </div>
+        </div>`).join('')}
+      </div>
+      <details class="v91-details">
+        <summary><span>내 파우치 등록 / 관리 (${v91State.pouch.length}개)</span><span style="font-size:10px;color:#787166;">펼치기 ▾</span></summary>
+        <div class="v91-form-row">
+          <select class="v91-inp" id="v91-p-cat"><option value="베이스">베이스</option><option value="아이">아이</option><option value="치크">치크</option><option value="립">립</option></select>
+          <input class="v91-inp" id="v91-p-name" placeholder="제품명 (예: 로즈 틴트)" style="flex:1 1 130px;" />
+          <input class="v91-inp" id="v91-p-hex" type="color" value="#B36C6E" style="width:34px;height:28px;padding:2px;" />
+          <select class="v91-inp" id="v91-p-tone"><option value="뉴트럴">뉴트럴</option><option value="웜톤">웜톤</option><option value="쿨톤">쿨톤</option></select>
+          <button type="button" class="v91-btn-ghost" id="v91-p-add">추가</button>
+        </div>
+        <div class="v91-chip-list">
+          ${v91State.pouch.map(p => `<span class="v91-owned-chip"><i style="background:${p.hex};"></i>${p.cat}: ${p.name}<button type="button" data-v91-del-p="${p.id}" aria-label="삭제">×</button></span>`).join('')}
+        </div>
+      </details>
+    </section>`;
+
+    host.querySelector('#v91-p-add')?.addEventListener('click', () => {
+      const cat = host.querySelector('#v91-p-cat').value;
+      const name = (host.querySelector('#v91-p-name').value || '').trim();
+      const hex = host.querySelector('#v91-p-hex').value || '#B36C6E';
+      const tn = host.querySelector('#v91-p-tone').value;
+      if (!name) return;
+      v91State.pouch.unshift({ id: 'p_' + Date.now(), cat, name, hex, tone: tn });
+      v91SaveState();
+      v91RenderMakeupRx();
+    });
+    host.querySelectorAll('[data-v91-del-p]').forEach(btn => btn.addEventListener('click', () => {
+      v91State.pouch = v91State.pouch.filter(p => p.id !== btn.dataset.v91DelP);
+      v91SaveState();
+      v91RenderMakeupRx();
+    }));
+  }
+
+  // #3: Jewelry / Accessories / Shoes custom matching & registry
+  function v91RenderJewelryHub() {
+    const host = document.getElementById('v91-jewelry-host');
+    if (!host) return;
+    const tone = (typeof v90GetToneProfile === 'function') ? v90GetToneProfile() : { group: 'neutral' };
+    const gate = v91GetBodyHairGate();
+    const wx = (typeof v90GetActiveWeather === 'function') ? v90GetActiveWeather() : { temp: 10, precip: 0, code: 0 };
+    const wCat = (typeof v90ClassifyWeather === 'function') ? v90ClassifyWeather(wx) : 'mild';
+    const prefMetal = tone.group === 'warm' ? '골드' : (tone.group === 'cool' ? '실버' : '실버 · 로즈골드');
+    const shoeRec = (wCat === 'rain' || wCat === 'freeze' || wCat === 'chilly') ? '앵클부츠' : (v91State.tpo === '운동' ? '스니커즈' : (v91State.tpo === '하객 · 모임' || v91State.tpo === '데이트' ? '구두 · 로퍼' : '로퍼 · 스니커즈'));
+    const ownedMatch = (v91State.jewelry || []).filter(j => {
+      if (gate.hair.includes('단발') && j.cat === '귀걸이') return true;
+      if (v91State.tpo === '출근 · 미팅' && (j.cat === '시계' || j.cat === '반지')) return true;
+      return prefMetal.includes(j.metal);
+    }).slice(0, 4);
+
+    host.innerHTML = `<section class="v91-card" aria-label="주얼리 악세사리 신발 맞춤 매칭">
+      <div class="v91-card-h">
+        <h3>주얼리 · 악세사리 · 슈즈 맞춤 추천</h3>
+        <span class="v91-card-sub">추천 메탈: <b>${prefMetal}</b> · 슈즈: <b>${shoeRec}</b></span>
+      </div>
+      <div class="v91-jw-chips">
+        ${(ownedMatch.length ? ownedMatch : v91State.jewelry.slice(0,3)).map(j => `<span class="v91-jw-pill">${j.cat} · ${j.name} <small style="color:#787166;">(${j.metal})</small></span>`).join('')}
+        <span class="v91-jw-pill" style="background:#1b1a17;color:#fff;border-color:#1b1a17;">신발 · ${shoeRec}</span>
+      </div>
+      <details class="v91-details">
+        <summary><span>내 주얼리 · 악세사리 등록 (${v91State.jewelry.length}개)</span><span style="font-size:10px;color:#787166;">반지·귀걸이·목걸이·시계·팔찌·발찌 ▾</span></summary>
+        <div class="v91-form-row">
+          <select class="v91-inp" id="v91-j-cat"><option>귀걸이</option><option>목걸이</option><option>반지</option><option>시계</option><option>팔찌</option><option>발찌</option></select>
+          <input class="v91-inp" id="v91-j-name" placeholder="아이템명 (예: 진주 스터드)" style="flex:1 1 130px;" />
+          <select class="v91-inp" id="v91-j-metal"><option>골드</option><option>실버</option><option>로즈골드</option></select>
+          <button type="button" class="v91-btn-ghost" id="v91-j-add">추가</button>
+        </div>
+        <div class="v91-chip-list">
+          ${v91State.jewelry.map(j => `<span class="v91-owned-chip">${j.cat} · ${j.name} (${j.metal})<button type="button" data-v91-del-j="${j.id}" aria-label="삭제">×</button></span>`).join('')}
+        </div>
+      </details>
+    </section>`;
+
+    host.querySelector('#v91-j-add')?.addEventListener('click', () => {
+      const cat = host.querySelector('#v91-j-cat').value;
+      const name = (host.querySelector('#v91-j-name').value || '').trim();
+      const metal = host.querySelector('#v91-j-metal').value;
+      if (!name) return;
+      v91State.jewelry.unshift({ id: 'j_' + Date.now(), cat, name, metal });
+      v91SaveState();
+      v91RenderJewelryHub();
+    });
+    host.querySelectorAll('[data-v91-del-j]').forEach(btn => btn.addEventListener('click', () => {
+      v91State.jewelry = v91State.jewelry.filter(j => j.id !== btn.dataset.v91DelJ);
+      v91SaveState();
+      v91RenderJewelryHub();
+    }));
+  }
+
+  // #9: Smart Gap Shopping Report (top 1-2 missing items unlocking most new 3/3 outfits)
+  function v91RenderGapReport() {
+    const host = document.getElementById('v91-gap-host');
+    if (!host) return;
+    const rules = (typeof v55StylingRules !== 'undefined' && v55StylingRules && Array.isArray(v55StylingRules.verifiedFormulas))
+      ? v55StylingRules.verifiedFormulas : [];
+    const closet = (typeof v84GetClosetItems === 'function') ? v84GetClosetItems() : [];
+    const slotKR = { outer: '아우터', top: '상의', bottom: '하의' };
+    const missingMap = {};
+    rules.forEach(f => {
+      const misses = [];
+      ['outer','top','bottom'].forEach(sk => {
+        const targets = (typeof v86ParseTargets === 'function') ? v86ParseTargets(f[sk]) : [{ label: f[sk], hex: '#8C8F94' }];
+        const cands = closet.filter(it => (it.slot || 'top') === sk);
+        let bestD = 9999;
+        targets.forEach(tg => cands.forEach(it => {
+          const d = (typeof v86ColorDist === 'function') ? v86ColorDist(it.hex, tg.hex) : 999;
+          if (d < bestD) bestD = d;
+        }));
+        if (bestD > 82) misses.push({ slot: sk, label: targets[0].label });
+      });
+      if (misses.length === 1) {
+        const k = `${misses[0].label} ${slotKR[misses[0].slot]}`;
+        missingMap[k] = (missingMap[k] || 0) + 1;
+      }
+    });
+    const topGaps = Object.entries(missingMap).sort((a,b) => b[1] - a[1]).slice(0, 2);
+    if (!topGaps.length) {
+      host.innerHTML = `<section class="v91-card"><div class="v91-card-h"><h3>빈틈 1개 스마트 쇼핑 리포트</h3><span class="v91-card-sub">현재 옷장으로 주요 컬러 공식을 모두 완성할 수 있어요!</span></div></section>`;
+      return;
+    }
+    host.innerHTML = `<section class="v91-card" aria-label="빈틈 1개 스마트 쇼핑 리포트">
+      <div class="v91-card-h">
+        <h3>빈틈 1개 스마트 쇼핑 리포트</h3>
+        <span class="v91-card-sub">딱 1개만 채우면 바로 열리는 신규 코디</span>
+      </div>
+      <div class="v91-gap-grid">
+        ${topGaps.map(([itemLabel, cnt]) => `<div class="v91-gap-card">
+          <div><b style="font-size:12px;color:#1b1a17;">${itemLabel} 1개</b><div style="font-size:10px;color:#787166;margin-top:2px;">내 옷장 빈틈 보완 추천</div></div>
+          <span class="v91-gap-num">새 코디 +${cnt}개</span>
+        </div>`).join('')}
+      </div>
+    </section>`;
+  }
+
+  // Upgrade v90RenderStylistHub to include #2 TPO, #4 Body/Hair pre-gate, #5 Auto-refresh/Notif, #6 .ics, #7 Worn cooldown, #10 Feedback, #11 Diurnal tip
+  const _v90OrigRender = v90RenderStylistHub;
+  v90RenderStylistHub = function() {
+    v91CheckDailyAutoRefresh();
+    _v90OrigRender();
+    const host = document.getElementById('v90-stylist-host');
+    if (!host) return;
+    const panel = host.querySelector('.v90-panel');
+    if (!panel) return;
+    const gate = v91GetBodyHairGate();
+    const wx = v90GetActiveWeather();
+    const tmin = (wx.tmin != null) ? wx.tmin : (wx.temp - 4);
+    const tmax = (wx.tmax != null) ? wx.tmax : (wx.temp + 5);
+    const diff = tmax - tmin;
+    const cooldownSet = v91GetCooldownSet();
+    const dailyTime = (typeof v77GetDailyTimeStr === 'function') ? v77GetDailyTimeStr() : '07:30';
+
+    // #4 Pre-gate pill + #11 Diurnal pill + #2 TPO chips + #6 .ics upload
+    const topInsert = document.createElement('div');
+    topInsert.innerHTML = `
+      <div class="v91-gate-pill"><b>체형·헤어 선행 반영</b><span>${gate.bodyLabel} · ${gate.height}cm (${gate.ratioNote}) · ${gate.hair} (${gate.hairNote})</span></div>
+      ${diff >= 8 ? `<div class="v91-diurnal-pill"><span>일교차 ${diff}°C (${tmin}°~${tmax}°C)</span><span>· 낮엔 단독, 아침·저녁엔 아우터+머플러 레이어링을 챙기세요</span></div>` : ''}
+      ${v91State.calHint ? `<div class="v91-cal-hint">캘린더 감지: ${v91State.calHint.time} ${v91State.calHint.summary} → <b>${v91State.calHint.tpo}</b> 자동 선택</div>` : ''}
+      <div class="v91-tpo-row">
+        ${V91_TPOS.map(t => `<button type="button" class="v91-tpo-chip${v91State.tpo === t ? ' on' : ''}" data-v91-tpo="${t}">${t}</button>`).join('')}
+        <label class="v91-ics-btn">캘린더(.ics)<input type="file" accept=".ics,text/calendar" style="display:none;" id="v91-ics-inp"></label>
+      </div>
+    `;
+    const presetRow = panel.querySelector('.v90-preset-row');
+    if (presetRow) panel.insertBefore(topInsert, presetRow);
+
+    // #7 Worn button + #10 Like/Pass feedback + #5 Auto-refresh/Notification meta
+    const botInsert = document.createElement('div');
+    botInsert.innerHTML = `
+      <div class="v91-action-row">
+        <button type="button" class="v91-btn-ghost" id="v91-mark-worn">오늘 입기 확정</button>
+        <button type="button" class="v91-btn-ghost" id="v91-fb-like">입었어요</button>
+        <button type="button" class="v91-btn-ghost" id="v91-fb-pass">패스</button>
+        ${cooldownSet.size ? `<span style="font-size:10px;color:#787166;">최근 3일 착용 ${cooldownSet.size}종 쿨타임</span><button type="button" class="v91-btn-ghost" id="v91-reset-worn" style="padding:3px 7px;font-size:9.5px;">초기화</button>` : ''}
+      </div>
+      <div class="v91-meta-bar">
+        <span>매일 ${dailyTime} 자동 갱신 (오늘 기준: ${v91State.lastAutoDate})</span>
+        <span style="display:inline-flex;align-items:center;gap:6px;">
+          <button type="button" class="v91-btn-ghost" id="v91-notif-btn" style="padding:3px 8px;font-size:10px;">${v91State.notifEnabled ? '브라우저 알림 켜짐' : '브라우저 알림 켜기'}</button>
+          <span>(앱 종료 시 푸시는 .ics 일정 알림 사용)</span>
+        </span>
+      </div>
+    `;
+    const statusNote = panel.querySelector('.v90-status-note');
+    if (statusNote) panel.insertBefore(botInsert, statusNote);
+
+    topInsert.querySelectorAll('[data-v91-tpo]').forEach(b => b.addEventListener('click', () => {
+      v91State.tpo = b.dataset.v91Tpo;
+      v91SaveState();
+      v90RenderStylistHub();
+      v91RenderMakeupRx();
+      v91RenderJewelryHub();
+    }));
+    topInsert.querySelector('#v91-ics-inp')?.addEventListener('change', (ev) => {
+      const f = ev.target.files && ev.target.files[0];
+      if (!f) return;
+      const r = new FileReader();
+      r.onload = (e) => {
+        const hit = v91ParseIcsToday(e.target.result);
+        if (hit) {
+          v91State.calHint = hit;
+          v91State.tpo = hit.tpo;
+          v91SaveState();
+          if (typeof toast === 'function') toast(`오늘 일정 '${hit.summary}' 기준으로 TPO를 맞췄어요.`);
+        } else {
+          if (typeof toast === 'function') toast('오늘 날짜의 일정을 찾지 못했어요.');
+        }
+        v90RenderStylistHub();
+        v91RenderMakeupRx();
+        v91RenderJewelryHub();
+      };
+      r.readAsText(f);
+    });
+    botInsert.querySelector('#v91-mark-worn')?.addEventListener('click', () => {
+      const slots = (typeof v53State !== 'undefined' && v53State.slots) ? v53State.slots : {};
+      const worn = ['outer','top','bottom'].map(sk => slots[sk] && slots[sk].name).filter(Boolean);
+      v91State.wornLog.unshift({ date: v91TodayStr(), items: worn });
+      v91State.wornLog = v91State.wornLog.slice(0, 14);
+      v91SaveState();
+      if (typeof toast === 'function') toast('오늘 입은 옷을 기록했어요 (3일간 중복 회피).');
+      v90RenderStylistHub();
+    });
+    botInsert.querySelector('#v91-reset-worn')?.addEventListener('click', () => {
+      v91State.wornLog = [];
+      v91SaveState();
+      v90RenderStylistHub();
+    });
+    botInsert.querySelector('#v91-fb-like')?.addEventListener('click', () => {
+      const key = v91State.tpo;
+      v91State.prefs.likes[key] = (v91State.prefs.likes[key] || 0) + 1;
+      v91SaveState();
+      if (typeof toast === 'function') toast('취향 선호를 반영했어요.');
+      v90RenderStylistHub();
+    });
+    botInsert.querySelector('#v91-fb-pass')?.addEventListener('click', () => {
+      const key = v91State.tpo;
+      v91State.prefs.passes[key] = (v91State.prefs.passes[key] || 0) + 1;
+      v91State.skipOffset = (v91State.skipOffset || 0) + 1;
+      v91SaveState();
+      if (typeof toast === 'function') toast('패스 기록을 반영해 다음 추천을 준비했어요.');
+      v90RenderStylistHub();
+    });
+    botInsert.querySelector('#v91-notif-btn')?.addEventListener('click', async () => {
+      if (typeof Notification === 'undefined') {
+        if (typeof toast === 'function') toast('이 브라우저는 알림을 지원하지 않아요. .ics 일정을 이용해 주세요.');
+        return;
+      }
+      const perm = await Notification.requestPermission();
+      v91State.notifEnabled = (perm === 'granted');
+      v91SaveState();
+      v90RenderStylistHub();
+    });
+  };
+  // Re-render live makeup rx whenever 3-tier color pills update
+  const _v91OrigRenderStudio = (typeof renderColorStyleStudio === 'function') ? renderColorStyleStudio : null;
+  if (_v91OrigRenderStudio) {
+    renderColorStyleStudio = function() {
+      _v91OrigRenderStudio();
+      try { v91RenderMakeupRx(); v91RenderJewelryHub(); } catch (_) {}
+    };
+  }
+
+  try { v90RenderStylistHub(); v91RenderMakeupRx(); v91RenderJewelryHub(); v91RenderGapReport(); v86RenderClosetHub(); v86RenderRecsHub(); } catch(_) {}
 
 })();
 </script>
