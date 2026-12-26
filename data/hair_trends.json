@@ -1,153 +1,762 @@
 {
-  "schemaVersion": "3.2",
-  "updatedAt": "2026-12-26T01:54:45Z",
-  "source": "jarvis-luna",
+  "schemaVersion": "3.3",
+  "updatedAt": "2026-12-26T02:02:00Z",
+  "source": "jarvis-luna (hair_design + magazine RSS)",
+  "totalCount": 36,
   "items": [
     {
-      "id": "personal_hair-f964816a",
+      "id": "short_bob_4476cf40",
+      "category": "short_bob",
+      "title": "미용실 예약 전 무조건 정독해야 할 2026 최신 단발 트렌드",
+      "name": "2026 최신 단발 트렌드",
+      "source": "ELLE KOREA",
+      "url": "https://www.elle.co.kr/article/1904074",
+      "sourceUrl": "https://www.elle.co.kr/article/1904074",
+      "published_at": "2026-06-08",
+      "publishedAt": "2026-06-08",
+      "gender_hint": "F",
       "gender": "female",
-      "name": "퍼스널 헤어 컨설팅",
-      "length": "medium",
-      "tag": "맞춤·얼굴형",
-      "faceShapes": [
-        "계란형",
-        "둥근형",
-        "각진형",
-        "하트형"
-      ],
-      "season": "사계절",
-      "source": "잡포스트",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6MjhEdTlIRDBsWXlYdEQybWN3eGhqdFZVWWhoam1hZEdDM3BmWklUSnJDdS1vU3ZfWHNBcnQtbGRRQXk1OHc4bkVtTTJtX1RObzQtMXozMDVYaTdQdUJNdE9YMktnTjlaVll6YzFR0gFyQVVfeXFMTjY3Z2c3ZlhHQkk4a3BGOG9PZktiZnFNWklfRkF0TUFkN2ZHV2tKekVMVExBVGdsbWtCUExPUlBqOThIaDRDc3JnR3ZSOS1DeXp3eC1kMFA2NzBHenlGU0VxdDNIUXdlb1RaTXE3cFFvWmxR?oc=5",
-      "publishedAt": "Wed, 15 Apr 2026 07:00:00 GMT"
-    },
-    {
-      "id": "medium_bob-f0eca76d",
-      "gender": "female",
-      "name": "중단발 트렌드",
-      "length": "medium",
-      "tag": "내추럴·데일리",
-      "faceShapes": [
-        "계란형",
-        "둥근형",
-        "하트형"
-      ],
-      "season": "사계절",
-      "source": "W Korea",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingJBVV95cUxQMTZaelFGbnpxRDBZV0lKQVpfamdJemZDZjBmVWMza2o4Tlg4X2pXaHpLR0IwTVVqVU4ycVRJUGRUNzF5MVAxbE85RGZ4cktYQVVXZ2Fsc2ZKbHVEU0dQQ24xeS1oTmZqQldGbXdYMDI5NXRTN0I4eW8zUE9DY1lISU50dGNaOHZVVHExclhuT0gzZ2xmSjk0S1lPOEdZZWZsYUNsZ1BIMVF4N2dsNzF5am9SVklKRjJJQ0I2ek1CaTJjYWZRZU9ZcHRFWTVqT0cyVUxsWW1lX0I4TlJ2TlJta0YyRHFLa3pDZGt3em1aUVE5TDBsOE9aTE1KLTJtWjhya3BoRGNwQ1UxZThsZUpzTUxCMEV1UENtb0lSYi1R?oc=5",
-      "publishedAt": "Tue, 25 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "id": "short_bob-f0eca76d",
-      "gender": "female",
-      "name": "단발 트렌드",
       "length": "short",
-      "tag": "트렌드·산뜻",
+      "tag": "단발 트렌드",
       "faceShapes": [
-        "계란형",
-        "하트형",
-        "긴얼굴형"
+        "oval",
+        "round",
+        "square"
       ],
-      "season": "봄·여름",
-      "source": "W Korea",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingJBVV95cUxQMTZaelFGbnpxRDBZV0lKQVpfamdJemZDZjBmVWMza2o4Tlg4X2pXaHpLR0IwTVVqVU4ycVRJUGRUNzF5MVAxbE85RGZ4cktYQVVXZ2Fsc2ZKbHVEU0dQQ24xeS1oTmZqQldGbXdYMDI5NXRTN0I4eW8zUE9DY1lISU50dGNaOHZVVHExclhuT0gzZ2xmSjk0S1lPOEdZZWZsYUNsZ1BIMVF4N2dsNzF5am9SVklKRjJJQ0I2ek1CaTJjYWZRZU9ZcHRFWTVqT0cyVUxsWW1lX0I4TlJ2TlJta0YyRHFLa3pDZGt3em1aUVE5TDBsOE9aTE1KLTJtWjhya3BoRGNwQ1UxZThsZUpzTUxCMEV1UENtb0lSYi1R?oc=5",
-      "publishedAt": "Tue, 25 Aug 2026 07:00:00 GMT"
+      "season": "2026"
     },
     {
-      "id": "mens_trend-8a0c5cd6",
+      "id": "short_bob_6dad554b",
+      "category": "short_bob",
+      "title": "2026 단발 트렌드 얼마나 멋진지 감도 안 옴 (사이드 스웹 픽시컷)",
+      "name": "사이드 스웹 픽시컷",
+      "source": "ELLE KOREA",
+      "url": "https://www.elle.co.kr/article/1895557",
+      "sourceUrl": "https://www.elle.co.kr/article/1895557",
+      "published_at": "2026-01-19",
+      "publishedAt": "2026-01-19",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "short",
+      "tag": "픽시·단발",
+      "faceShapes": [
+        "oval",
+        "heart"
+      ],
+      "season": "2026"
+    },
+    {
+      "id": "perm_wave_a5994e30",
+      "category": "perm_wave",
+      "title": "새해에 이 머리 스타일이 유행하는 꿈을 꿨어요 (아메리칸 빈티지 펌)",
+      "name": "아메리칸 빈티지 펌",
+      "source": "ELLE KOREA",
+      "url": "https://www.elle.co.kr/article/1894366",
+      "sourceUrl": "https://www.elle.co.kr/article/1894366",
+      "published_at": "2025-12-29",
+      "publishedAt": "2025-12-29",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "medium",
+      "tag": "빈티지 펌",
+      "faceShapes": [
+        "oval",
+        "round",
+        "long"
+      ],
+      "season": "2026"
+    },
+    {
+      "id": "long_layered_c78a20a8",
+      "category": "long_layered",
+      "title": "올가을 긴 머리를 코트 안에 넣어야 하는 이유",
+      "name": "코트 안 긴머리 스타일링",
+      "source": "ELLE KOREA",
+      "url": "https://www.elle.co.kr/article/1911090",
+      "sourceUrl": "https://www.elle.co.kr/article/1911090",
+      "published_at": "2026-10-08",
+      "publishedAt": "2026-10-08",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "long",
+      "tag": "긴머리 연출",
+      "faceShapes": [
+        "oval",
+        "long",
+        "round"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "perm_wave_7be3d64d",
+      "category": "perm_wave",
+      "title": "장원영도 카즈하도 모두 저장! 겨울 펌 스타일 (루즈 S컬)",
+      "name": "루즈 S컬 겨울 펌",
+      "source": "ELLE KOREA",
+      "url": "https://www.elle.co.kr/article/1892538",
+      "sourceUrl": "https://www.elle.co.kr/article/1892538",
+      "published_at": "2025-11-28",
+      "publishedAt": "2025-11-28",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "long",
+      "tag": "겨울 펌",
+      "faceShapes": [
+        "oval",
+        "square",
+        "long"
+      ],
+      "season": "2025/26 F/W"
+    },
+    {
+      "id": "bangs_color_631bd617",
+      "category": "bangs_color",
+      "title": "형형색색 물든 단풍잎처럼! 스타의 NEW 헤어 컬러 (레드 브라운)",
+      "name": "레드 브라운 염색",
+      "source": "ELLE KOREA",
+      "url": "https://www.elle.co.kr/article/81735",
+      "sourceUrl": "https://www.elle.co.kr/article/81735",
+      "published_at": "2023-10-30",
+      "publishedAt": "2023-10-30",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "long",
+      "tag": "헤어 컬러",
+      "faceShapes": [
+        "oval",
+        "warm"
+      ],
+      "season": "F/W"
+    },
+    {
+      "id": "short_bob_90896dcb",
+      "category": "short_bob",
+      "title": "어디까지 올라가는 거예요? 더 짧아지는 2027 단발 (빅시 컷)",
+      "name": "빅시 컷(Bixie Cut)",
+      "source": "Harper's Bazaar Korea",
+      "url": "https://www.harpersbazaar.co.kr/article/1913369",
+      "sourceUrl": "https://www.harpersbazaar.co.kr/article/1913369",
+      "published_at": "2026-11-20",
+      "publishedAt": "2026-11-20",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "short",
+      "tag": "빅시컷·숏단발",
+      "faceShapes": [
+        "oval",
+        "heart",
+        "diamond"
+      ],
+      "season": "2026/27"
+    },
+    {
+      "id": "short_bob_74751a08",
+      "category": "short_bob",
+      "title": "화사·류혜영·릴리 콜린스, 분위기 있는 여자 셀럽들이 선택한 요즘 보브컷",
+      "name": "클래식 보브컷",
+      "source": "Harper's Bazaar Korea",
+      "url": "https://www.harpersbazaar.co.kr/article/1894504",
+      "sourceUrl": "https://www.harpersbazaar.co.kr/article/1894504",
+      "published_at": "2026-01-02",
+      "publishedAt": "2026-01-02",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "short",
+      "tag": "보브컷",
+      "faceShapes": [
+        "oval",
+        "square",
+        "heart"
+      ],
+      "season": "2026"
+    },
+    {
+      "id": "short_bob_7c60b389",
+      "category": "short_bob",
+      "title": "뻗친 머리가 이렇게 예쁠 일? 윤아·우기·사쿠라의 단발 스타일 3 (플릭트 보브)",
+      "name": "플릭트 보브(Flicked Bob)",
+      "source": "Harper's Bazaar Korea",
+      "url": "https://www.harpersbazaar.co.kr/article/1915020",
+      "sourceUrl": "https://www.harpersbazaar.co.kr/article/1915020",
+      "published_at": "2026-12-18",
+      "publishedAt": "2026-12-18",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "medium",
+      "tag": "플릭트 보브",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "perm_wave_031415f6",
+      "category": "perm_wave",
+      "title": "겨울에 더 예쁜 히피펌, 김고은·이세영·김민하는 이렇게 연출합니다",
+      "name": "겨울 히피펌·처피뱅",
+      "source": "Harper's Bazaar Korea",
+      "url": "https://www.harpersbazaar.co.kr/article/1915283",
+      "sourceUrl": "https://www.harpersbazaar.co.kr/article/1915283",
+      "published_at": "2026-12-21",
+      "publishedAt": "2026-12-21",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "long",
+      "tag": "히피펌·처피뱅",
+      "faceShapes": [
+        "oval",
+        "round",
+        "long"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "perm_wave_b9b8145d",
+      "category": "perm_wave",
+      "title": "윈터·모모·사나처럼, 긴 머리 분위기 바꾸는 펌 7가지",
+      "name": "긴머리 웨이브 펌 7",
+      "source": "Harper's Bazaar Korea",
+      "url": "https://www.harpersbazaar.co.kr/article/1911025",
+      "sourceUrl": "https://www.harpersbazaar.co.kr/article/1911025",
+      "published_at": "2026-10-07",
+      "publishedAt": "2026-10-07",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "long",
+      "tag": "긴머리 펌",
+      "faceShapes": [
+        "oval",
+        "square",
+        "long"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "long_layered_3c1ffb7c",
+      "category": "long_layered",
+      "title": "드라이 안 해도 멋스러운 보헤미안 롱 웨이브",
+      "name": "보헤미안 롱 웨이브",
+      "source": "Harper's Bazaar Korea",
+      "url": "https://www.harpersbazaar.co.kr/article/1911398",
+      "sourceUrl": "https://www.harpersbazaar.co.kr/article/1911398",
+      "published_at": "2026-10-16",
+      "publishedAt": "2026-10-16",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "long",
+      "tag": "롱 웨이브",
+      "faceShapes": [
+        "oval",
+        "long",
+        "square"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "bangs_color_e05e42fc",
+      "category": "bangs_color",
+      "title": "긴 앞머리도 트렌드, 손질 거의 필요 없는 앞머리 5",
+      "name": "긴 앞머리 트렌드 5",
+      "source": "Cosmopolitan Korea",
+      "url": "https://www.cosmopolitan.co.kr/article/1912666",
+      "sourceUrl": "https://www.cosmopolitan.co.kr/article/1912666",
+      "published_at": "2026-11-05",
+      "publishedAt": "2026-11-05",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "medium",
+      "tag": "앞머리",
+      "faceShapes": [
+        "oval",
+        "round",
+        "square"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "bangs_color_2fe0ff76",
+      "category": "bangs_color",
+      "title": "올가을엔 앞머리 자를 결심! 10살 어려 보이는 셀럽들의 뱅 스타일 4 (슬릭뱅)",
+      "name": "슬릭뱅·사이드뱅",
+      "source": "Cosmopolitan Korea",
+      "url": "https://www.cosmopolitan.co.kr/article/1910942",
+      "sourceUrl": "https://www.cosmopolitan.co.kr/article/1910942",
+      "published_at": "2026-10-06",
+      "publishedAt": "2026-10-06",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "medium",
+      "tag": "뱅 스타일",
+      "faceShapes": [
+        "oval",
+        "long",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "men_2231b2c8",
+      "category": "men",
+      "title": "요즘 남자들은 이렇게 관리합니다! 하반기 뷰티 트렌드 5 (소프트 멀릿)",
+      "name": "소프트 멀릿",
+      "source": "Cosmopolitan Korea",
+      "url": "https://www.cosmopolitan.co.kr/article/1909024",
+      "sourceUrl": "https://www.cosmopolitan.co.kr/article/1909024",
+      "published_at": "2026-09-06",
+      "publishedAt": "2026-09-06",
+      "gender_hint": "M",
       "gender": "male",
-      "name": "남자 헤어 트렌드",
-      "length": "short",
-      "tag": "댄디·트렌드",
-      "faceShapes": [
-        "계란형",
-        "둥근형",
-        "각진형"
-      ],
-      "season": "사계절",
-      "source": "뉴스와이어",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xazJ2RDAyR3hmTnlXVExvQWNNVGI1eEdZbE5CSmlGWkhXUW1RdFBlWVFBa2NiUC12X1N0Q3JSNVNxV2ZPWVViRnp1anQ3djlPVGxzTnBvOENyVGpoYXo4?oc=5",
-      "publishedAt": "Tue, 19 May 2026 07:00:00 GMT"
-    },
-    {
-      "id": "short_bob-0c9c6bf8",
-      "gender": "female",
-      "name": "단발 트렌드",
-      "length": "short",
-      "tag": "트렌드·산뜻",
-      "faceShapes": [
-        "계란형",
-        "하트형",
-        "긴얼굴형"
-      ],
-      "season": "봄·여름",
-      "source": "코스모폴리탄 코리아",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01LVhaNnozaGc0dnhfUm0zZGRBekpYTnYzTFM4US12SURTempuZXh2eGt0cmtLYzJybUREamdSNG9VcV9jUnNmSUNFUjhQeTJjZDhtYUw0akJMdw?oc=5",
-      "publishedAt": "Thu, 18 Jun 2026 07:00:00 GMT"
-    },
-    {
-      "id": "tailored_balance-1e05debd",
-      "gender": "female",
-      "name": "테일러드 밸런스 (F/W)",
       "length": "medium",
-      "tag": "얼굴비율·컨투어",
+      "tag": "남자 헤어",
       "faceShapes": [
-        "계란형",
-        "둥근형",
-        "긴얼굴형"
+        "oval",
+        "round",
+        "square"
       ],
-      "season": "가을·겨울",
-      "source": "코스인코리아닷컴",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WYkRmZ3BtdklhVFpxOGNTcG5LY01QSEFDdlNoLWU2MG95NXFkNXFCQXFPNTJaMWJ1VWU4MllaY21WbTR1NU1RWkMyNXh4RWs1emthUmttZXhFRWticTdRWg?oc=5",
-      "publishedAt": "Thu, 01 Oct 2026 07:00:00 GMT"
+      "season": "2026 F/W"
     },
     {
-      "id": "personal_hair-fa9d1acc",
-      "gender": "female",
-      "name": "퍼스널 헤어 컨설팅",
-      "length": "medium",
-      "tag": "맞춤·얼굴형",
-      "faceShapes": [
-        "계란형",
-        "둥근형",
-        "각진형",
-        "하트형"
-      ],
-      "season": "사계절",
-      "source": "Navercorp",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBadFRjNTJMelhXMm1mMlhzV3ZLNm9ueFBFWDdNZTd3NDJMMlhqa1hUcVRBWXFjeHBKb2I1R2tDU3JpOEw0S3phSkdHVzN3RVhxMms2Vk8xbnVXQTU4UGx1c3RoUU82eUNPbURCRmVR?oc=5",
-      "publishedAt": "Sun, 16 Mar 2025 07:00:00 GMT"
-    },
-    {
-      "id": "mens_trend-40a768f6",
+      "id": "men_cca2043b",
+      "category": "men",
+      "title": "허남준 얼굴 분석으로 알아보는 남자 앞머리 헤어스타일 (덮머 vs 깐머)",
+      "name": "남자 앞머리 덮머·깐머",
+      "source": "Cosmopolitan Korea",
+      "url": "https://www.cosmopolitan.co.kr/article/1904202",
+      "sourceUrl": "https://www.cosmopolitan.co.kr/article/1904202",
+      "published_at": "2026-06-13",
+      "publishedAt": "2026-06-13",
+      "gender_hint": "M",
       "gender": "male",
-      "name": "남자 헤어 트렌드",
       "length": "short",
-      "tag": "댄디·트렌드",
+      "tag": "남자 앞머리",
       "faceShapes": [
-        "계란형",
-        "둥근형",
-        "각진형"
+        "oval",
+        "long",
+        "square"
       ],
-      "season": "사계절",
+      "season": "2026"
+    },
+    {
+      "id": "men_d0e48b44",
+      "category": "men",
+      "title": "내 남자친구가 해줬으면 하는 2026년 헤어 트렌드 (댄디 컷·내추럴 텍스처)",
+      "name": "2026 F/W 남자 댄디컷",
       "source": "Marie Claire Korea",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qRTB6VWVseXVOZ2dueldtQ0NnSThxSEJ2VkhWdEFDeHdJUGRBX0tTaUQtcm5aNGdoZWVnQ1ZaWnZqUG5saDZlOWQ2Nm5GUUUxbDZQN3lWdjJxMWNnYW5KR1hfbHlJOTZsS01zZFFsOHdWLXZmV1gxdElkcHM?oc=5",
-      "publishedAt": "Mon, 14 Sep 2026 07:00:00 GMT"
+      "url": "https://www.marieclairekorea.com/beauty/2026/09/2026-fw-mens-hair-trend/",
+      "sourceUrl": "https://www.marieclairekorea.com/beauty/2026/09/2026-fw-mens-hair-trend/",
+      "published_at": "2026-09-14",
+      "publishedAt": "2026-09-14",
+      "gender_hint": "M",
+      "gender": "male",
+      "length": "short",
+      "tag": "남자 댄디컷",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
     },
     {
-      "id": "short_bob-43497621",
+      "id": "medium_79376527",
+      "category": "medium",
+      "title": "올여름엔 가볍게 카리나 단발 어때요? (레이어드 단발·단발펌)",
+      "name": "레이어드 단발·단발펌",
+      "source": "Marie Claire Korea",
+      "url": "https://www.marieclairekorea.com/newnew/2025/05/masters_pieces_ver-1/",
+      "sourceUrl": "https://www.marieclairekorea.com/newnew/2025/05/masters_pieces_ver-1/",
+      "published_at": "2025-05-12",
+      "publishedAt": "2025-05-12",
+      "gender_hint": "F",
       "gender": "female",
-      "name": "단발 트렌드",
-      "length": "short",
-      "tag": "트렌드·산뜻",
+      "length": "medium",
+      "tag": "레이어드 단발",
       "faceShapes": [
-        "계란형",
-        "하트형",
-        "긴얼굴형"
+        "oval",
+        "round",
+        "heart"
       ],
-      "season": "봄·여름",
-      "source": "엘르 코리아 │ ELLE KOREA",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xa090RXd0TmVvLXNFUEk2UWNWNXdrMnVXUmhCNm0xLWp2Y1B0dERvS0U1LUFUYXd6ampCUGhhOThZb3ZZVG9adW1yNFdqbmc?oc=5",
-      "publishedAt": "Mon, 08 Jun 2026 07:00:00 GMT"
+      "season": "2025/26"
+    },
+    {
+      "id": "styling_tip_bd7dadbe",
+      "category": "styling_tip",
+      "title": "Trichologists Answer The 6 Most-Searched Haircare Queries Of 2026",
+      "name": "Trichologists Answer The 6 Most-Searched Haircare Queries Of",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/article/most-searched-haircare-questions",
+      "sourceUrl": "https://www.vogue.com/article/most-searched-haircare-questions",
+      "published_at": "Fri, 25 Dec 2026 13:00:00 +0000",
+      "publishedAt": "Fri, 25 Dec 2026 13:00:00 +0000",
+      "gender_hint": "ALL",
+      "gender": "all",
+      "length": "all",
+      "tag": "헤어케어",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "short_bob_c207486b",
+      "category": "short_bob",
+      "title": "64 Short Haircuts for Women, As Seen on Celebrities",
+      "name": "64 Short Haircuts for Women, As Seen on Celebrities",
+      "source": "Vogue",
+      "url": "https://www.vogue.com/slideshow/short-hairstyles-for-women-2026",
+      "sourceUrl": "https://www.vogue.com/slideshow/short-hairstyles-for-women-2026",
+      "published_at": "Thu, 24 Dec 2026 13:00:00 +0000",
+      "publishedAt": "Thu, 24 Dec 2026 13:00:00 +0000",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "short",
+      "tag": "숏/보브컷",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "short_bob_499f4bb0",
+      "category": "short_bob",
+      "title": "The History of the Bixie Cut, From Winona Ryder to Billie Eilish",
+      "name": "The History of the Bixie Cut, From Winona Ryder to Billie Ei",
+      "source": "Harper's Bazaar",
+      "url": "https://www.harpersbazaar.com/beauty/hair/a74761996/bixie-haircut-history/",
+      "sourceUrl": "https://www.harpersbazaar.com/beauty/hair/a74761996/bixie-haircut-history/",
+      "published_at": "Tue, 22 Dec 2026 16:11:52 +0000",
+      "publishedAt": "Tue, 22 Dec 2026 16:11:52 +0000",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "short",
+      "tag": "숏/보브컷",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "styling_tip_9ba7c0ba",
+      "category": "styling_tip",
+      "title": "8 Best Shampoos and Conditioners for Gray Hair to Boost Shine",
+      "name": "8 Best Shampoos and Conditioners for Gray Hair to Boost Shin",
+      "source": "Allure",
+      "url": "https://www.allure.com/story/best-shampoo-for-gray-hair",
+      "sourceUrl": "https://www.allure.com/story/best-shampoo-for-gray-hair",
+      "published_at": "Mon, 21 Dec 2026 14:30:00 +0000",
+      "publishedAt": "Mon, 21 Dec 2026 14:30:00 +0000",
+      "gender_hint": "ALL",
+      "gender": "all",
+      "length": "all",
+      "tag": "헤어케어",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "men_b2242ce4",
+      "category": "men",
+      "title": "내 남자친구가 해줬으면 하는 2026년 헤어 트렌드 - Marie Claire Korea",
+      "name": "내 남자친구가 해줬으면 하는 2026년 헤어 트렌드 - Marie Claire Korea",
+      "source": "Marie Claire Korea",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qRTB6VWVseXVOZ2dueldtQ0NnSThxSEJ2VkhWdEFDeHdJUGRBX0tTaUQtcm5aNGdoZWVnQ1ZaWnZqUG5saDZlOWQ2Nm5GUUUxbDZQN3lWdjJxMWNnYW5KR1hfbHlJOTZsS01zZFFsOHdWLXZmV1gxdElkcHM?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qRTB6VWVseXVOZ2dueldtQ0NnSThxSEJ2VkhWdEFDeHdJUGRBX0tTaUQtcm5aNGdoZWVnQ1ZaWnZqUG5saDZlOWQ2Nm5GUUUxbDZQN3lWdjJxMWNnYW5KR1hfbHlJOTZsS01zZFFsOHdWLXZmV1gxdElkcHM?oc=5",
+      "published_at": "Mon, 14 Sep 2026 07:00:00 GMT",
+      "publishedAt": "Mon, 14 Sep 2026 07:00:00 GMT",
+      "gender_hint": "M",
+      "gender": "male",
+      "length": "short",
+      "tag": "남자 헤어",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "styling_tip_330a2500",
+      "category": "styling_tip",
+      "title": "아모스프로페셔널, 얼굴 비율 맞춘 2026 F/W 헤어 트렌드 ‘테일러드 밸런스’ 공개 - 코스인코리아닷컴",
+      "name": "아모스프로페셔널, 얼굴 비율 맞춘 2026 F/W 헤어 트렌드 ‘테일러드 밸런스’ 공개 - 코스인코리아닷컴",
+      "source": "코스인코리아닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WYkRmZ3BtdklhVFpxOGNTcG5LY01QSEFDdlNoLWU2MG95NXFkNXFCQXFPNTJaMWJ1VWU4MllaY21WbTR1NU1RWkMyNXh4RWs1emthUmttZXhFRWticTdRWg?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WYkRmZ3BtdklhVFpxOGNTcG5LY01QSEFDdlNoLWU2MG95NXFkNXFCQXFPNTJaMWJ1VWU4MllaY21WbTR1NU1RWkMyNXh4RWs1emthUmttZXhFRWticTdRWg?oc=5",
+      "published_at": "Thu, 01 Oct 2026 07:00:00 GMT",
+      "publishedAt": "Thu, 01 Oct 2026 07:00:00 GMT",
+      "gender_hint": "ALL",
+      "gender": "all",
+      "length": "all",
+      "tag": "헤어 스타일링·케어",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "medium_31b0cbb2",
+      "category": "medium",
+      "title": "가볍게 찰랑거리는 맛! 요즘 중단발 트렌드 - W Korea",
+      "name": "가볍게 찰랑거리는 맛! 요즘 중단발 트렌드 - W Korea",
+      "source": "W Korea",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQMTZaelFGbnpxRDBZV0lKQVpfamdJemZDZjBmVWMza2o4Tlg4X2pXaHpLR0IwTVVqVU4ycVRJUGRUNzF5MVAxbE85RGZ4cktYQVVXZ2Fsc2ZKbHVEU0dQQ24xeS1oTmZqQldGbXdYMDI5NXRTN0I4eW8zUE9DY1lISU50dGNaOHZVVHExclhuT0gzZ2xmSjk0S1lPOEdZZWZsYUNsZ1BIMVF4N2dsNzF5am9SVklKRjJJQ0I2ek1CaTJjYWZRZU9ZcHRFWTVqT0cyVUxsWW1lX0I4TlJ2TlJta0YyRHFLa3pDZGt3em1aUVE5TDBsOE9aTE1KLTJtWjhya3BoRGNwQ1UxZThsZUpzTUxCMEV1UENtb0lSYi1R?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingJBVV95cUxQMTZaelFGbnpxRDBZV0lKQVpfamdJemZDZjBmVWMza2o4Tlg4X2pXaHpLR0IwTVVqVU4ycVRJUGRUNzF5MVAxbE85RGZ4cktYQVVXZ2Fsc2ZKbHVEU0dQQ24xeS1oTmZqQldGbXdYMDI5NXRTN0I4eW8zUE9DY1lISU50dGNaOHZVVHExclhuT0gzZ2xmSjk0S1lPOEdZZWZsYUNsZ1BIMVF4N2dsNzF5am9SVklKRjJJQ0I2ek1CaTJjYWZRZU9ZcHRFWTVqT0cyVUxsWW1lX0I4TlJ2TlJta0YyRHFLa3pDZGt3em1aUVE5TDBsOE9aTE1KLTJtWjhya3BoRGNwQ1UxZThsZUpzTUxCMEV1UENtb0lSYi1R?oc=5",
+      "published_at": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "publishedAt": "Tue, 25 Aug 2026 07:00:00 GMT",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "medium",
+      "tag": "중단발 트렌드",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "short_bob_7c437612",
+      "category": "short_bob",
+      "title": "올여름 단발 트렌드? 고소영·김지원·고준희처럼 자르면 성공각! - 코스모폴리탄 코리아",
+      "name": "올여름 단발 트렌드? 고소영·김지원·고준희처럼 자르면 성공각! - 코스모폴리탄 코리아",
+      "source": "코스모폴리탄 코리아",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01LVhaNnozaGc0dnhfUm0zZGRBekpYTnYzTFM4US12SURTempuZXh2eGt0cmtLYzJybUREamdSNG9VcV9jUnNmSUNFUjhQeTJjZDhtYUw0akJMdw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01LVhaNnozaGc0dnhfUm0zZGRBekpYTnYzTFM4US12SURTempuZXh2eGt0cmtLYzJybUREamdSNG9VcV9jUnNmSUNFUjhQeTJjZDhtYUw0akJMdw?oc=5",
+      "published_at": "Thu, 18 Jun 2026 07:00:00 GMT",
+      "publishedAt": "Thu, 18 Jun 2026 07:00:00 GMT",
+      "gender_hint": "F",
+      "gender": "female",
+      "length": "short",
+      "tag": "단발 트렌드",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "styling_tip_9e75d0be",
+      "category": "styling_tip",
+      "title": "[브이엘이미지컨설팅③] 얼굴형만으로는 부족…헤어·안경 선택도 ‘선과 비율’로 세분화 - 케이트렌디뉴스",
+      "name": "[브이엘이미지컨설팅③] 얼굴형만으로는 부족…헤어·안경 선택도 ‘선과 비율’로 세분화 - 케이트렌디뉴스",
+      "source": "케이트렌디뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHbnJlTDRnNWRGZGhrSkpMQ2g5bVp5eGdFS3lzNnA4TURxWnNCbzdFSmpXYkFfX0VqVnpqSC1pY0F2cHo1b2pKRE1oNFd0bGxfOVBYRGh4Y08zOF9BRlpXU0VnSmoxWVY2S3oydURUSUU?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHbnJlTDRnNWRGZGhrSkpMQ2g5bVp5eGdFS3lzNnA4TURxWnNCbzdFSmpXYkFfX0VqVnpqSC1pY0F2cHo1b2pKRE1oNFd0bGxfOVBYRGh4Y08zOF9BRlpXU0VnSmoxWVY2S3oydURUSUU?oc=5",
+      "published_at": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "publishedAt": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "gender_hint": "ALL",
+      "gender": "all",
+      "length": "all",
+      "tag": "헤어 스타일링·케어",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "men_b69f3868",
+      "category": "men",
+      "title": "‘잘생겨지는 법’을 알려주는 컨설팅 아웃핏코드, 온라인 라이트 플랜 출시로 남자 스타일 컨설팅 대중화 나서 - 뉴스와이어",
+      "name": "‘잘생겨지는 법’을 알려주는 컨설팅 아웃핏코드, 온라인 라이트 플랜 출시로 남자 스타일 컨설팅 대중화 나서 ",
+      "source": "뉴스와이어",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xazJ2RDAyR3hmTnlXVExvQWNNVGI1eEdZbE5CSmlGWkhXUW1RdFBlWVFBa2NiUC12X1N0Q3JSNVNxV2ZPWVViRnp1anQ3djlPVGxzTnBvOENyVGpoYXo4?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xazJ2RDAyR3hmTnlXVExvQWNNVGI1eEdZbE5CSmlGWkhXUW1RdFBlWVFBa2NiUC12X1N0Q3JSNVNxV2ZPWVViRnp1anQ3djlPVGxzTnBvOENyVGpoYXo4?oc=5",
+      "published_at": "Tue, 19 May 2026 07:00:00 GMT",
+      "publishedAt": "Tue, 19 May 2026 07:00:00 GMT",
+      "gender_hint": "M",
+      "gender": "male",
+      "length": "short",
+      "tag": "남자 헤어",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "styling_tip_3a69f387",
+      "category": "styling_tip",
+      "title": "준오헤어 , ‘1:1 퍼스널 헤어 컨설팅’ 강화…맞춤형 스타일링 주목 - 잡포스트",
+      "name": "준오헤어 , ‘1:1 퍼스널 헤어 컨설팅’ 강화…맞춤형 스타일링 주목 - 잡포스트",
+      "source": "잡포스트",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6MjhEdTlIRDBsWXlYdEQybWN3eGhqdFZVWWhoam1hZEdDM3BmWklUSnJDdS1vU3ZfWHNBcnQtbGRRQXk1OHc4bkVtTTJtX1RObzQtMXozMDVYaTdQdUJNdE9YMktnTjlaVll6YzFR0gFyQVVfeXFMTjY3Z2c3ZlhHQkk4a3BGOG9PZktiZnFNWklfRkF0TUFkN2ZHV2tKekVMVExBVGdsbWtCUExPUlBqOThIaDRDc3JnR3ZSOS1DeXp3eC1kMFA2NzBHenlGU0VxdDNIUXdlb1RaTXE3cFFvWmxR?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6MjhEdTlIRDBsWXlYdEQybWN3eGhqdFZVWWhoam1hZEdDM3BmWklUSnJDdS1vU3ZfWHNBcnQtbGRRQXk1OHc4bkVtTTJtX1RObzQtMXozMDVYaTdQdUJNdE9YMktnTjlaVll6YzFR0gFyQVVfeXFMTjY3Z2c3ZlhHQkk4a3BGOG9PZktiZnFNWklfRkF0TUFkN2ZHV2tKekVMVExBVGdsbWtCUExPUlBqOThIaDRDc3JnR3ZSOS1DeXp3eC1kMFA2NzBHenlGU0VxdDNIUXdlb1RaTXE3cFFvWmxR?oc=5",
+      "published_at": "Wed, 15 Apr 2026 07:00:00 GMT",
+      "publishedAt": "Wed, 15 Apr 2026 07:00:00 GMT",
+      "gender_hint": "ALL",
+      "gender": "all",
+      "length": "all",
+      "tag": "헤어 스타일링·케어",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "styling_tip_4980984e",
+      "category": "styling_tip",
+      "title": "스노우, 헤어 디자이너 차홍 손잡고 AI 헤어컨설팅 서비스 오픈 l NAVER Corp. - Navercorp",
+      "name": "스노우, 헤어 디자이너 차홍 손잡고 AI 헤어컨설팅 서비스 오픈 l NAVER Corp. - Navercor",
+      "source": "Navercorp",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBadFRjNTJMelhXMm1mMlhzV3ZLNm9ueFBFWDdNZTd3NDJMMlhqa1hUcVRBWXFjeHBKb2I1R2tDU3JpOEw0S3phSkdHVzN3RVhxMms2Vk8xbnVXQTU4UGx1c3RoUU82eUNPbURCRmVR?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBadFRjNTJMelhXMm1mMlhzV3ZLNm9ueFBFWDdNZTd3NDJMMlhqa1hUcVRBWXFjeHBKb2I1R2tDU3JpOEw0S3phSkdHVzN3RVhxMms2Vk8xbnVXQTU4UGx1c3RoUU82eUNPbURCRmVR?oc=5",
+      "published_at": "Sun, 16 Mar 2025 07:00:00 GMT",
+      "publishedAt": "Sun, 16 Mar 2025 07:00:00 GMT",
+      "gender_hint": "ALL",
+      "gender": "all",
+      "length": "all",
+      "tag": "헤어 스타일링·케어",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "styling_tip_d8e5888b",
+      "category": "styling_tip",
+      "title": "[주말&] 안경·헤어 스타일만 잘 골라도 딴 사람 된다?…퍼스널 컨설팅 시대 - 매일신문",
+      "name": "[주말&] 안경·헤어 스타일만 잘 골라도 딴 사람 된다?…퍼스널 컨설팅 시대 - 매일신문",
+      "source": "매일신문",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sOGNkT3c3QVFPampsOWdsNXRPZk10amF1NVV0OFFmaU5seF9YLWpnR2ZfV1pUekxWekJhaGppTHM0N0gwc2tYWGpXWUp2blB2SmxxUzFZVmkweHFESVNTaElR?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sOGNkT3c3QVFPampsOWdsNXRPZk10amF1NVV0OFFmaU5seF9YLWpnR2ZfV1pUekxWekJhaGppTHM0N0gwc2tYWGpXWUp2blB2SmxxUzFZVmkweHFESVNTaElR?oc=5",
+      "published_at": "Fri, 15 Mar 2024 07:00:00 GMT",
+      "publishedAt": "Fri, 15 Mar 2024 07:00:00 GMT",
+      "gender_hint": "ALL",
+      "gender": "all",
+      "length": "all",
+      "tag": "헤어 스타일링·케어",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "styling_tip_eed35413",
+      "category": "styling_tip",
+      "title": "모다모다, 올영세일 매출 200% 증가→비에이티, 올리브영 어워즈 5개 부문 1위 - 싱글리스트",
+      "name": "모다모다, 올영세일 매출 200% 증가→비에이티, 올리브영 어워즈 5개 부문 1위 - 싱글리스트",
+      "source": "싱글리스트",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jWjVpeDJUSmR3UVN4TVNqMVd6Y0R6ZnVuTnZDWXJTUjVSY0Nab3pXNW42aDI5YW1fQmVQeno2SVhPNE5DVDdWUmZJV05oTHlyQ2RUZHNiakViXzJmUEhlakVzNWV6dw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jWjVpeDJUSmR3UVN4TVNqMVd6Y0R6ZnVuTnZDWXJTUjVSY0Nab3pXNW42aDI5YW1fQmVQeno2SVhPNE5DVDdWUmZJV05oTHlyQ2RUZHNiakViXzJmUEhlakVzNWV6dw?oc=5",
+      "published_at": "Fri, 25 Dec 2026 12:49:41 GMT",
+      "publishedAt": "Fri, 25 Dec 2026 12:49:41 GMT",
+      "gender_hint": "ALL",
+      "gender": "all",
+      "length": "all",
+      "tag": "헤어 스타일링·케어",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "styling_tip_75414df9",
+      "category": "styling_tip",
+      "title": "몽클로스, '케라틴 본딩 헤어 팩' 올리브영 선론칭 - 약업닷컴",
+      "name": "몽클로스, '케라틴 본딩 헤어 팩' 올리브영 선론칭 - 약업닷컴",
+      "source": "약업닷컴",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdWJlbGlXZ0ZveHVfOWFqRUg5dGc5ajY0SXppT1BacUxXX21SNURacnB3UTJNb3o4a3djQWo1dk1EaGh0TUp3eGlGTm9TOVJEdGI2QmJwNjBFaDRnVmtsZHBWYWxCWEppQ0x1OUIyRXlRNmstQi04Q29DWWl3RkdlSjU5dFcxTWExTC1ScG9IdHp3WDMzVFd0TEdPU2Q?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdWJlbGlXZ0ZveHVfOWFqRUg5dGc5ajY0SXppT1BacUxXX21SNURacnB3UTJNb3o4a3djQWo1dk1EaGh0TUp3eGlGTm9TOVJEdGI2QmJwNjBFaDRnVmtsZHBWYWxCWEppQ0x1OUIyRXlRNmstQi04Q29DWWl3RkdlSjU5dFcxTWExTC1ScG9IdHp3WDMzVFd0TEdPU2Q?oc=5",
+      "published_at": "Fri, 25 Dec 2026 00:08:03 GMT",
+      "publishedAt": "Fri, 25 Dec 2026 00:08:03 GMT",
+      "gender_hint": "ALL",
+      "gender": "all",
+      "length": "all",
+      "tag": "헤어 스타일링·케어",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "styling_tip_c4f0e731",
+      "category": "styling_tip",
+      "title": "그래비티 '엑스트라 스트롱', '2026 무신사 뷰티 어워즈' 헤어 카테고리 1위 - 머니투데이",
+      "name": "그래비티 '엑스트라 스트롱', '2026 무신사 뷰티 어워즈' 헤어 카테고리 1위 - 머니투데이",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxNEg5bUdPVHZ3TnFVLVJsTVplNnY4cHJoT3RsU3FsdmVhbHJGY3A4ZUtNNi10ODc3dW16VXI1RGJ0dWxpdXZsREFJTk9JVGtDNXhnRmtHb3RwYkhVOVRMaFpNVGs3MGtiSUx0Q9IBckFVX3lxTFBGTnlOUTgtT1RReDZ5RDFOTG45Z2ZDWkNuUWk0djZpTFZ5cmZrX18wSHNxaG5Na1BsaFRHV0k3X0Q2SjVkSnVDN2dsY0dEU3UwMENieWIwYmROelZDbDcwQXZETWNUQ1FzdjRmaFdrRG1Mdw?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxNEg5bUdPVHZ3TnFVLVJsTVplNnY4cHJoT3RsU3FsdmVhbHJGY3A4ZUtNNi10ODc3dW16VXI1RGJ0dWxpdXZsREFJTk9JVGtDNXhnRmtHb3RwYkhVOVRMaFpNVGs3MGtiSUx0Q9IBckFVX3lxTFBGTnlOUTgtT1RReDZ5RDFOTG45Z2ZDWkNuUWk0djZpTFZ5cmZrX18wSHNxaG5Na1BsaFRHV0k3X0Q2SjVkSnVDN2dsY0dEU3UwMENieWIwYmROelZDbDcwQXZETWNUQ1FzdjRmaFdrRG1Mdw?oc=5",
+      "published_at": "Fri, 18 Dec 2026 08:48:00 GMT",
+      "publishedAt": "Fri, 18 Dec 2026 08:48:00 GMT",
+      "gender_hint": "ALL",
+      "gender": "all",
+      "length": "all",
+      "tag": "헤어 스타일링·케어",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "styling_tip_f06ca3a9",
+      "category": "styling_tip",
+      "title": "피노 ‘프리미엄 터치 헤어 마스크’, 2026 올리브영 어워즈 MD‘s PICK 선정 - 동아일보",
+      "name": "피노 ‘프리미엄 터치 헤어 마스크’, 2026 올리브영 어워즈 MD‘s PICK 선정 - 동아일보",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hVVl4MzVuQmZDVFdUcmdJV0VQUTh3dzlIeUUtOE9UejNNaVFzT183bzZZcko5R0JaSkFYenUzRGVtV01RWUU4WXpqMHVWeFloZ2xQMkZGME05Y2w1S2t1NHNsOXJuWFc0V2xObHU3b3ZsNjhSRWfSAWZBVV95cUxQQ3pTUUwzRzlaSjRYNGRacG1uMFByTTNTNFJrYlE2Q1dwSURMRkVEV1BJX2RTdEVFa19lM0Q4ZEZjVFZpR3N0TmJ1ZGkzcVlweTc3RnFpNlBZZVRxOVpUeUUxQmJtSHc?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hVVl4MzVuQmZDVFdUcmdJV0VQUTh3dzlIeUUtOE9UejNNaVFzT183bzZZcko5R0JaSkFYenUzRGVtV01RWUU4WXpqMHVWeFloZ2xQMkZGME05Y2w1S2t1NHNsOXJuWFc0V2xObHU3b3ZsNjhSRWfSAWZBVV95cUxQQ3pTUUwzRzlaSjRYNGRacG1uMFByTTNTNFJrYlE2Q1dwSURMRkVEV1BJX2RTdEVFa19lM0Q4ZEZjVFZpR3N0TmJ1ZGkzcVlweTc3RnFpNlBZZVRxOVpUeUUxQmJtSHc?oc=5",
+      "published_at": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "publishedAt": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "gender_hint": "ALL",
+      "gender": "all",
+      "length": "all",
+      "tag": "헤어 스타일링·케어",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
+    },
+    {
+      "id": "styling_tip_9b41ad96",
+      "category": "styling_tip",
+      "title": "모다모다, 12월 올영세일 매출,직전 행사 대비 200% 증가 - 한국섬유신문",
+      "name": "모다모다, 12월 올영세일 매출,직전 행사 대비 200% 증가 - 한국섬유신문",
+      "source": "한국섬유신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmbkMwSEVidDB5ck9pcDBmTGVYVV95RUE4VmZ2R25KUHU4VlRrMjI2NThsOTlHOENzQTVGMEFXQXZtWllfM29DOWwzMThoYll0d052V2hSRjN2Z0RxMkd1bEdnMnplR1N0?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmbkMwSEVidDB5ck9pcDBmTGVYVV95RUE4VmZ2R25KUHU4VlRrMjI2NThsOTlHOENzQTVGMEFXQXZtWllfM29DOWwzMThoYll0d052V2hSRjN2Z0RxMkd1bEdnMnplR1N0?oc=5",
+      "published_at": "Wed, 23 Dec 2026 01:44:13 GMT",
+      "publishedAt": "Wed, 23 Dec 2026 01:44:13 GMT",
+      "gender_hint": "ALL",
+      "gender": "all",
+      "length": "all",
+      "tag": "헤어 스타일링·케어",
+      "faceShapes": [
+        "oval",
+        "round",
+        "heart"
+      ],
+      "season": "2026 F/W"
     }
   ]
 }

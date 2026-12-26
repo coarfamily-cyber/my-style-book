@@ -1,22 +1,90 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-26T01:55:03Z",
+  "updatedAt": "2026-12-26T03:01:00Z",
   "team": "fashion_styling_curator",
   "teamLabel": "패션 스타일링 큐레이터",
   "policy": "public_rss_and_verified_official_channels_only",
-  "totalCollected": 40,
-  "magazineFeedsOk": 10,
+  "totalCollected": 46,
+  "magazineFeedsOk": 9,
   "magazineFeedsTotal": 15,
   "stylingArticles": [
     {
-      "title": "나를 위한 올해 마지막 선물은 14K 반지로 정했습니다",
-      "source": "ELLE KOREA",
-      "region": "kr",
-      "sourceKind": "magazine_rss",
-      "url": "https://www.elle.co.kr/article/1915552",
-      "publishedAt": "Sat, 26 Dec 2026 00:45:10 GMT",
+      "title": "5 Zara Jacket Outfits With Jeans, Pants and a Skirt",
+      "source": "Outfit Idea Book",
+      "region": "youtube",
+      "sourceKind": "lookbook_youtube",
+      "url": "https://www.youtube.com/shorts/EHD_bv4msKU",
+      "publishedAt": "2026-12-23",
       "categories": [
+        "color_pairing",
+        "silhouette",
+        "winter_outer"
+      ]
+    },
+    {
+      "title": "5 Zara Sweater Outfits That Mix Soft Textures",
+      "source": "Outfit Idea Book",
+      "region": "youtube",
+      "sourceKind": "lookbook_youtube",
+      "url": "https://www.youtube.com/shorts/-KuWRz52X28",
+      "publishedAt": "2026-12-23",
+      "categories": [
+        "color_pairing",
+        "layering",
+        "winter_outer"
+      ]
+    },
+    {
+      "title": "5 Zara Layering Ideas With Sneakers for City Walks",
+      "source": "Outfit Idea Book",
+      "region": "youtube",
+      "sourceKind": "lookbook_youtube",
+      "url": "https://www.youtube.com/shorts/ltL0g9HQ610",
+      "publishedAt": "2026-12-22",
+      "categories": [
+        "layering",
+        "silhouette",
+        "color_pairing"
+      ]
+    },
+    {
+      "title": "6 Black Biker Jacket Outfits With Sneakers | H&M Winter Style",
+      "source": "Outfit Idea Book",
+      "region": "youtube",
+      "sourceKind": "lookbook_youtube",
+      "url": "https://www.youtube.com/shorts/9RFSVrfoLb4",
+      "publishedAt": "2026-12-24",
+      "categories": [
+        "winter_outer",
+        "silhouette",
         "accessories"
+      ]
+    },
+    {
+      "title": "6 Red Bomber Jacket Outfits | Mango Winter Style",
+      "source": "Outfit Idea Book",
+      "region": "youtube",
+      "sourceKind": "lookbook_youtube",
+      "url": "https://www.youtube.com/shorts/q4e_3T8ZN_s",
+      "publishedAt": "2026-12-23",
+      "categories": [
+        "color_pairing",
+        "winter_outer",
+        "tpo_office",
+        "layering"
+      ]
+    },
+    {
+      "title": "5 Winter Outfit Ideas With Burgundy and Argyle",
+      "source": "Outfit Idea Book",
+      "region": "youtube",
+      "sourceKind": "lookbook_youtube",
+      "url": "https://www.youtube.com/shorts/sr9M8enq-N8",
+      "publishedAt": "2026-12-19",
+      "categories": [
+        "color_pairing",
+        "winter_outer",
+        "layering"
       ]
     },
     {
@@ -86,6 +154,17 @@
       "publishedAt": "Fri, 25 Dec 2026 03:00:00 +0000",
       "categories": [
         "winter_outer"
+      ]
+    },
+    {
+      "title": "나를 위한 올해 마지막 선물은 14K 반지로 정했습니다",
+      "source": "ELLE KOREA",
+      "region": "kr",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.elle.co.kr/article/1915552",
+      "publishedAt": "Sat, 26 Dec 2026 00:45:10 GMT",
+      "categories": [
+        "accessories"
       ]
     },
     {
@@ -472,6 +551,318 @@
   ],
   "verifiedFormulas": [
     {
+      "id": "oib_01",
+      "category": "color_pairing",
+      "title": "아가일 니트 + 크림 팬츠 + 블랙 코트",
+      "formula": "레드 다이아몬드 아가일 니트 + 크림 팬츠 + 블랙 롱코트",
+      "bestFor": [
+        "winter_outer",
+        "color_pairing"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "burgundy/red",
+        "cream",
+        "black"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/sr9M8enq-N8"
+    },
+    {
+      "id": "oib_02",
+      "category": "winter_outer",
+      "title": "버건디 코트 + 그레이 터틀넥 + 데님 진",
+      "formula": "버건디 코트 + 그레이 터틀넥 + 데님 진",
+      "bestFor": [
+        "winter_outer",
+        "layering",
+        "color_pairing"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "burgundy",
+        "gray",
+        "denim blue"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/sr9M8enq-N8"
+    },
+    {
+      "id": "oib_03",
+      "category": "winter_outer",
+      "title": "레드 봄버 재킷 + 화이트 티셔츠 + 스트레이트 진",
+      "formula": "레드 봄버 재킷 + 화이트 티셔츠 + 스트레이트 데님 진",
+      "bestFor": [
+        "winter_outer",
+        "color_pairing"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "red",
+        "white",
+        "denim blue"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/q4e_3T8ZN_s"
+    },
+    {
+      "id": "oib_04",
+      "category": "tpo_office",
+      "title": "레드 봄버 재킷 + 블루 셔츠 + 그레이 팬츠 (출근룩)",
+      "formula": "레드 봄버 재킷 + 블루 셔츠(인입) + 그레이 슬랙스",
+      "bestFor": [
+        "tpo_office",
+        "layering",
+        "color_pairing"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "red",
+        "blue",
+        "gray"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/q4e_3T8ZN_s"
+    },
+    {
+      "id": "oib_05",
+      "category": "layering",
+      "title": "레드 봄버 재킷 + 그레이 니트 + 블랙 미디 스커트",
+      "formula": "레드 봄버 재킷 + 그레이 니트 + 블랙 미디 스커트 + 그레이 스니커즈",
+      "bestFor": [
+        "layering",
+        "winter_outer",
+        "color_pairing"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "red",
+        "gray",
+        "black"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/q4e_3T8ZN_s"
+    },
+    {
+      "id": "oib_06",
+      "category": "silhouette",
+      "title": "크롭 블랙 바이커 재킷 + 연청 진 + 버건디 포인트",
+      "formula": "크롭 블랙 바이커 재킷 + 연청 하이웨이스트 진 + 버건디 스니커즈 & 미니백",
+      "bestFor": [
+        "silhouette",
+        "winter_outer",
+        "accessories"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "black",
+        "light blue",
+        "burgundy"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/9RFSVrfoLb4"
+    },
+    {
+      "id": "oib_07",
+      "category": "silhouette",
+      "title": "크롭 블랙 바이커 재킷 + 브라운 플레어 스커트",
+      "formula": "크롭 블랙 바이커 재킷 + 브라운 플레어 스커트 + 화이트 스니커즈(스트라이프 셔츠 매치)",
+      "bestFor": [
+        "silhouette",
+        "color_pairing"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "black",
+        "brown",
+        "white"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/9RFSVrfoLb4"
+    },
+    {
+      "id": "oib_08",
+      "category": "color_pairing",
+      "title": "크롭 블랙 바이커 재킷 + 그레이 팬츠 + 그레이 스니커즈",
+      "formula": "크롭 블랙 바이커 재킷 + 그레이 팬츠 + 그레이 스니커즈(톤온톤 앵커)",
+      "bestFor": [
+        "color_pairing",
+        "winter_outer"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "black",
+        "gray"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/9RFSVrfoLb4"
+    },
+    {
+      "id": "oib_09",
+      "category": "color_pairing",
+      "title": "자수 브라운 카디건 + 버건디 스니커즈",
+      "formula": "자수 디테일 브라운 카디건 + 버건디 스니커즈(컬러 호응)",
+      "bestFor": [
+        "color_pairing",
+        "layering"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "brown",
+        "burgundy"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/ltL0g9HQ610"
+    },
+    {
+      "id": "oib_10",
+      "category": "silhouette",
+      "title": "크롭 재킷 + 올리브 카고 팬츠",
+      "formula": "크롭 재킷 + 와이드 올리브 카고 팬츠(허리선 강조)",
+      "bestFor": [
+        "silhouette",
+        "layering"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "olive",
+        "neutral"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/ltL0g9HQ610"
+    },
+    {
+      "id": "oib_11",
+      "category": "color_pairing",
+      "title": "블러쉬(핑크) 스웨터 + 네이비 스커트",
+      "formula": "블러쉬 핑크 니트 스웨터 + 네이비 스커트(소프트+샤인 질감 대비)",
+      "bestFor": [
+        "color_pairing",
+        "layering"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "blush pink",
+        "navy"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/-KuWRz52X28"
+    },
+    {
+      "id": "oib_12",
+      "category": "layering",
+      "title": "오트밀 케이블 니트 + 딥 그린 새틴",
+      "formula": "오트밀 케이블 니트 + 딥 그린 새틴 하의(매트·새틴 질감 믹스)",
+      "bestFor": [
+        "layering",
+        "color_pairing"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "oatmeal",
+        "deep green"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/-KuWRz52X28"
+    },
+    {
+      "id": "oib_13",
+      "category": "color_pairing",
+      "title": "그린 스웨터 + 에크루(크림) 팬츠 + 스니커즈",
+      "formula": "그린 니트 스웨터 + 에크루(크림) 팬츠 + 컬러 포인트 스니커즈",
+      "bestFor": [
+        "color_pairing",
+        "winter_outer"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "green",
+        "ecru/cream"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/-KuWRz52X28"
+    },
+    {
+      "id": "oib_14",
+      "category": "color_pairing",
+      "title": "브라이트 옐로우 재킷 + 네이비 셋업 + 스니커즈",
+      "formula": "브라이트 옐로우 재킷 + 네이비 스웨터 & 팬츠 + 실버/화이트 스니커즈",
+      "bestFor": [
+        "color_pairing",
+        "winter_outer"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "yellow",
+        "navy"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/EHD_bv4msKU"
+    },
+    {
+      "id": "oib_15",
+      "category": "silhouette",
+      "title": "크롭 크림 블레이저 + 블랙 미니스커트",
+      "formula": "크롭 크림 블레이저 + 블랙 미니스커트(명도 대비·다리 비율 강조)",
+      "bestFor": [
+        "silhouette",
+        "tpo_office",
+        "color_pairing"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "lookbook_youtube",
+      "channel": "Outfit Idea Book",
+      "season": "2026 Winter",
+      "key_colors": [
+        "cream",
+        "black"
+      ],
+      "source": "Outfit Idea Book",
+      "sourceUrl": "https://www.youtube.com/shorts/EHD_bv4msKU"
+    },
+    {
       "id": "base_neutral_accent_color",
       "category": "color_pairing",
       "title": "뉴트럴 베이스 + 포인트 컬러 1개 (70:20:10 법칙)",
@@ -532,7 +923,7 @@
       "sourceUrl": null
     },
     {
-      "id": "art_02",
+      "id": "art_01",
       "category": "color_pairing",
       "title": "2027 눈여겨봐야 할 컬러, 아쿠아 스플래시",
       "formula": "[W Korea] 기사 기반 참조 — color_pairing",
@@ -544,7 +935,7 @@
       "sourceUrl": "https://www.wkorea.com/2026/12/26/2027-%eb%88%88%ec%97%ac%ea%b2%a8%eb%b4%90%ec%95%bc-%ed%95%a0-%ec%bb%ac%eb%9f%ac-%ec%95%84%ec%bf%a0%ec%95%84-%ec%8a%a4%ed%94%8c%eb%9e%98%ec%8b%9c/"
     },
     {
-      "id": "art_03",
+      "id": "art_02",
       "category": "tpo_office",
       "title": "새해 출근룩, 심플한데 옷 잘 입는 것처럼 보이고 싶다면?",
       "formula": "[W Korea] 기사 기반 참조 — tpo_office, accessories",
@@ -557,7 +948,7 @@
       "sourceUrl": "https://www.wkorea.com/2026/12/25/%ec%83%88%ed%95%b4-%ec%b6%9c%ea%b7%bc%eb%a3%a9-%ec%8b%ac%ed%94%8c%ed%95%9c%eb%8d%b0-%ec%98%b7-%ec%9e%98-%ec%9e%85%eb%8a%94-%ea%b2%83%ec%b2%98%eb%9f%bc-%eb%b3%b4%ec%9d%b4%ea%b3%a0-%ec%8b%b6%eb%8b%a4/"
     },
     {
-      "id": "art_05",
+      "id": "art_04",
       "category": "color_pairing",
       "title": "이번 겨울, 세련된 사람들이 고른 고귀한 컬러",
       "formula": "[W Korea] 기사 기반 참조 — color_pairing",
@@ -637,19 +1028,10 @@
       "region": "kr",
       "name": "Vogue Korea",
       "url": "https://www.vogue.co.kr/feed/",
-      "status": null,
+      "status": 200,
       "ok": false,
       "itemCount": 0,
-      "error": "unbound prefix: line 130, column 121"
-    },
-    {
-      "region": "kr",
-      "name": "ELLE KOREA",
-      "url": "https://www.elle.co.kr/rss",
-      "status": 200,
-      "ok": true,
-      "itemCount": 9,
-      "error": null
+      "error": "xml:unbound prefix: line 130, column 121"
     },
     {
       "region": "kr",
@@ -664,9 +1046,36 @@
       "region": "kr",
       "name": "Marie Claire Korea",
       "url": "https://www.marieclairekorea.com/feed/",
+      "status": null,
+      "ok": false,
+      "itemCount": 0,
+      "error": "IncompleteRead(196554 bytes read)"
+    },
+    {
+      "region": "kr",
+      "name": "GQ Korea",
+      "url": "https://www.gqkorea.co.kr/feed/",
+      "status": null,
+      "ok": false,
+      "itemCount": 0,
+      "error": "IncompleteRead(196221 bytes read)"
+    },
+    {
+      "region": "kr",
+      "name": "Allure Korea",
+      "url": "https://www.allurekorea.com/feed/",
+      "status": null,
+      "ok": false,
+      "itemCount": 0,
+      "error": "IncompleteRead(114308 bytes read)"
+    },
+    {
+      "region": "kr",
+      "name": "ELLE KOREA",
+      "url": "https://www.elle.co.kr/rss",
       "status": 200,
       "ok": true,
-      "itemCount": 10,
+      "itemCount": 8,
       "error": null
     },
     {
@@ -689,30 +1098,12 @@
     },
     {
       "region": "kr",
-      "name": "GQ Korea",
-      "url": "https://www.gqkorea.co.kr/feed/",
-      "status": null,
-      "ok": false,
-      "itemCount": 0,
-      "error": "unbound prefix: line 207, column 110"
-    },
-    {
-      "region": "kr",
       "name": "Esquire Korea",
       "url": "https://www.esquirekorea.co.kr/rss",
       "status": 200,
       "ok": true,
       "itemCount": 5,
       "error": null
-    },
-    {
-      "region": "kr",
-      "name": "Allure Korea",
-      "url": "https://www.allurekorea.com/feed/",
-      "status": null,
-      "ok": false,
-      "itemCount": 0,
-      "error": "unbound prefix: line 51, column 126"
     },
     {
       "region": "global",
@@ -745,10 +1136,10 @@
       "region": "global",
       "name": "Who What Wear",
       "url": "https://www.whowhatwear.com/rss",
-      "status": null,
+      "status": 200,
       "ok": false,
       "itemCount": 0,
-      "error": "no element found: line 1153, column 99"
+      "error": "xml:unclosed CDATA section: line 892, column 10367"
     },
     {
       "region": "global",
