@@ -1,4 +1,4 @@
-const CACHE_NAME = 'my-stylist-v96';
+const CACHE_NAME = 'my-stylist-v98';
 const CORE = [
   './',
   './index.html',
@@ -22,7 +22,16 @@ const CORE = [
   './assets/beauty-prod-base.jpg',
   './assets/beauty-prod-eye.jpg',
   './assets/beauty-prod-cheek.jpg',
-  './assets/beauty-prod-lip.jpg'
+  './assets/beauty-prod-lip.jpg',
+  './assets/shoe-boots.jpg',
+  './assets/shoe-heels.jpg',
+  './assets/shoe-loafers.jpg',
+  './assets/shoe-sneakers.jpg',
+  './assets/shoe-slippers.jpg',
+  './assets/acc-bag.jpg',
+  './assets/acc-scarf.jpg',
+  './assets/acc-hat.jpg',
+  './assets/acc-sunglasses-watch.jpg'
 ];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE_NAME).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
