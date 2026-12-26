@@ -287,6 +287,31 @@ a{color:inherit}
   .app-wrap{padding:12px 12px 48px}
   .card-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
 }
+
+/* === v93: Real K-beauty product photos + HEX shade swatch chips === */
+.mk-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:9px !important}
+.mk-item{
+  background:#fff !important;border:1px solid #e6e1d8 !important;border-radius:13px !important;
+  padding:8px 10px !important;display:flex;align-items:center;gap:11px !important;
+}
+.mk-prod-thumb{
+  width:66px;height:66px;border-radius:10px;background:#f4f1ea;
+  overflow:hidden;flex-shrink:0;border:1px solid #ebe6dc;
+}
+.mk-prod-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.mk-meta-row{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:4px}
+.mk-hex-chip{
+  display:inline-flex;align-items:center;gap:4px;
+  font-size:9.5px;font-weight:700;color:#4a443c;
+  background:#f6f3ed;border:1px solid #e6dfd5;border-radius:999px;
+  padding:1px 6px;font-variant-numeric:tabular-nums;
+}
+.mk-hex-chip i{width:9px;height:9px;border-radius:999px;display:inline-block;border:1px solid rgba(27,26,23,.15)}
+@media (max-width:480px){
+  .mk-grid{grid-template-columns:1fr !important}
+  .mk-prod-thumb{width:60px;height:60px}
+}
+
 </style>
 </head>
 <body>
@@ -474,6 +499,13 @@ a{color:inherit}
     { id: 'j3', cat: '시계',   name: '레더 워치',      metal: '실버' },
     { id: 'j4', cat: '반지',   name: '씬 레이어드 링', metal: '골드' }
   ];
+
+  const BEAUTY_PROD_IMG = {
+    '베이스': './assets/beauty-prod-base.jpg',
+    '아이':   './assets/beauty-prod-eye.jpg',
+    '치크':   './assets/beauty-prod-cheek.jpg',
+    '립':     './assets/beauty-prod-lip.jpg'
+  };
 
   function todayStr() {
     const d = new Date();
@@ -786,11 +818,14 @@ a{color:inherit}
             <div class="rx-comment">${lk.note} ${S.body.height < 160 ? '아담한 비율엔 크롭·하이웨이스트 실루엣이 유리해요.' : S.body.height > 168 ? '큰 키에는 롱코트·와이드 라인이 잘 살아나요.' : ''}</div>
             <div class="mk-grid">
               ${mkSet.map(m => `<div class="mk-item">
-                <span class="mk-dot" style="background:${m.hex};"></span>
+                <div class="mk-prod-thumb"><img src="${BEAUTY_PROD_IMG[m.cat] || ''}" alt="${m.cat} ${m.name}" /></div>
                 <div class="mk-info">
                   <small>${m.cat}</small>
                   <b>${m.name}</b>
-                  <span class="mk-tag${m.own?' own':''}">${m.own ? '파우치 보유' : '추천 컬러'}</span>
+                  <div class="mk-meta-row">
+                    <span class="mk-hex-chip"><i style="background:${m.hex};"></i>${m.hex.toUpperCase()}</span>
+                    <span class="mk-tag${m.own?' own':''}" style="margin-top:0;">${m.own ? '파우치 보유' : '추천 컬러'}</span>
+                  </div>
                 </div>
               </div>`).join('')}
             </div>
@@ -937,9 +972,9 @@ a{color:inherit}
         <div class="card-grid">
           ${S.pouch.map(p => `<div class="w-card on">
             <span class="w-badge">${CHECK_SVG}</span>
-            <div class="w-thumb" style="background:${p.hex};"></div>
+            <div class="w-thumb" style="background:#f4f1ea;position:relative;"><img src="${BEAUTY_PROD_IMG[p.cat] || ''}" alt="${p.name}" /><span style="position:absolute;bottom:6px;left:6px;width:16px;height:16px;border-radius:999px;background:${p.hex};border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.22);"></span></div>
             <div class="w-title">${p.name}</div>
-            <div class="w-meta">${p.cat} · ${p.tone}</div>
+            <div class="w-meta">${p.cat} · ${p.hex.toUpperCase()} · ${p.tone}</div>
             <button type="button" class="w-del" data-del-p="${p.id}" aria-label="삭제">×</button>
           </div>`).join('')}
         </div>
