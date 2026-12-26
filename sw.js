@@ -1,4 +1,4 @@
-const CACHE_NAME = 'my-stylist-v100';
+const CACHE_NAME = 'my-stylist-v101';
 const CORE = [
   './',
   './index.html',

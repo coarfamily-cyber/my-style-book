@@ -550,6 +550,33 @@ a{color:inherit}
   .below-grid .pill-card{grid-template-columns:1fr !important}
 }
 
+
+/* === v101: Outdoor vs Indoor-Inner (coat-off contrast) toggle === */
+.io-toggle{
+  display:grid;grid-template-columns:1fr 1fr;gap:4px;
+  background:#f2eee6;border:1px solid #e3dcd0;border-radius:999px;
+  padding:3px;margin-top:4px;
+}
+.io-btn{
+  border:none;background:transparent;color:#5f584d;
+  border-radius:999px;padding:7px 10px;font-size:11px;font-weight:800;
+  cursor:pointer;transition:all .15s;white-space:nowrap;
+}
+.io-btn.on{
+  background:#1b1a17;color:#fff;box-shadow:0 2px 6px rgba(27,26,23,.18);
+}
+.inner-rx-card{
+  background:#faf7f1;border:1px solid #e4dccd;border-radius:12px;
+  padding:9px 11px;display:flex;align-items:center;gap:10px;margin-top:2px;
+}
+.inner-swatch{
+  width:28px;height:28px;border-radius:999px;flex-shrink:0;
+  border:1.5px solid rgba(27,26,23,.16);
+}
+.inner-rx-body{min-width:0;flex:1}
+.inner-rx-body b{display:block;font-size:11.5px;font-weight:800;color:#1b1a17}
+.inner-rx-body span{display:block;font-size:10px;color:#5a5247;line-height:1.35;margin-top:1px}
+
 /* === v94: 10-look diverse winter library + category filter strip === */
 .look-cat-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
 .look-cat-chip{
@@ -1120,6 +1147,95 @@ a{color:inherit}
     ];
   }
 
+
+  // v101: Coat-off indoor inner-top contrast styling profiles for all 14 looks
+  const INDOOR_INNER_RX = {
+    ivoryPuffer: {
+      top: '블랙 리브드 나시탑 · 크롭 탑', hex: '#1E1E20', cname: 'Black Ribbed Tank',
+      shoeHex: '#1C1C1E', shoeCname: 'Black Ankle Heel',
+      neck: '슬림 실버 체인 · 미니 후프', glow: '쇄골·어깨 라인 펄 하이라이터',
+      note: '볼륨 있는 아이보리 숏패딩을 벗으면 블랙 나시탑과 중청 데님의 슬림한 허리·어깨 라인 반전이 살아나요.'
+    },
+    blackLongPuffer: {
+      top: '차콜 스퀘어넥 슬림탑', hex: '#36383C', cname: 'Charcoal Square-neck',
+      shoeHex: '#F3F2EE', shoeCname: 'White Sneaker',
+      neck: '실버 씬 체인 · 데일리 스터드', glow: '턱선·쇄골 은은한 새틴 글로우',
+      note: '한파용 블랙 롱패딩을 벗었을 때 차콜 스퀘어넥이 답답함 없이 목선을 길고 깔끔하게 살려줘요.'
+    },
+    camel: {
+      top: '아이보리 실키 나시탑', hex: '#F0EAE0', cname: 'Ivory Silky Cami',
+      shoeHex: '#4E3A30', shoeCname: 'Espresso Loafer',
+      neck: '골드 레이어드 체인 · 드롭 이어링', glow: '쇄골·광대 샴페인 하이라이터',
+      note: '클래식 카멜 코트 안에 실키한 나시탑을 매치해 외투 탈의 순간 우아한 올드머니 반전을 만들어요.'
+    },
+    charcoal: {
+      top: '블랙 오프숄더 슬림탑', hex: '#1C1C1E', cname: 'Black Off-shoulder',
+      shoeHex: '#252629', shoeCname: 'Black Leather Boot',
+      neck: '실버 볼드 후프 · 초커/체인', glow: '어깨·쇄골 쿨 펄 바디글로우',
+      note: '각 잡힌 차콜 코트를 벗는 순간 블랙 오프숄더가 시크한 직각 어깨와 목선을 강조해줘요.'
+    },
+    mocha: {
+      top: '크림 골지 홀터 슬림탑', hex: '#EDE6DB', cname: 'Cream Ribbed Halter',
+      shoeHex: '#3B2F2A', shoeCname: 'Dark Brown Boot',
+      neck: '골드 슬림 링 · 드롭 이어링', glow: '웜 골드 광택 하이라이터',
+      note: '모카 발마칸의 여유로운 핏과 크림 홀터 슬림탑의 대비가 실내에서 비율을 훨씬 길어 보이게 해요.'
+    },
+    rose: {
+      top: '샴페인 새틴 슬립 나시', hex: '#EEDFD5', cname: 'Champagne Satin Cami',
+      shoeHex: '#C9B7A6', shoeCname: 'Beige Pump',
+      neck: '로즈골드 진주 체인 · 스터드', glow: '로즈 샴페인 듀이 글로우',
+      note: '로즈 크롭 자켓을 벗으면 은은한 광택의 샴페인 슬립 나시가 조명 아래 화사하게 빛나요.'
+    },
+    burgundy: {
+      top: '블랙 스퀘어넥 슬림탑', hex: '#1F1F22', cname: 'Black Square-neck',
+      shoeHex: '#1E1E20', shoeCname: 'Black Heel Boot',
+      neck: '실버/골드 믹스 체인 · 이어링', glow: '쇄골·콧대 세미글로우',
+      note: '버건디 코트의 무게감을 실내에선 블랙 스퀘어넥 슬림탑으로 가볍고 세련되게 덜어내요.'
+    },
+    argyle: {
+      top: '화이트 슬림 크롭탑', hex: '#F5F4F1', cname: 'White Slim Crop',
+      shoeHex: '#1C1C1E', shoeCname: 'Black Loafer',
+      neck: '실버 미니 펜던트 · 후프', glow: '맑은 스킨 톤업 글로우',
+      note: '아가일 니트·아우터 안 화이트 크롭탑이 깔끔하고 경쾌한 모노크롬 반전을 만들어줘요.'
+    },
+    mustang: {
+      top: '화이트 슬림 크롭탑', hex: '#F6F4EF', cname: 'White Slim Crop',
+      shoeHex: '#3D2B22', shoeCname: 'Brown Chelsea Boot',
+      neck: '골드 코인 목걸이 · 볼드 후프', glow: '골드 쉬머 바디글로우',
+      note: '두툼한 브라운 무스탕을 벗으면 화이트 슬림 크롭탑과 코듀로이가 경쾌하고 날씬한 비율로 바뀌어요.'
+    },
+    tweedBurgundy: {
+      top: '블랙 레이스 트리밍 나시', hex: '#1D1B1C', cname: 'Black Lace Cami',
+      shoeHex: '#1C1C1E', shoeCname: 'Black Pump',
+      neck: '진주·골드 슬림 체인 · 드롭 이어링', glow: '샴페인 펄 쇄골 하이라이터',
+      note: '트위드 자켓을 벗으면 블랙 레이스 나시와 버건디 스커트가 저녁 모임 무드를 완성해요.'
+    },
+    miniCheckBoots: {
+      top: '아이보리 스퀘어넥 슬림탑', hex: '#F1ECE3', cname: 'Ivory Square-neck',
+      shoeHex: '#1A1A1C', shoeCname: 'Black Long Boot',
+      neck: '실버 레이어드 체인 · 미니 후프', glow: '투명한 수분 광채 포인트',
+      note: '블랙 하프코트 안 아이보리 스퀘어넥이 체크 미니·롱부츠와 상체 라인을 깔끔하게 정리해줘요.'
+    },
+    blazerHotpants: {
+      top: '블랙 골지 홀터 슬림탑', hex: '#18181A', cname: 'Black Halter Slim',
+      shoeHex: '#161618', shoeCname: 'Black Long Boot',
+      neck: '실버 볼드 초커/후프 이어링', glow: '쇄골·광대 쿨 샴페인 글로우',
+      note: '오버핏 차콜 블레이저를 걸쳤다 벗으면 홀터 슬림탑과 레더 핫팬츠의 날렵한 반전이 극대화돼요.'
+    },
+    shearlingMinidress: {
+      top: '블랙 스트랩 니트 미니원피스', hex: '#1D1D1F', cname: 'Black Strap Mini',
+      shoeHex: '#161618', shoeCname: 'Suede Long Boot',
+      neck: '슬림 체인 · 드롭 진주 이어링', glow: '어깨·쇄골 듀이 바디글로우',
+      note: '포근한 크림 시어링을 벗는 순간 블랙 미니원피스 단독 실루엣과 롱부츠 라인이 돋보여요.'
+    },
+    cardiganPleatsMini: {
+      top: '화이트 슬리브리스 크롭탑', hex: '#F7F6F3', cname: 'White Crop Top',
+      shoeHex: '#4E372B', shoeCname: 'Brown Chelsea Boot',
+      neck: '골드 미니 하트/코인 체인', glow: '피치 빔 내추럴 글로우',
+      note: '청키 오트밀 가디건을 어깨에 걸치거나 벗으면 화이트 크롭탑과 플리츠 미니의 산뜻함이 살아나요.'
+    }
+  };
+
   function todayStr() {
     const d = new Date();
     return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
@@ -1161,7 +1277,8 @@ a{color:inherit}
       prefs: { likes: {}, passes: {} },
       calHint: null,
       body: { height: 164, chest: 84, waist: 66, hip: 92 },
-      closetTab: 'clothes'
+      closetTab: 'clothes',
+      indoorMode: false
     };
   }
   let S = loadState();
@@ -1241,8 +1358,11 @@ a{color:inherit}
     if (lk.weathers.includes(wCat)) sc += 28;
     if (lk.tpos.includes(S.tpo)) sc += 22;
     if (S.tpo === '술집') {
-      const pubBoost = { blazerHotpants: 34, tweedBurgundy: 32, miniCheckBoots: 28, mustang: 24, shearlingMinidress: 18, burgundy: 14, ivoryPuffer: 8 };
+      const pubBoost = { blazerHotpants: 34, tweedBurgundy: 32, ivoryPuffer: 29, miniCheckBoots: 27, mustang: 25, shearlingMinidress: 22, burgundy: 14 };
       sc += (pubBoost[lk.id] || -6);
+    } else if (S.tpo === '데이트' || S.tpo === '하객·모임' || S.tpo === '카페') {
+      const contrastBoost = { ivoryPuffer: 14, blazerHotpants: 14, tweedBurgundy: 12, shearlingMinidress: 14, mustang: 10, camel: 8, rose: 10 };
+      sc += (contrastBoost[lk.id] || 0);
     }
     if (cd.has(lk.outer.name)) sc -= 18;
     const likes = (S.prefs && S.prefs.likes && S.prefs.likes[lk.id]) || 0;
@@ -1348,7 +1468,7 @@ a{color:inherit}
     const safeUrl = u => (typeof u === 'string' && /^https?:\/\//i.test(u.trim())) ? u.trim() : null;
     const lookRx = LOOK_MAKEUP_RX[lk.id] || LOOK_MAKEUP_RX.camel;
     const isPub = (S.tpo === '술집');
-    const lookMoodLabel = (lookRx.mood || `${lk.title} 맞춤`) + (isPub ? ' · 저녁 조명 롱래스팅' : '');
+    const lookMoodLabel = (lookRx.mood || `${lk.title} 맞춤`) + (isIndoor ? ` · 실내 탈의 (${inRx.glow})` : '') + (isPub ? ' · 저녁 조명 롱래스팅' : '');
 
     const pubTip = (cat, base) => {
       if (!isPub) return base;
@@ -1425,7 +1545,13 @@ a{color:inherit}
     const mkSet = ['베이스', '아이', '치크', '립'].map(pickBeautyItem);
 
     const ownedJew = (S.jewelry || []).filter(j => j.metal === lk.metal).slice(0, 2);
-    const pills = [
+    const inRx = INDOOR_INNER_RX[lk.id] || INDOOR_INNER_RX.ivoryPuffer;
+    const isIndoor = Boolean(S.indoorMode);
+    const pills = isIndoor ? [
+      { role: '실내 이너 탑', name: inRx.top, hex: inRx.hex, cname: inRx.cname },
+      { role: '하의',         ...lk.bottom },
+      { role: '슈즈 · 포인트', name: lk.shoes, hex: inRx.shoeHex, cname: inRx.shoeCname }
+    ] : [
       { role: '아우터 · 자켓', ...lk.outer },
       { role: '상의',         ...lk.top },
       { role: '하의',         ...lk.bottom }
@@ -1508,6 +1634,17 @@ a{color:inherit}
             <span class="look-nav-title">${lk.title} (${curIdx+1}/${LOOKS.length})</span>
             <button type="button" class="look-nav-btn" id="lk-next">다음 룩 →</button>
           </div>
+          <div class="io-toggle" role="tablist" aria-label="외투 착용 및 실내 탈의 전환">
+            <button type="button" class="io-btn${!isIndoor?' on':''}" data-io="out">외투 착용 (이동 중)</button>
+            <button type="button" class="io-btn${isIndoor?' on':''}" data-io="in">실내 탈의 (이너 반전)</button>
+          </div>
+          ${isIndoor ? `<div class="inner-rx-card">
+            <span class="inner-swatch" style="background:${inRx.hex};"></span>
+            <div class="inner-rx-body">
+              <b>실내 이너 · ${inRx.top}</b>
+              <span>${inRx.note}</span>
+            </div>
+          </div>` : ''}
         </main>
 
         <!-- RIGHT COLUMN: Shoes, Accessories & Jewelry stacked cards -->
@@ -1530,7 +1667,7 @@ a{color:inherit}
             <span class="jw-box-title">함께 매칭한 포인트 · 주얼리</span>
             <div class="jw-row">
               <span class="jw-pill dark">추천 메탈 · ${lk.metal}</span>
-              <span class="jw-pill">${lk.acc}</span>
+              ${isIndoor ? `<span class="jw-pill">쇄골·목걸이: ${inRx.neck}</span><span class="jw-pill">글로우: ${inRx.glow}</span>` : `<span class="jw-pill">${lk.acc}</span>`}
               ${ownedJew.map(j => `<span class="jw-pill">${j.cat}: ${j.name}</span>`).join('')}
             </div>
           </div>
@@ -1575,7 +1712,7 @@ a{color:inherit}
           </div>
           ${diff >= 8 ? `<div class="rx-diurnal">일교차 ${diff}°C (${wx.tmin}°~${wx.tmax}°C) · 낮엔 단독, 아침·저녁엔 아우터+머플러 레이어링 추천</div>` : ''}
           ${isPub ? `<div class="rx-diurnal" style="background:#f3ede4;border-color:#dfd4c3;color:#3f352a;">겨울 저녁 모임 팁 · 실내 난방에 맞춰 외투 탈의 후에도 단정한 이너를 고르고, 어두운 조명에 얼굴이 묻히지 않게 광채·포인트 이어링을 더하세요. 의자·테이블 거치가 편한 컴팩트 크로스백과 귀가용 머플러를 함께 챙기면 완벽해요.</div>` : ''}
-          <div class="rx-comment">${lk.note} ${S.body.height < 160 ? '아담한 비율엔 크롭·하이웨이스트 실루엣이 유리해요.' : S.body.height > 168 ? '큰 키에는 롱코트·와이드 라인이 잘 살아나요.' : ''}</div>
+          <div class="rx-comment">${isIndoor ? `<b>[실내 탈의 반전]</b> ${inRx.note} ` : ''}${lk.note} ${S.body.height < 160 ? '아담한 비율엔 크롭·하이웨이스트 실루엣이 유리해요.' : S.body.height > 168 ? '큰 키에는 롱코트·와이드 라인이 잘 살아나요.' : ''}</div>
           <div class="act-row">
             <button type="button" class="act-btn primary" id="btn-worn">오늘 입기 확정</button>
             <button type="button" class="act-btn" id="btn-like">입었어요</button>
@@ -1594,6 +1731,7 @@ a{color:inherit}
       </div>
     `;
 
+    host.querySelectorAll('[data-io]').forEach(b => b.addEventListener('click', () => { S.indoorMode = (b.dataset.io === 'in'); save(); renderToday(); }));
     host.querySelectorAll('[data-tone]').forEach(b => b.addEventListener('click', () => { S.tone = b.dataset.tone; S.lookIdx = null; save(); renderToday(); }));
     host.querySelectorAll('[data-hair]').forEach(b => b.addEventListener('click', () => { S.hair = b.dataset.hair; S.lookIdx = null; save(); renderToday(); }));
     host.querySelectorAll('[data-tpo]').forEach(b => b.addEventListener('click', () => { S.tpo = b.dataset.tpo; S.lookIdx = null; save(); renderToday(); }));
