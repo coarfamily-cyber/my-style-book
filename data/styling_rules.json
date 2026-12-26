@@ -1,13 +1,24 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-26T01:51:08Z",
+  "updatedAt": "2026-12-26T01:55:03Z",
   "team": "fashion_styling_curator",
   "teamLabel": "패션 스타일링 큐레이터",
   "policy": "public_rss_and_verified_official_channels_only",
   "totalCollected": 40,
-  "magazineFeedsOk": 9,
+  "magazineFeedsOk": 10,
   "magazineFeedsTotal": 15,
   "stylingArticles": [
+    {
+      "title": "나를 위한 올해 마지막 선물은 14K 반지로 정했습니다",
+      "source": "ELLE KOREA",
+      "region": "kr",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.elle.co.kr/article/1915552",
+      "publishedAt": "Sat, 26 Dec 2026 00:45:10 GMT",
+      "categories": [
+        "accessories"
+      ]
+    },
     {
       "title": "2027 눈여겨봐야 할 컬러, 아쿠아 스플래시",
       "source": "W Korea",
@@ -75,17 +86,6 @@
       "publishedAt": "Fri, 25 Dec 2026 03:00:00 +0000",
       "categories": [
         "winter_outer"
-      ]
-    },
-    {
-      "title": "나를 위한 올해 마지막 선물은 14K 반지로 정했습니다",
-      "source": "ELLE KOREA",
-      "region": "kr",
-      "sourceKind": "magazine_rss",
-      "url": "https://www.elle.co.kr/article/1915552",
-      "publishedAt": "Sat, 26 Dec 2026 00:45:10 GMT",
-      "categories": [
-        "accessories"
       ]
     },
     {
@@ -532,7 +532,7 @@
       "sourceUrl": null
     },
     {
-      "id": "art_01",
+      "id": "art_02",
       "category": "color_pairing",
       "title": "2027 눈여겨봐야 할 컬러, 아쿠아 스플래시",
       "formula": "[W Korea] 기사 기반 참조 — color_pairing",
@@ -544,7 +544,7 @@
       "sourceUrl": "https://www.wkorea.com/2026/12/26/2027-%eb%88%88%ec%97%ac%ea%b2%a8%eb%b4%90%ec%95%bc-%ed%95%a0-%ec%bb%ac%eb%9f%ac-%ec%95%84%ec%bf%a0%ec%95%84-%ec%8a%a4%ed%94%8c%eb%9e%98%ec%8b%9c/"
     },
     {
-      "id": "art_02",
+      "id": "art_03",
       "category": "tpo_office",
       "title": "새해 출근룩, 심플한데 옷 잘 입는 것처럼 보이고 싶다면?",
       "formula": "[W Korea] 기사 기반 참조 — tpo_office, accessories",
@@ -557,7 +557,7 @@
       "sourceUrl": "https://www.wkorea.com/2026/12/25/%ec%83%88%ed%95%b4-%ec%b6%9c%ea%b7%bc%eb%a3%a9-%ec%8b%ac%ed%94%8c%ed%95%9c%eb%8d%b0-%ec%98%b7-%ec%9e%98-%ec%9e%85%eb%8a%94-%ea%b2%83%ec%b2%98%eb%9f%bc-%eb%b3%b4%ec%9d%b4%ea%b3%a0-%ec%8b%b6%eb%8b%a4/"
     },
     {
-      "id": "art_04",
+      "id": "art_05",
       "category": "color_pairing",
       "title": "이번 겨울, 세련된 사람들이 고른 고귀한 컬러",
       "formula": "[W Korea] 기사 기반 참조 — color_pairing",
@@ -637,10 +637,19 @@
       "region": "kr",
       "name": "Vogue Korea",
       "url": "https://www.vogue.co.kr/feed/",
-      "status": 200,
+      "status": null,
       "ok": false,
       "itemCount": 0,
-      "error": "xml:unbound prefix: line 130, column 121"
+      "error": "unbound prefix: line 130, column 121"
+    },
+    {
+      "region": "kr",
+      "name": "ELLE KOREA",
+      "url": "https://www.elle.co.kr/rss",
+      "status": 200,
+      "ok": true,
+      "itemCount": 9,
+      "error": null
     },
     {
       "region": "kr",
@@ -655,36 +664,9 @@
       "region": "kr",
       "name": "Marie Claire Korea",
       "url": "https://www.marieclairekorea.com/feed/",
-      "status": null,
-      "ok": false,
-      "itemCount": 0,
-      "error": "IncompleteRead(196554 bytes read)"
-    },
-    {
-      "region": "kr",
-      "name": "GQ Korea",
-      "url": "https://www.gqkorea.co.kr/feed/",
-      "status": null,
-      "ok": false,
-      "itemCount": 0,
-      "error": "IncompleteRead(196221 bytes read)"
-    },
-    {
-      "region": "kr",
-      "name": "Allure Korea",
-      "url": "https://www.allurekorea.com/feed/",
-      "status": null,
-      "ok": false,
-      "itemCount": 0,
-      "error": "IncompleteRead(114308 bytes read)"
-    },
-    {
-      "region": "kr",
-      "name": "ELLE KOREA",
-      "url": "https://www.elle.co.kr/rss",
       "status": 200,
       "ok": true,
-      "itemCount": 8,
+      "itemCount": 10,
       "error": null
     },
     {
@@ -707,12 +689,30 @@
     },
     {
       "region": "kr",
+      "name": "GQ Korea",
+      "url": "https://www.gqkorea.co.kr/feed/",
+      "status": null,
+      "ok": false,
+      "itemCount": 0,
+      "error": "unbound prefix: line 207, column 110"
+    },
+    {
+      "region": "kr",
       "name": "Esquire Korea",
       "url": "https://www.esquirekorea.co.kr/rss",
       "status": 200,
       "ok": true,
       "itemCount": 5,
       "error": null
+    },
+    {
+      "region": "kr",
+      "name": "Allure Korea",
+      "url": "https://www.allurekorea.com/feed/",
+      "status": null,
+      "ok": false,
+      "itemCount": 0,
+      "error": "unbound prefix: line 51, column 126"
     },
     {
       "region": "global",
@@ -745,10 +745,10 @@
       "region": "global",
       "name": "Who What Wear",
       "url": "https://www.whowhatwear.com/rss",
-      "status": 200,
+      "status": null,
       "ok": false,
       "itemCount": 0,
-      "error": "xml:unclosed CDATA section: line 892, column 10367"
+      "error": "no element found: line 1153, column 99"
     },
     {
       "region": "global",
