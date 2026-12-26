@@ -5411,6 +5411,17 @@ body.mode-cover .topbar-subbar {
     transition:opacity .15s ease;
   }
   .v81-moir-apply:hover{opacity:.88;}
+
+  /* === v83: Auto real garment HEX tinting (no rainbow heatmap on hero) === */
+  #s6-studio-host .v54-legend-row{display:none !important;}
+  #s6-studio-host .v58-fitmap-wrap img.v83-mono-base{
+    filter:grayscale(1) brightness(1.04) contrast(1.03) !important;
+  }
+  #s6-studio-host .v60-tint-svg{
+    mix-blend-mode:multiply;
+    z-index:2;
+  }
+  #s6-studio-host .v60-tint-svg path{transition:fill .22s ease,fill-opacity .22s ease;}
 </style>
 </head>
 <body>
@@ -9831,7 +9842,12 @@ body.mode-cover .topbar-subbar {
         { n: 2, x: 60, y: 24, col: '#1B1A17' },
         { n: 3, x: 64, y: 46, col: '#1B1A17' },
         { n: 4, x: 45, y: 45, col: '#1B1A17' }
-      ]
+      ],
+      tintPaths: {
+        top:    'M44,17 L56,17 L57,26 L43,26 Z',
+        outer:  'M35,23 L43,21 L57,21 L65,23 L70,51 L62,51 L60,46 L39,46 L38,51 L30,51 Z',
+        bottom: 'M37,46 L63,46 L64,68 L36,68 Z'
+      }
     },
     teeWide: {
       id: 'teeWide', label: '반팔+와이드', srcKey: 'teeWide', isHeatmapBase: false, shoe: '스니커즈 · 화이트',
@@ -10089,14 +10105,14 @@ body.mode-cover .topbar-subbar {
     if (diff <= 13)                  return '편안한 일자형';
     return '균형형';
   }
-  const v58State = { stageMode: 'fitmap', preset: 'belted', tintActive: false, shoe: 'boots', shoeOpen: false, hair: 'wave', hairOpen: false, bodyTypeOverride: null };
+  const v58State = { stageMode: 'fitmap', preset: 'belted', tintActive: true, shoe: 'boots', shoeOpen: false, hair: 'wave', hairOpen: false, bodyTypeOverride: null };
 
   function v60ApplyPreset(pid, keepTint) {
     const p = V60_PRESETS[pid];
     if (!p) return;
     v58State.preset = pid;
     v58State.stageMode = 'fitmap';
-    v58State.tintActive = Boolean(keepTint) && !p.isHeatmapBase;
+    v58State.tintActive = (keepTint === false) ? false : true;
     if (V64_PRESET_SHOE[pid]) v58State.shoe = V64_PRESET_SHOE[pid];
     ['outer', 'top', 'bottom'].forEach(k => {
       // Preserve user's custom uploaded photo/item if present
@@ -10124,15 +10140,29 @@ body.mode-cover .topbar-subbar {
     if (t.includes('크롭') || t.includes('레더')) return v60ApplyPreset('belted', false);
   }
 
+  function v83TintOpacity(hex) {
+    const h = String(hex || '').replace('#', '').trim();
+    if (h.length !== 6) return 0.52;
+    const r = parseInt(h.slice(0,2), 16), g = parseInt(h.slice(2,4), 16), b = parseInt(h.slice(4,6), 16);
+    const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+    if (lum < 0.25) return 0.72; // Obsidian / Black / Deep Navy
+    if (lum < 0.55) return 0.62; // Navy / Burgundy / Brown / Charcoal / Denim
+    if (lum < 0.80) return 0.50; // Beige / Camel / Sage / Olive
+    return 0.34;                 // Cream / Ivory / White
+  }
+
   function v60BuildTintOverlay(presetObj, cols) {
-    if (!v58State.tintActive || presetObj.isHeatmapBase || !presetObj.tintPaths) return '';
+    if (!presetObj || !presetObj.tintPaths) return '';
     const tp = presetObj.tintPaths;
     const layers = [];
-    if (tp.bottom && cols.bottom) layers.push(`<path d="${tp.bottom}" fill="${cols.bottom}" fill-opacity="0.34"/>`);
-    if (tp.top && cols.top) layers.push(`<path d="${tp.top}" fill="${cols.top}" fill-opacity="0.34"/>`);
-    if (tp.outer && cols.outer) layers.push(`<path d="${tp.outer}" fill="${cols.outer}" fill-opacity="0.32"/>`);
+    if (tp.bottom && cols.bottom) layers.push(`<path d="${tp.bottom}" fill="${cols.bottom}" fill-opacity="${v83TintOpacity(cols.bottom)}"/>`);
+    if (tp.top && cols.top) layers.push(`<path d="${tp.top}" fill="${cols.top}" fill-opacity="${v83TintOpacity(cols.top)}"/>`);
+    if (tp.outer && cols.outer) layers.push(`<path d="${tp.outer}" fill="${cols.outer}" fill-opacity="${v83TintOpacity(cols.outer)}"/>`);
     if (!layers.length) return '';
-    return `<svg class="v60-tint-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${layers.join('')}</svg>`;
+    return `<svg class="v60-tint-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <defs><filter id="v83-feather" x="-6%" y="-6%" width="112%" height="112%"><feGaussianBlur stdDeviation="0.85"/></filter></defs>
+      <g filter="url(#v83-feather)">${layers.join('')}</g>
+    </svg>`;
   }
 
   // === v74: Recommended outfit pairings -> 1-tap monochrome mannequin tint ===
@@ -10550,7 +10580,7 @@ body.mode-cover .topbar-subbar {
             <main class="v56-stage-box">${(!isM && useFitMap) ? `<span class="v67-bt-badge">${activeBT.label} 체형${activeBTId===autoBT?' · 자동':''}</span>` : ''}
               <div class="cs-svg-wrap v54-body-wrap ${useFitMap ? 'v58-fitmap-wrap' : ''}" style="${useFitMap ? nonBaseScaleStyle : `transform:scale(${sx.toFixed(3)},${sy.toFixed(3)});`}">
                 ${useFitMap
-                  ? `<img class="v58-fitmap-img" src="${stageImgSrc}" alt="${activePreset.label} 알라바스터 마네킹">${v60BuildTintOverlay(activePreset, cols)}`
+                  ? `<img class="v58-fitmap-img${activePreset.isHeatmapBase ? ' v83-mono-base' : ''}" src="${stageImgSrc}" alt="${activePreset.label} 알라바스터 마네킹">${v60BuildTintOverlay(activePreset, cols)}`
                   : csBuildStudioPhoto(cols)}
                 ${csState.heatmap ? `<div class="v54-hm-layer" id="v54-hm-layer" style="background:${hmGradient};"></div>` : ''}
                 ${pinCoords.map(p => `<button type="button" class="cs-pin v58-pin${csState.heatmap ? ' hm-on' : ''}" data-fit-pin="${p.n}" style="left:${p.x}%;top:${p.y}%;background:${p.col};" aria-label="핀 ${p.n}">${p.n}</button>`).join('')}
