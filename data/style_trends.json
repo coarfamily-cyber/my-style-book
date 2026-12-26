@@ -1,12 +1,13 @@
 {
   "schemaVersion": "3.2",
-  "updatedAt": "2026-12-26T00:19:45Z",
+  "updatedAt": "2026-12-26T00:46:00Z",
   "source": "jarvis-luna",
   "beautyKeywords": [
     "파운데이션",
     "쿠션",
     "립스틱",
-    "립틴트"
+    "립틴트",
+    "글로우"
   ],
   "fashionKeywords": [
     "스카프"
@@ -193,6 +194,187 @@
       "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT"
     }
   ],
-  "youtubeUpdates": [],
-  "coverageNote": "Brand RSS updates=30; YouTube RSS skipped (no verified UC... channel IDs configured in config/brand_sources.json)."
+  "youtubeUpdates": [
+    {
+      "channel": "CHANEL",
+      "title": "샤넬 2027 공방 쇼 - le19M에서 만난 마리아카를라 보스코노 — 샤넬 쇼",
+      "url": "https://www.youtube.com/watch?v=_GIdlLHWwag",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "CHANEL",
+      "title": "다가오는 샤넬 2027 공방 컬렉션 쇼 — 샤넬 쇼",
+      "url": "https://www.youtube.com/watch?v=qoIOl5YMkt4",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "CHANEL",
+      "title": "때로 작은 표현이 가장 큰 선물이 됩니다 - 홀리데이 시즌을 위한 샤넬 워치 & 파인 주얼리.",
+      "url": "https://www.youtube.com/watch?v=Ua-f1V6GAHk",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "OLIVEYOUNG (올영TV)",
+      "title": "새로운 고객 경험, 그리고 플랫폼을 향한 도전",
+      "url": "https://www.youtube.com/watch?v=9OIie9SZGe0",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "OLIVEYOUNG (올영TV)",
+      "title": "욕실 꾸미기부터 입욕제 선택까지🔥 회사원A (사우나 교수님)의 홈사우나 특강 | 지금이 제철 EP.6",
+      "url": "https://www.youtube.com/watch?v=TryxtEXZrVg",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "OLIVEYOUNG (올영TV)",
+      "title": "키티러버 또또의 ASMR✨엄~청 귀여워서 난리난 올영X산리오 제품 싹 모음 | 지금이 제철 EP.5",
+      "url": "https://www.youtube.com/watch?v=fih4yYinzPg",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "Christian Dior",
+      "title": "WOMEN F27 더블린 티저 롱 16x9 로고",
+      "url": "https://www.youtube.com/watch?v=1vMe3mc0S2M",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "Christian Dior",
+      "title": "The Making of Sauvage Special Reserve",
+      "url": "https://www.youtube.com/watch?v=oy6s5px5dSA",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "Christian Dior",
+      "title": "Miss Dior by Minjung Kim",
+      "url": "https://www.youtube.com/watch?v=oXDHe1z-dWY",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "YSL Beauty",
+      "title": "What Does Freedom Mean to Aitana? | LIBRE Eau de Parfum by YSL Beauty",
+      "url": "https://www.youtube.com/watch?v=6bEsHTW8RhY",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "YSL Beauty",
+      "title": "Holiday Makeup Tutorial I YSL Beauty Holiday 2026",
+      "url": "https://www.youtube.com/watch?v=7ldLuBoK8kg",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "YSL Beauty",
+      "title": "The YSL Holiday Show Starring Sam Visser & Loli Bahia | YSL Beauty Holiday 2026",
+      "url": "https://www.youtube.com/watch?v=X3FD8oimftc",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "헤라HERA",
+      "title": "여배우 피부는 이렇게 만들어요👩‍🎨 원제홍 원장이 알려주는 글로우 베이스 메이크업 워크샵 | HERA REFLECTION SKIN GLOW FOUNDATION",
+      "url": "https://www.youtube.com/watch?v=xXUN50UdJWo",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "헤라HERA",
+      "title": "취향 좋은 헤라의 수석 아티스트의 집🏠 가구 가격부터 구매처까지 샅샅이 담아 왔습니다 | 헤라주간업무 HERA",
+      "url": "https://www.youtube.com/watch?v=T4O18pi2YNw",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "헤라HERA",
+      "title": "MIDNIGHT ENSEMBLE LOOK",
+      "url": "https://www.youtube.com/watch?v=tKFHyXRHtR4",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "롬앤 romand",
+      "title": "Dear Bestie, 롬앤 NEW #10주년 한정 에디션🎂",
+      "url": "https://www.youtube.com/watch?v=Qua1CQjQQ90",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "롬앤 romand",
+      "title": "☆초미녀☆로 돌아온 롬앤 𝗡𝗘𝗪 레오파드 산리오캐릭터즈 에디션💜🩵",
+      "url": "https://www.youtube.com/watch?v=50GHCRfxCdw",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "롬앤 romand",
+      "title": "잡티종말, 모공종말! 완벽하게 커버되는 #울트라풀커버 롬앤 NEW #UFO쿠션 🛸",
+      "url": "https://www.youtube.com/watch?v=ZUk7Lr4BuPE",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "에스쁘아 espoir",
+      "title": "𝗡𝗘𝗪 𝗦𝗜𝗟𝗞 𝗦𝗞𝗜𝗡 𝗟𝗔𝗬𝗘𝗥 𝗖𝗨𝗦𝗛𝗜𝗢𝗡",
+      "url": "https://www.youtube.com/watch?v=XlJ856lV5WE",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "에스쁘아 espoir",
+      "title": "#𝙉𝙀𝙒 𝘾𝙤𝙡𝙤𝙧𝙛𝙪𝙡 𝙂𝙧𝙤𝙤𝙫𝙚 𝙬𝙞𝙩𝙝 𝘿𝙞𝙨𝙣𝙚𝙮",
+      "url": "https://www.youtube.com/watch?v=pMHKz1a-5P8",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "에스쁘아 espoir",
+      "title": "#𝐍𝐄𝐖 𝐁𝐞 𝐕𝐞𝐥𝐯𝐞𝐭 𝐟𝐨𝐮𝐧𝐝𝐚𝐭𝐢𝐨𝐧 with WINTER",
+      "url": "https://www.youtube.com/watch?v=zZBRns8gjRs",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "Prada",
+      "title": "Prada Holiday 2026 | Luther Ford in “Drawing Prada”",
+      "url": "https://www.youtube.com/watch?v=0k-wjdyJOKM",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "Prada",
+      "title": "Prada Holiday 2026 | Chen Haoyu in “Drawing Prada”",
+      "url": "https://www.youtube.com/watch?v=aPUcXhGBsfE",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "Prada",
+      "title": "Prada Linea Rossa x Red Bull | Skydiving into a Mountain",
+      "url": "https://www.youtube.com/watch?v=N9SeOP9mIl4",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "Miu Miu",
+      "title": "미우미우 홀리데이 2026 | 비하인드 스토리",
+      "url": "https://www.youtube.com/watch?v=Zm9dmExjHE0",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "Miu Miu",
+      "title": "Miu Miu Holiday 2026 Campaign",
+      "url": "https://www.youtube.com/watch?v=EH2_u9W5x5c",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "Miu Miu",
+      "title": "미우미우 2027 봄/여름 패션쇼 | 페트라 콜린스 & 재스퍼 펑크와 함께한 비하인드 스토리",
+      "url": "https://www.youtube.com/watch?v=vgcJr3CRZgg",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "Saint Laurent",
+      "title": "SPRING 27 BY SAINT LAURENT STARRING ZOË KRAVITZ, ROSÉ, CHARLOTTE CARDIN & MORE",
+      "url": "https://www.youtube.com/watch?v=qWquDaoNmgs",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "Saint Laurent",
+      "title": "르 스모킹, 로제와 함께한 60년, 코너 스토리에, 조 크라비츠 외 다수",
+      "url": "https://www.youtube.com/watch?v=0kO6xd77cAQ",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    },
+    {
+      "channel": "Saint Laurent",
+      "title": "안토니 바카렐로의 여성 여름 27 쇼에 참석한 게스트들",
+      "url": "https://www.youtube.com/watch?v=2-6rjANxVfw",
+      "publishedAt": "2026-12-26T00:45:00Z"
+    }
+  ],
+  "coverageNote": "Brand RSS updates=30; YouTube RSS updates=30 (max 30 each, URL-deduplicated)."
 }
