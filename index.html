@@ -312,6 +312,16 @@ a{color:inherit}
   .mk-prod-thumb{width:60px;height:60px}
 }
 
+
+/* === v94: 10-look diverse winter library + category filter strip === */
+.look-cat-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.look-cat-chip{
+  border:1px solid #dfd9cf;background:#faf9f6;color:#544e46;
+  border-radius:999px;padding:3px 9px;font-size:10px;font-weight:700;cursor:pointer;
+}
+.look-cat-chip.on{background:#1b1a17;border-color:#1b1a17;color:#fff}
+.thumb-strip{grid-template-columns:repeat(5,minmax(0,1fr)) !important;gap:6px !important;margin-top:8px !important}
+
 </style>
 </head>
 <body>
@@ -385,6 +395,7 @@ a{color:inherit}
   const LOOKS = [
     {
       id: 'camel',
+      cat: 'coat',
       title: '카멜 벨티드 · 에스프레소',
       img: './assets/look-camel-belted.jpg',
       tones: ['웜/뉴트럴', '봄 웜'],
@@ -402,6 +413,7 @@ a{color:inherit}
     },
     {
       id: 'charcoal',
+      cat: 'coat',
       title: '차콜 더블 · 블랙 모노',
       img: './assets/look-charcoal-double.jpg',
       tones: ['쿨톤', '겨울 딥'],
@@ -419,6 +431,7 @@ a{color:inherit}
     },
     {
       id: 'mocha',
+      cat: 'coat',
       title: '모카 발마칸 · 다크 데님',
       img: './assets/look-mocha-balmacaan.jpg',
       tones: ['웜/뉴트럴', '쿨톤'],
@@ -436,6 +449,7 @@ a{color:inherit}
     },
     {
       id: 'rose',
+      cat: 'tweed',
       title: '로즈 크롭 · 샌드 플리츠',
       img: './assets/look-rose-pleats.jpg',
       tones: ['봄 웜', '웜/뉴트럴'],
@@ -453,6 +467,7 @@ a{color:inherit}
     },
     {
       id: 'burgundy',
+      cat: 'coat',
       title: '버건디 & 그레이 플랫레이',
       img: './assets/flatlay-burgundy-denim.jpg',
       tones: ['겨울 딥', '쿨톤', '웜/뉴트럴'],
@@ -470,6 +485,7 @@ a{color:inherit}
     },
     {
       id: 'argyle',
+      cat: 'jacket',
       title: '블랙 아가일 모노크롬',
       img: './assets/flatlay-black-argyle.jpg',
       tones: ['겨울 딥', '쿨톤'],
@@ -484,6 +500,78 @@ a{color:inherit}
       acc: '실버 체인 목걸이 · 볼캡',
       lip: { name: '소프트 로즈 립', hex: '#A9676D' },
       note: '무채색 톤온톤에 아가일 패턴으로 리듬감을 주어 꾸안꾸 데일리와 카페 룩에 딱 맞아요.'
+    },
+    {
+      id: 'ivoryPuffer',
+      cat: 'puffer',
+      title: '아이보리 숏패딩 · 청바지 · 힐',
+      img: './assets/look-ivory-puffer-denim.jpg',
+      tones: ['쿨톤', '웜/뉴트럴'],
+      hairs: ['단발 보브', '중단발'],
+      weathers: ['freeze', 'chilly'],
+      tpos: ['데일리', '카페', '데이트'],
+      outer:  { name: '아이보리 숏패딩',       hex: '#EAE5D9', cname: 'Ivory Puffer' },
+      top:    { name: '그레이 리브드 니트',     hex: '#9EA1A6', cname: 'Heather Gray' },
+      bottom: { name: '중청 스트레이트 데님',   hex: '#496A8A', cname: 'Medium Denim' },
+      shoes: '블랙 앵클힐 부츠',
+      metal: '실버',
+      acc: '블랙 크로스백 · 실버 미니 후프',
+      lip: { name: '소프트 로즈 립', hex: '#B46F74' },
+      note: '따뜻한 아이보리 숏패딩에 중청 데님과 뾰족코 앵클힐을 매치해 캐주얼하면서도 세련된 한파 룩이에요.'
+    },
+    {
+      id: 'blackLongPuffer',
+      cat: 'puffer',
+      title: '블랙 롱패딩 · 흑청 · 스니커즈',
+      img: './assets/look-black-longpuffer.jpg',
+      tones: ['쿨톤', '겨울 딥', '웜/뉴트럴'],
+      hairs: ['포니테일', '단발 보브', '긴 웨이브'],
+      weathers: ['freeze', 'rain', 'chilly'],
+      tpos: ['출근·미팅', '여행', '데일리', '운동'],
+      outer:  { name: '옵시디언 롱패딩',       hex: '#222428', cname: 'Obsidian' },
+      top:    { name: '오트밀 케이블 니트',     hex: '#CFC4B4', cname: 'Oatmeal' },
+      bottom: { name: '흑청 스트레이트 데님',   hex: '#2E3035', cname: 'Black Denim' },
+      shoes: '화이트 스니커즈',
+      metal: '실버',
+      acc: '그레이 울 머플러',
+      lip: { name: 'MLBB 로즈 틴트', hex: '#A9666A' },
+      note: '한파·눈 오는 날 가장 든든한 블랙 롱패딩에 오트밀 니트·그레이 머플러·화이트 스니커즈로 밝은 포인트를 줬어요.'
+    },
+    {
+      id: 'mustang',
+      cat: 'jacket',
+      title: '브라운 무스탕 · 크림 코듀로이',
+      img: './assets/look-mustang-corduroy.jpg',
+      tones: ['웜/뉴트럴', '봄 웜'],
+      hairs: ['중단발', '긴 웨이브', '단발 보브'],
+      weathers: ['freeze', 'chilly'],
+      tpos: ['데일리', '카페', '데이트', '여행'],
+      outer:  { name: '에스프레소 스웨이드 무스탕', hex: '#5B3E31', cname: 'Espresso Suede' },
+      top:    { name: '블랙 터틀넥',               hex: '#1C1C1E', cname: 'Black' },
+      bottom: { name: '크림 코듀로이 와이드 팬츠',  hex: '#E5DDCE', cname: 'Cream Corduroy' },
+      shoes: '다크브라운 첼시부츠',
+      metal: '골드',
+      acc: '골드 미니 이어링 · 레더 워치',
+      lip: { name: '웜 브릭 로즈', hex: '#A85F52' },
+      note: '에스프레소 무스탕의 묵직한 질감을 크림 코듀로이 팬츠가 부드럽게 풀어주어 겨울 주말 데이트·카페에 잘 어울려요.'
+    },
+    {
+      id: 'tweedBurgundy',
+      cat: 'tweed',
+      title: '블랙 트위드 · 버건디 스커트',
+      img: './assets/look-tweed-burgundy.jpg',
+      tones: ['겨울 딥', '쿨톤', '웜/뉴트럴'],
+      hairs: ['긴 웨이브', '중단발', '포니테일'],
+      weathers: ['chilly', 'mild'],
+      tpos: ['하객·모임', '데이트', '출근·미팅'],
+      outer:  { name: '블랙 트위드 재킷',       hex: '#1D1D1F', cname: 'Black Tweed' },
+      top:    { name: '아이보리 실크 블라우스',  hex: '#F2EEE6', cname: 'Silk Ivory' },
+      bottom: { name: '버건디 울 미디 스커트',  hex: '#6E2231', cname: 'Burgundy' },
+      shoes: '블랙 로우힐 펌프스',
+      metal: '골드',
+      acc: '진주 미니백 · 미니 진주 스터드',
+      lip: { name: '클래식 베리 립', hex: '#882E3F' },
+      note: '블랙 트위드와 버건디 미디 스커트의 대비가 우아해 하객·연말 모임·데이트 룩으로 완성도가 높아요.'
     }
   ];
 
@@ -555,6 +643,7 @@ a{color:inherit}
   let liveWx = null; // memory-only, GPS never persisted
   let wxStatus = '내장 날씨 프리셋';
   let activeTab = 'today';
+  let lookCatFilter = 'all';
 
   function save() {
     try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); } catch (_) {}
@@ -784,8 +873,11 @@ a{color:inherit}
             <span class="look-nav-title">${lk.title} (${curIdx+1}/${LOOKS.length})</span>
             <button type="button" class="look-nav-btn" id="lk-next">다음 룩 →</button>
           </div>
+          <div class="look-cat-row" aria-label="오늘 다른 스타일 필터">
+            ${[['all','전체(10)'],['puffer','패딩'],['coat','코트'],['jacket','무스탕·자켓'],['tweed','트위드·모임']].map(([k,l]) => `<button type="button" class="look-cat-chip${lookCatFilter===k?' on':''}" data-lcat="${k}">${l}</button>`).join('')}
+          </div>
           <div class="thumb-strip">
-            ${LOOKS.map((x, i) => `<button type="button" class="thumb-btn${i===curIdx?' on':''}" data-lk="${i}" title="${x.title}"><img src="${x.img}" alt="${x.title}" /></button>`).join('')}
+            ${LOOKS.map((x, i) => ({ x, i })).filter(({ x }) => lookCatFilter === 'all' || x.cat === lookCatFilter).map(({ x, i }) => `<button type="button" class="thumb-btn${i===curIdx?' on':''}" data-lk="${i}" title="${x.title}"><img src="${x.img}" alt="${x.title}" /></button>`).join('')}
           </div>
         </div>
 
@@ -890,6 +982,7 @@ a{color:inherit}
     host.querySelector('#lk-prev')?.addEventListener('click', () => { S.lookIdx = (curIdx - 1 + LOOKS.length) % LOOKS.length; save(); renderToday(); });
     host.querySelector('#lk-next')?.addEventListener('click', () => { S.lookIdx = (curIdx + 1) % LOOKS.length; save(); renderToday(); });
     host.querySelectorAll('[data-lk]').forEach(b => b.addEventListener('click', () => { S.lookIdx = Number(b.dataset.lk); save(); renderToday(); }));
+    host.querySelectorAll('[data-lcat]').forEach(b => b.addEventListener('click', () => { lookCatFilter = b.dataset.lcat; const first = LOOKS.findIndex(x => lookCatFilter === 'all' || x.cat === lookCatFilter); if (first >= 0) S.lookIdx = first; save(); renderToday(); }));
     host.querySelector('#btn-worn')?.addEventListener('click', () => {
       S.wornLog.unshift({ date: todayStr(), items: [lk.outer.name, lk.top.name, lk.bottom.name] });
       S.wornLog = S.wornLog.slice(0, 14); save();
