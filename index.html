@@ -10000,6 +10000,162 @@ body.mode-cover .topbar-subbar {
     return `<svg class="v60-tint-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${layers.join('')}</svg>`;
   }
 
+  // === v74: Recommended outfit pairings -> 1-tap monochrome mannequin tint ===
+  const V74_COLOR_PAIRINGS = [
+    {
+      id: 'burgundy',
+      label: '버건디 & 그레이',
+      preset: 'longcoatSlacks',
+      outer:  { name: '버건디 롱코트',   hex: '#6E2231' },
+      top:    { name: '그레이 터틀넥',   hex: '#8C8F94' },
+      bottom: { name: '데님 팬츠',       hex: '#5B7898' }
+    },
+    {
+      id: 'blackCream',
+      label: '블랙 & 크림',
+      preset: 'longcoatSlacks',
+      outer:  { name: '블랙 코트',       hex: '#24262B' },
+      top:    { name: '크림 니트',       hex: '#EDE6D8' },
+      bottom: { name: '크림 슬랙스',     hex: '#EDE6D8' }
+    },
+    {
+      id: 'navyBeige',
+      label: '네이비 & 베이지',
+      preset: 'longcoatSlacks',
+      outer:  { name: '네이비 코트',     hex: '#233148' },
+      top:    { name: '아이보리 이너',   hex: '#F0ECE3' },
+      bottom: { name: '베이지 슬랙스',   hex: '#CBBBA0' }
+    },
+    {
+      id: 'oliveIvory',
+      label: '올리브 & 아이보리',
+      preset: 'longcoatSlacks',
+      outer:  { name: '올리브 코트',     hex: '#596348' },
+      top:    { name: '아이보리 니트',   hex: '#F3EFE6' },
+      bottom: { name: '샌드 슬랙스',     hex: '#D9CFC1' }
+    },
+    {
+      id: 'charcoalBlue',
+      label: '차콜 & 블루',
+      preset: 'longcoatSlacks',
+      outer:  { name: '차콜 코트',       hex: '#3B3F46' },
+      top:    { name: '소프트 블루',     hex: '#DDE5EE' },
+      bottom: { name: '미디엄 데님',     hex: '#4F6E91' }
+    }
+  ];
+  let v74ActivePairId = null;
+
+  function v74ApplyCustomColors(outerObj, topObj, bottomObj, preferredPreset, goTo6, pairId) {
+    if (typeof v58State === 'undefined' || typeof v53State === 'undefined') return;
+    const curPresetObj = (typeof V60_PRESETS !== 'undefined') ? V60_PRESETS[v58State.preset] : null;
+    // Always switch to a monochrome mannequin if currently on pre-colored heatmap 'belted'
+    let targetPreset = preferredPreset || ((curPresetObj && !curPresetObj.isHeatmapBase) ? v58State.preset : 'longcoatSlacks');
+    if (typeof V60_PRESETS !== 'undefined' && (!V60_PRESETS[targetPreset] || V60_PRESETS[targetPreset].isHeatmapBase)) {
+      targetPreset = 'longcoatSlacks';
+    }
+    v58State.preset = targetPreset;
+    v58State.stageMode = 'fitmap';
+    v58State.tintActive = true;
+    v74ActivePairId = pairId || null;
+    if (typeof V64_PRESET_SHOE !== 'undefined' && V64_PRESET_SHOE[targetPreset]) {
+      v58State.shoe = V64_PRESET_SHOE[targetPreset];
+    }
+    const applySlot = (key, obj) => {
+      if (!obj || !v53State.slots[key]) return;
+      if (obj.name) v53State.slots[key].name = obj.name;
+      if (obj.hex) v53State.slots[key].hex = obj.hex;
+      v53State.slots[key].photoKey = null;
+    };
+    applySlot('outer', outerObj);
+    applySlot('top', topObj);
+    applySlot('bottom', bottomObj);
+    if (typeof v53SyncColorsAndSave === 'function') v53SyncColorsAndSave();
+    if (goTo6 && typeof v58GoToStep6 === 'function') {
+      v58GoToStep6();
+    }
+    if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
+  }
+
+  function v74ApplyPairing(pairId, goTo6, forcePreset) {
+    const p = V74_COLOR_PAIRINGS.find(x => x.id === pairId);
+    if (!p) return;
+    const curPresetObj = (typeof V60_PRESETS !== 'undefined' && typeof v58State !== 'undefined') ? V60_PRESETS[v58State.preset] : null;
+    const chosenPreset = forcePreset
+      ? p.preset
+      : ((curPresetObj && !curPresetObj.isHeatmapBase) ? v58State.preset : p.preset);
+    v74ApplyCustomColors(p.outer, p.top, p.bottom, chosenPreset, goTo6, p.id);
+  }
+
+  function v74ResetTint() {
+    if (typeof v58State === 'undefined') return;
+    v58State.tintActive = false;
+    v74ActivePairId = null;
+    if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
+  }
+
+  function v74RenderPairBarHTML() {
+    const onTint = (typeof v58State !== 'undefined') && v58State.tintActive;
+    return `<div class="v74-pair-bar" aria-label="추천 배색 입히기">
+      <span class="v74-pair-lbl">추천 배색 입히기</span>
+      ${V74_COLOR_PAIRINGS.map(p => {
+        const active = onTint && v74ActivePairId === p.id;
+        return `<button type="button" class="v74-pair-chip${active ? ' on' : ''}" data-v74-pair="${p.id}">
+          <span class="v74-pair-dots">
+            <i style="background:${p.outer.hex};"></i>
+            <i style="background:${p.top.hex};"></i>
+            <i style="background:${p.bottom.hex};"></i>
+          </span>
+          <span>${p.label}</span>
+        </button>`;
+      }).join('')}
+      <button type="button" class="v74-pair-reset" data-v74-reset="1">원본 무채색</button>
+    </div>`;
+  }
+
+  // === v73: Standalone alabaster studio accessory catalog (multi-toggle) ===
+  const V73_ACCS = [
+    { id: 'hat',        short: '모자',         name: '모자 (비니 & 볼캡)',        srcKey: 'accHat' },
+    { id: 'scarf',      short: '머플러',       name: '머플러 / 캐시미어 스카프',  srcKey: 'accScarf' },
+    { id: 'bag',        short: '가방',         name: '가죽 숄더백',               srcKey: 'accBag' },
+    { id: 'sunglasses', short: '선글라스·시계', name: '선글라스 · 시계 · 주얼리', srcKey: 'accSunglassesWatch' }
+  ];
+  function v73GetAccs() {
+    if (typeof v58State !== 'undefined') {
+      if (!Array.isArray(v58State.accs)) v58State.accs = ['bag', 'sunglasses'];
+      return v58State.accs;
+    }
+    if (!Array.isArray(window._v73Accs)) window._v73Accs = ['bag', 'sunglasses'];
+    return window._v73Accs;
+  }
+  function v73ToggleAcc(id) {
+    const arr = v73GetAccs();
+    const idx = arr.indexOf(id);
+    if (idx >= 0) arr.splice(idx, 1);
+    else arr.push(id);
+    if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
+  }
+  function v73RenderAccPickerHTML(compact) {
+    const sm = (typeof STUDIO_MEDIA !== 'undefined') ? STUDIO_MEDIA : {};
+    const sel = v73GetAccs();
+    const cls = compact ? 'v73-acc-wrap' : 'v73-flatlay-acc';
+    return `<div class="${cls}" data-v73-acc-box>
+      <div class="v73-acc-head">
+        <b>악세사리 매칭 (${sel.length}/4)</b>
+        <span>${sel.length ? sel.map(id => (V73_ACCS.find(a => a.id === id) || {}).short).filter(Boolean).join(' · ') : '선택 없음'}</span>
+      </div>
+      <div class="v73-acc-grid">
+        ${V73_ACCS.map(a => {
+          const on = sel.includes(a.id);
+          return `<button type="button" class="v73-acc-btn${on ? ' on' : ''}" data-v73-acc="${a.id}" aria-pressed="${on ? 'true' : 'false'}" title="${a.name}">
+            <img src="${sm[a.srcKey] || ''}" alt="${a.name}" />
+            <span>${a.short}</span>
+          </button>`;
+        }).join('')}
+      </div>
+    </div>`;
+  }
+
+
   function v58MountStudio(host, forcedView) {
     if (!host) return;
     v55FetchStylingRules();
@@ -12396,161 +12552,6 @@ function v58GoToStep6() {
 
 
 
-  // === v74: Recommended outfit pairings -> 1-tap monochrome mannequin tint ===
-  const V74_COLOR_PAIRINGS = [
-    {
-      id: 'burgundy',
-      label: '버건디 & 그레이',
-      preset: 'longcoatSlacks',
-      outer:  { name: '버건디 롱코트',   hex: '#6E2231' },
-      top:    { name: '그레이 터틀넥',   hex: '#8C8F94' },
-      bottom: { name: '데님 팬츠',       hex: '#5B7898' }
-    },
-    {
-      id: 'blackCream',
-      label: '블랙 & 크림',
-      preset: 'longcoatSlacks',
-      outer:  { name: '블랙 코트',       hex: '#24262B' },
-      top:    { name: '크림 니트',       hex: '#EDE6D8' },
-      bottom: { name: '크림 슬랙스',     hex: '#EDE6D8' }
-    },
-    {
-      id: 'navyBeige',
-      label: '네이비 & 베이지',
-      preset: 'longcoatSlacks',
-      outer:  { name: '네이비 코트',     hex: '#233148' },
-      top:    { name: '아이보리 이너',   hex: '#F0ECE3' },
-      bottom: { name: '베이지 슬랙스',   hex: '#CBBBA0' }
-    },
-    {
-      id: 'oliveIvory',
-      label: '올리브 & 아이보리',
-      preset: 'longcoatSlacks',
-      outer:  { name: '올리브 코트',     hex: '#596348' },
-      top:    { name: '아이보리 니트',   hex: '#F3EFE6' },
-      bottom: { name: '샌드 슬랙스',     hex: '#D9CFC1' }
-    },
-    {
-      id: 'charcoalBlue',
-      label: '차콜 & 블루',
-      preset: 'longcoatSlacks',
-      outer:  { name: '차콜 코트',       hex: '#3B3F46' },
-      top:    { name: '소프트 블루',     hex: '#DDE5EE' },
-      bottom: { name: '미디엄 데님',     hex: '#4F6E91' }
-    }
-  ];
-  let v74ActivePairId = null;
-
-  function v74ApplyCustomColors(outerObj, topObj, bottomObj, preferredPreset, goTo6, pairId) {
-    if (typeof v58State === 'undefined' || typeof v53State === 'undefined') return;
-    const curPresetObj = (typeof V60_PRESETS !== 'undefined') ? V60_PRESETS[v58State.preset] : null;
-    // Always switch to a monochrome mannequin if currently on pre-colored heatmap 'belted'
-    let targetPreset = preferredPreset || ((curPresetObj && !curPresetObj.isHeatmapBase) ? v58State.preset : 'longcoatSlacks');
-    if (typeof V60_PRESETS !== 'undefined' && (!V60_PRESETS[targetPreset] || V60_PRESETS[targetPreset].isHeatmapBase)) {
-      targetPreset = 'longcoatSlacks';
-    }
-    v58State.preset = targetPreset;
-    v58State.stageMode = 'fitmap';
-    v58State.tintActive = true;
-    v74ActivePairId = pairId || null;
-    if (typeof V64_PRESET_SHOE !== 'undefined' && V64_PRESET_SHOE[targetPreset]) {
-      v58State.shoe = V64_PRESET_SHOE[targetPreset];
-    }
-    const applySlot = (key, obj) => {
-      if (!obj || !v53State.slots[key]) return;
-      if (obj.name) v53State.slots[key].name = obj.name;
-      if (obj.hex) v53State.slots[key].hex = obj.hex;
-      v53State.slots[key].photoKey = null;
-    };
-    applySlot('outer', outerObj);
-    applySlot('top', topObj);
-    applySlot('bottom', bottomObj);
-    if (typeof v53SyncColorsAndSave === 'function') v53SyncColorsAndSave();
-    if (goTo6 && typeof v58GoToStep6 === 'function') {
-      v58GoToStep6();
-    }
-    if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
-  }
-
-  function v74ApplyPairing(pairId, goTo6, forcePreset) {
-    const p = V74_COLOR_PAIRINGS.find(x => x.id === pairId);
-    if (!p) return;
-    const curPresetObj = (typeof V60_PRESETS !== 'undefined' && typeof v58State !== 'undefined') ? V60_PRESETS[v58State.preset] : null;
-    const chosenPreset = forcePreset
-      ? p.preset
-      : ((curPresetObj && !curPresetObj.isHeatmapBase) ? v58State.preset : p.preset);
-    v74ApplyCustomColors(p.outer, p.top, p.bottom, chosenPreset, goTo6, p.id);
-  }
-
-  function v74ResetTint() {
-    if (typeof v58State === 'undefined') return;
-    v58State.tintActive = false;
-    v74ActivePairId = null;
-    if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
-  }
-
-  function v74RenderPairBarHTML() {
-    const onTint = (typeof v58State !== 'undefined') && v58State.tintActive;
-    return `<div class="v74-pair-bar" aria-label="추천 배색 입히기">
-      <span class="v74-pair-lbl">추천 배색 입히기</span>
-      ${V74_COLOR_PAIRINGS.map(p => {
-        const active = onTint && v74ActivePairId === p.id;
-        return `<button type="button" class="v74-pair-chip${active ? ' on' : ''}" data-v74-pair="${p.id}">
-          <span class="v74-pair-dots">
-            <i style="background:${p.outer.hex};"></i>
-            <i style="background:${p.top.hex};"></i>
-            <i style="background:${p.bottom.hex};"></i>
-          </span>
-          <span>${p.label}</span>
-        </button>`;
-      }).join('')}
-      <button type="button" class="v74-pair-reset" data-v74-reset="1">원본 무채색</button>
-    </div>`;
-  }
-
-  // === v73: Standalone alabaster studio accessory catalog (multi-toggle) ===
-  const V73_ACCS = [
-    { id: 'hat',        short: '모자',         name: '모자 (비니 & 볼캡)',        srcKey: 'accHat' },
-    { id: 'scarf',      short: '머플러',       name: '머플러 / 캐시미어 스카프',  srcKey: 'accScarf' },
-    { id: 'bag',        short: '가방',         name: '가죽 숄더백',               srcKey: 'accBag' },
-    { id: 'sunglasses', short: '선글라스·시계', name: '선글라스 · 시계 · 주얼리', srcKey: 'accSunglassesWatch' }
-  ];
-  function v73GetAccs() {
-    if (typeof v58State !== 'undefined') {
-      if (!Array.isArray(v58State.accs)) v58State.accs = ['bag', 'sunglasses'];
-      return v58State.accs;
-    }
-    if (!Array.isArray(window._v73Accs)) window._v73Accs = ['bag', 'sunglasses'];
-    return window._v73Accs;
-  }
-  function v73ToggleAcc(id) {
-    const arr = v73GetAccs();
-    const idx = arr.indexOf(id);
-    if (idx >= 0) arr.splice(idx, 1);
-    else arr.push(id);
-    if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
-  }
-  function v73RenderAccPickerHTML(compact) {
-    const sm = (typeof STUDIO_MEDIA !== 'undefined') ? STUDIO_MEDIA : {};
-    const sel = v73GetAccs();
-    const cls = compact ? 'v73-acc-wrap' : 'v73-flatlay-acc';
-    return `<div class="${cls}" data-v73-acc-box>
-      <div class="v73-acc-head">
-        <b>악세사리 매칭 (${sel.length}/4)</b>
-        <span>${sel.length ? sel.map(id => (V73_ACCS.find(a => a.id === id) || {}).short).filter(Boolean).join(' · ') : '선택 없음'}</span>
-      </div>
-      <div class="v73-acc-grid">
-        ${V73_ACCS.map(a => {
-          const on = sel.includes(a.id);
-          return `<button type="button" class="v73-acc-btn${on ? ' on' : ''}" data-v73-acc="${a.id}" aria-pressed="${on ? 'true' : 'false'}" title="${a.name}">
-            <img src="${sm[a.srcKey] || ''}" alt="${a.name}" />
-            <span>${a.short}</span>
-          </button>`;
-        }).join('')}
-      </div>
-    </div>`;
-  }
-
   // === v72: Editorial Flatlay Lookbook (옷 · 구두 · 악세사리, zero humans) ===
   const V72_FLATLAY_LOOKS = [
     {
@@ -12783,6 +12784,11 @@ function v58GoToStep6() {
     host.querySelector('#v75-btn-try-after')?.addEventListener('click', () => v75ApplyLook(after));
   }
   try { v75RenderUpgradeCard(); } catch (_) {}
+
+  // === v76: Guaranteed post-init studio mount (zero TDZ race) ===
+  try {
+    if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
+  } catch (e) { console.warn('v76 post-init studio mount:', e); }
 </script>
   <script src="./jarvis-sync.js" defer></script>
 </body>
