@@ -5931,6 +5931,115 @@ body.mode-cover .topbar-subbar {
     display:none !important;
   }
 
+
+  /* === v88: Ambient-glow 3-pill color stack replacing mannequin hero (13726.jpg style) === */
+  .v88-pill-stage{
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap:14px;
+    padding:18px 14px;
+    background:#f4f2ec;
+    border-radius:16px;
+    box-sizing:border-box;
+  }
+  .v88-color-pill{
+    position:relative;
+    width:100%;
+    border:1px solid rgba(27,26,23,.08);
+    border-radius:999px;
+    padding:15px 22px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:14px;
+    text-align:left;
+    cursor:pointer;
+    transition:transform .16s ease, box-shadow .16s ease;
+    box-sizing:border-box;
+    min-height:82px;
+  }
+  .v88-color-pill:hover{
+    transform:translateY(-1px);
+  }
+  .v88-pill-left{
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+    min-width:0;
+  }
+  .v88-pill-hex-row{
+    display:flex;
+    align-items:center;
+    gap:7px;
+    flex-wrap:wrap;
+  }
+  .v88-pill-slot{
+    font-size:9.5px;
+    font-weight:800;
+    letter-spacing:.03em;
+    padding:2px 7px;
+    border-radius:999px;
+    line-height:1.25;
+  }
+  .v88-pill-hex{
+    font-size:15px;
+    font-weight:800;
+    letter-spacing:.02em;
+    line-height:1.2;
+  }
+  .v88-pill-codes{
+    font-size:10px;
+    font-weight:600;
+    letter-spacing:.01em;
+    line-height:1.35;
+    opacity:.86;
+    font-variant-numeric:tabular-nums;
+  }
+  .v88-pill-right{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-end;
+    gap:2px;
+    text-align:right;
+    flex-shrink:0;
+    max-width:44%;
+  }
+  .v88-pill-cname{
+    font-size:13px;
+    font-weight:800;
+    line-height:1.2;
+    white-space:nowrap;
+  }
+  .v88-pill-gname{
+    font-size:10px;
+    font-weight:600;
+    line-height:1.25;
+    opacity:.82;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    max-width:100%;
+  }
+  /* Make stage box hold pills cleanly without fixed mannequin aspect ratio */
+  #s6-studio-host .v56-stage-box{
+    min-height:unset !important;
+    height:auto !important;
+    padding:0 !important;
+    background:transparent !important;
+  }
+  #s6-studio-host .v58-stage-caption{
+    display:none !important;
+  }
+  @media (max-width:600px){
+    .v88-pill-stage{gap:11px;padding:12px 10px;}
+    .v88-color-pill{padding:13px 18px;min-height:74px;}
+    .v88-pill-hex{font-size:14px;}
+    .v88-pill-cname{font-size:12px;}
+  }
+
 </style>
 </head>
 <body>
@@ -6251,7 +6360,7 @@ body.mode-cover .topbar-subbar {
   <section class="wiz-step" data-step="6">
     <div class="step-head">
       <h1 class="step-title">내 옷장 · 오늘 스타일링</h1>
-      <p class="step-sub">마네킹에 바로 입혀보고, 저장된 옷·슈즈·악세사리를 한눈에 선택해요.</p>
+      <p class="step-sub">저장된 옷·슈즈·악세사리를 고르면 아우터·상의·하의 컬러 조합이 바로 바뀌어요.</p>
     </div>
 
     <div id="v77-s9-daily-host"></div>
@@ -10594,6 +10703,60 @@ body.mode-cover .topbar-subbar {
     return 0.36;                 // Cream / Ivory / White
   }
 
+  // === v88: Ambient-glow color pill stack (replaces mannequin hero) ===
+  function v88ColorMeta(hex) {
+    let h = String(hex || '#8C8F94').replace('#', '').trim();
+    if (h.length === 3) h = h.split('').map(c => c + c).join('');
+    if (h.length !== 6) h = '8C8F94';
+    const r = parseInt(h.slice(0,2), 16), g = parseInt(h.slice(2,4), 16), b = parseInt(h.slice(4,6), 16);
+    const rf = r / 255, gf = g / 255, bf = b / 255;
+    const k = 1 - Math.max(rf, gf, bf);
+    const c = k >= 0.999 ? 0 : Math.round(((1 - rf - k) / (1 - k)) * 100);
+    const m = k >= 0.999 ? 0 : Math.round(((1 - gf - k) / (1 - k)) * 100);
+    const y = k >= 0.999 ? 0 : Math.round(((1 - bf - k) / (1 - k)) * 100);
+    const kp = Math.round(k * 100);
+    const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+    const isLight = lum > 0.62;
+    return {
+      hex: '#' + h.toUpperCase(),
+      r, g, b, c, m, y, k: kp,
+      name: (typeof colorName === 'function') ? colorName('#' + h) : ('#' + h.toUpperCase()),
+      ink: isLight ? '#1b1a17' : '#ffffff',
+      subInk: isLight ? 'rgba(27,26,23,.72)' : 'rgba(255,255,255,.78)',
+      chipBg: isLight ? 'rgba(27,26,23,.09)' : 'rgba(255,255,255,.16)',
+      chipInk: isLight ? '#1b1a17' : '#ffffff',
+      border: isLight ? 'rgba(27,26,23,.10)' : 'rgba(255,255,255,.10)',
+      glow: `0 12px 28px -8px rgba(${r},${g},${b},${isLight ? '0.32' : '0.42'}), 0 2px 6px rgba(27,26,23,.06)`
+    };
+  }
+  function v88BuildColorPillStackHTML() {
+    const defs = [
+      { key: 'outer',  label: '아우터 · 자켓' },
+      { key: 'top',    label: '상의' },
+      { key: 'bottom', label: '하의' }
+    ];
+    const slots = (typeof v53State !== 'undefined' && v53State.slots) ? v53State.slots : {};
+    return `<div class="v88-pill-stage" aria-label="아우터 상의 하의 컬러 배색 카드">
+      ${defs.map(({ key, label }) => {
+        const sl = slots[key] || { name: label, hex: '#8C8F94' };
+        const cm = v88ColorMeta(sl.hex);
+        return `<button type="button" class="v88-color-pill" data-v88-focus-slot="${key}" style="background:${cm.hex};color:${cm.ink};border-color:${cm.border};box-shadow:${cm.glow};" title="${label} 변경하기">
+          <div class="v88-pill-left">
+            <div class="v88-pill-hex-row">
+              <span class="v88-pill-slot" style="background:${cm.chipBg};color:${cm.chipInk};">${label}</span>
+              <span class="v88-pill-hex" style="color:${cm.ink};">${cm.hex}</span>
+            </div>
+            <div class="v88-pill-codes" style="color:${cm.subInk};">C${cm.c} M${cm.m} Y${cm.y} K${cm.k}<br>R${cm.r} G${cm.g} B${cm.b}</div>
+          </div>
+          <div class="v88-pill-right">
+            <span class="v88-pill-cname" style="color:${cm.ink};">${cm.name}</span>
+            <span class="v88-pill-gname" style="color:${cm.subInk};">${sl.name || label}</span>
+          </div>
+        </button>`;
+      }).join('')}
+    </div>`;
+  }
+
   function v60BuildTintOverlay(presetObj, cols) {
     if (!presetObj || !presetObj.tintPaths) return '';
     const tp = presetObj.tintPaths;
@@ -11018,23 +11181,8 @@ body.mode-cover .topbar-subbar {
           ${v53BuildLeftRailHTML(cur, rec)}
           <div class="v58-stage-col">
             <div class="v58-stage-topbar">
-              <span class="v58-stage-caption">${activePreset.label} · ${cur} 사이즈 · 밀착/여유 부위</span>
-
-            </div>
-            <main class="v56-stage-box">
-              <div class="cs-svg-wrap v54-body-wrap ${useFitMap ? 'v58-fitmap-wrap' : ''}" style="${useFitMap ? nonBaseScaleStyle : `transform:scale(${sx.toFixed(3)},${sy.toFixed(3)});`}">
-                ${useFitMap
-                  ? `<img class="v58-fitmap-img${activePreset.isHeatmapBase ? ' v83-mono-base' : ''}" src="${stageImgSrc}" alt="${activePreset.label} 알라바스터 마네킹">${v60BuildTintOverlay(activePreset, cols)}`
-                  : csBuildStudioPhoto(cols)}
-                ${csState.heatmap ? `<div class="v54-hm-layer" id="v54-hm-layer" style="background:${hmGradient};"></div>` : ''}
-                
               </div>
-              <div class="v54-legend-row" style="margin-top:10px;">
-                <span><i style="background:${V54_STATUS_COL.tight};"></i>타이트</span>
-                <span><i style="background:${V54_STATUS_COL.good};"></i>잘 맞아요</span>
-                <span><i style="background:${V54_STATUS_COL.loose};"></i>여유 있어요</span>
-              </div>
-            </main>
+            <main class="v56-stage-box">${v88BuildColorPillStackHTML()}</main>
           </div>
           <section class="v52-card v78-acc-col" id="v78-right-acc-col">
             <div class="v52-card-h"><b>악세사리 · 슈즈 · 헤어</b><span>눌러서 바꾸기</span></div>
@@ -11051,6 +11199,13 @@ body.mode-cover .topbar-subbar {
         </details>
       </div>`;
 
+      host.querySelectorAll('[data-v88-focus-slot]').forEach(btn => btn.addEventListener('click', () => {
+        const sk = btn.dataset.v88FocusSlot || 'outer';
+        if (typeof v86ClosetTab !== 'undefined') v86ClosetTab = sk;
+        if (typeof v86RenderClosetHub === 'function') v86RenderClosetHub();
+        const ch = document.getElementById('v86-closet-host');
+        if (ch && ch.scrollIntoView) ch.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }));
       const rightAccBody = host.querySelector('#v78-right-acc-body');
       if (rightAccBody) {
         const curShoe = V64_SHOES[v58State.shoe] || V64_SHOES.boots;
@@ -11153,7 +11308,7 @@ body.mode-cover .topbar-subbar {
           <p class="v52-sub">내 옷 사진의 #HEX · 디자인 태그 · 퍼스널톤으로 TOP 3 코디를 자동 추천해요.</p>
         </div>
         <div class="v52-mode-right">
-          <button type="button" class="v74-apply-inline" id="v74-btn-flatlay-apply">이 배색으로 마네킹에 입히기 →</button>
+          <button type="button" class="v74-apply-inline" id="v74-btn-flatlay-apply">이 배색으로 적용 →</button>
           <button type="button" class="v55-btn-light" id="v58-btn-go6">내 옷장 · 코디 스튜디오 보기</button>
           <button type="button" class="v55-btn-light" id="v55-btn-shuffle">다른 조합 추천</button>
           <button type="button" class="v55-btn-dark" id="v55-btn-export">900×1200 저장</button>
@@ -12749,7 +12904,7 @@ function v58GoToStep6() {
     [3, '얼굴 사진 촬영', '톤 추출'],
     [4, '베이스 호수 추천', 'COLOR FINDER'],
     [5, '신체 사이즈 등록', '8필드·XS~XXL'],
-    [6, '내 옷장 · 오늘 스타일링', '마네킹·뷰티·일정']
+    [6, '내 옷장 · 오늘 스타일링', '컬러배색·뷰티·일정']
   ];
   function openJumpSheet() {
     const bd = document.getElementById('jump-backdrop');
@@ -13185,7 +13340,7 @@ function v58GoToStep6() {
     host.innerHTML = `<section class="v86-closet-panel" aria-label="내 옷장">
       <div class="v86-closet-head">
         <h2>내 옷장 <span style="font-size:13px;font-weight:600;color:#787166;">(${allItems.length})</span></h2>
-        <span class="v86-closet-sub">착용 중 ${equippedCount}개 · 카드를 눌러 마네킹에 바로 입혀보세요</span>
+        <span class="v86-closet-sub">착용 중 ${equippedCount}개 · 카드를 눌러 컬러 배색에 바로 적용하세요</span>
       </div>
       <div class="v86-closet-tabs">
         ${tabs.map(([k, label]) => `<button type="button" class="v86-closet-tab${v86ClosetTab === k ? ' on' : ''}" data-v86-tab="${k}">${label}</button>`).join('')}
@@ -13396,7 +13551,7 @@ function v58GoToStep6() {
             <div class="v86-rec-swatches">${dots}<span style="font-size:9.5px;color:#787166;margin-left:3px;">매칭도 ${r.baseScore}%</span></div>
             <div class="v86-rec-slots">${rows}</div>
             ${r.note ? `<div class="v86-rec-note">${r.note}</div>` : ''}
-            <button type="button" class="v86-rec-btn" data-v86-apply-rec="${rIdx}">이 추천 코디 마네킹에 입히기 →</button>
+            <button type="button" class="v86-rec-btn" data-v86-apply-rec="${rIdx}">이 배색으로 적용 →</button>
           </article>`;
         }).join('')}
       </div>
@@ -13606,7 +13761,7 @@ function v58GoToStep6() {
                   </div>`).join('')}
               </div>
               <div style="font-size:11px;color:#5A554D;line-height:1.45;margin-top:8px;">${look.note}</div>
-              <button type="button" class="v74-apply-btn" data-v74-ed-apply="${look.id === 'argyle' ? 'blackCream' : 'burgundy'}">이 배색으로 마네킹에 입히기 →</button>
+              <button type="button" class="v74-apply-btn" data-v74-ed-apply="${look.id === 'argyle' ? 'blackCream' : 'burgundy'}">이 배색으로 적용 →</button>
             </div>
           </div>
         </div>
@@ -13749,7 +13904,7 @@ function v58GoToStep6() {
         </div>
         <div class="v75-up-actions">
           <button type="button" class="v75-up-btn ghost" id="v75-btn-try-before">BEFORE 입혀보기</button>
-          <button type="button" class="v75-up-btn" id="v75-btn-try-after">이 전환 코디 마네킹에 입히기 →</button>
+          <button type="button" class="v75-up-btn" id="v75-btn-try-after">이 코디 적용 →</button>
         </div>
       </div>`;
     host.querySelectorAll('[data-v75-mode]').forEach(btn => {
@@ -13855,7 +14010,7 @@ function v58GoToStep6() {
                 <span class="v81-moir-sw"><i style="background:${look.bottom.hex};"></i>${look.bottom.name}</span>
               </div>
               <div class="v81-moir-meta" style="color:#3E3A34;"><b>추천 매칭:</b> ${look.tip}</div>
-              <button type="button" class="v81-moir-apply" data-v81-apply="${look.id}">이 배색으로 마네킹에 입히기 →</button>
+              <button type="button" class="v81-moir-apply" data-v81-apply="${look.id}">이 배색으로 적용 →</button>
             </article>
           `).join('')}
         </div>
