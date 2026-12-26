@@ -4124,6 +4124,23 @@ body.mode-cover .topbar-subbar {
     .v52-stage img{max-height:58vh}
   }
 
+
+/* Full mannequin fit preview (step 6; step 9 uses v52 fit map) */
+.fit-full-card{margin-top:16px;background:#fff;border:1px solid var(--border,#e5e0d5);border-radius:20px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.fit-full-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.fit-full-title{font-size:18px;font-weight:800}.fit-full-sub{font-size:12.5px;color:#777;margin-top:3px}
+.fit-full-grid{display:grid;grid-template-columns:minmax(260px,460px) 1fr;gap:18px;align-items:start}
+.fit-full-stage{position:relative;border-radius:18px;overflow:hidden;background:#e9dfd0}
+.fit-full-stage img{display:block;width:100%;height:auto;object-fit:contain}
+.fit-full-pin{position:absolute;width:27px;height:27px;border-radius:50%;background:#222;color:#fff;border:2px solid #fff;display:grid;place-items:center;font-size:12px;font-weight:800;transform:translate(-50%,-50%);box-shadow:0 3px 10px rgba(0,0,0,.35)}
+.fit-full-sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:10px 0 14px}
+.fit-full-sizes button{border:1px solid #ddd;background:#fff;border-radius:10px;padding:11px;cursor:pointer;font-weight:800}
+.fit-full-sizes button.on{background:#222;color:#fff;border-color:#222}
+.fit-full-row{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #eee}
+.fit-full-num{width:23px;height:23px;border-radius:50%;background:#222;color:#fff;display:grid;place-items:center;font-size:12px;font-weight:800;flex:none}
+.fit-full-row b{font-size:14px}.fit-full-row span{display:block;color:#777;font-size:12.5px;margin-top:2px}
+.fit-full-tag{margin-left:auto;font-weight:800;font-size:13px;white-space:nowrap}
+@media(max-width:760px){.fit-full-grid{grid-template-columns:1fr}.fit-full-card{padding:12px}}
 </style>
 </head>
 <body>
@@ -4458,6 +4475,7 @@ body.mode-cover .topbar-subbar {
         <button type="button" class="btn btn-sm cs-jump-btn" id="btn-s6-open-cs">색상·스타일 미리보기 (9단계) →</button>
       </div>
     </div>
+    <div class="fit-full-host" data-fit-host="6"></div>
   </section>
 
   <!-- STEP 7: 화장 스타일 추천 -->
@@ -9485,5 +9503,38 @@ body.mode-cover .topbar-subbar {
     if (typeof hasAnyDressedGarment === 'function' && hasAnyDressedGarment()) updateCompositeSnapshot();
   });</script>
   <script src="./jarvis-sync.js" defer></script>
+
+<script>
+(function(){
+  var STD={S:{chest:92,shoulder:40,sleeve:59,length:64},M:{chest:98,shoulder:42,sleeve:61,length:67},L:{chest:104,shoulder:44,sleeve:63,length:70},XL:{chest:112,shoulder:47,sleeve:65,length:73}};
+  var cur=localStorage.getItem('stylebook-fit-size')||'M'; if(!STD[cur])cur='M';
+  function body(){
+    var bm={height:165,chest:84,waist:66};
+    try{var st=JSON.parse(localStorage.getItem('my_style_book_v17')||'{}'); if(st&&st.bm)bm=Object.assign(bm,st.bm);}catch(e){}
+    return {chest:+bm.chest||84,shoulder:+bm.shoulder||Math.round((+bm.chest||84)*0.45+2),sleeve:+bm.sleeve||Math.round((+bm.height||165)*0.355),length:Math.round((+bm.height||165)*0.39)};
+  }
+  function tag(diff,lo,hi){return diff<lo?'타이트':diff<=hi?'잘 맞아요':'여유 있어요';}
+  function render(){
+    var g=STD[cur],b=body();
+    var rows=[
+      [1,'가슴',g.chest-b.chest,tag(g.chest-b.chest,6,16)],
+      [2,'어깨',g.shoulder-b.shoulder,tag(g.shoulder-b.shoulder,1,4)],
+      [3,'소매',g.sleeve-b.sleeve,tag(g.sleeve-b.sleeve,0,3)],
+      [4,'기장',g.length-b.length,tag(g.length-b.length,1,6)]
+    ];
+    document.querySelectorAll('.fit-full-host').forEach(function(host){
+      host.innerHTML='<div class="fit-full-card"><div class="fit-full-head"><div><div class="fit-full-title">전체 마네킹 핏 확인</div><div class="fit-full-sub">옷을 고른 뒤 사이즈별 핏을 확인해요</div></div><b>'+cur+' 사이즈</b></div>'
+      +'<div class="fit-full-grid"><div class="fit-full-stage"><img src="./assets/fit-map-belted.jpg" alt="머리부터 발끝까지 전체 마네킹">'
+      +'<div class="fit-full-pin" style="left:55%;top:29%">1</div><div class="fit-full-pin" style="left:64%;top:22%">2</div><div class="fit-full-pin" style="left:66%;top:47%">3</div><div class="fit-full-pin" style="left:42%;top:40%">4</div></div>'
+      +'<div><b>사이즈 선택</b><div class="fit-full-sizes">'+Object.keys(STD).map(function(sz){return '<button type="button" data-fit-size="'+sz+'" class="'+(sz===cur?'on':'')+'">'+sz+'</button>';}).join('')+'</div>'
+      +rows.map(function(r){return '<div class="fit-full-row"><div class="fit-full-num">'+r[0]+'</div><div><b>'+r[1]+'</b><span>여유 '+(r[2]>=0?'+':'')+r[2]+'cm</span></div><div class="fit-full-tag">'+r[3]+'</div></div>';}).join('')
+      +'<div style="color:#777;font-size:12.5px;line-height:1.55;margin-top:12px">5단계에 등록한 내 치수 기준으로 계산해요. 9단계에서도 같은 전체 마네킹 핏을 확인할 수 있어요.</div></div></div></div>';
+      host.querySelectorAll('[data-fit-size]').forEach(function(btn){btn.addEventListener('click',function(){cur=btn.getAttribute('data-fit-size');localStorage.setItem('stylebook-fit-size',cur);render();});});
+    });
+  }
+  render();
+  document.addEventListener('click',function(){setTimeout(render,350);});
+})();
+</script>
 </body>
 </html>
