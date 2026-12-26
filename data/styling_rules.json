@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-26T03:13:30Z",
+  "updatedAt": "2026-12-26T03:33:45Z",
   "team": "fashion_styling_curator",
   "teamLabel": "패션 스타일링 큐레이터",
   "policy": "public_rss_and_verified_official_channels_only",
@@ -1243,6 +1243,49 @@
       ],
       "source": "Cosmopolitan Korea",
       "sourceUrl": "https://www.cosmopolitan.co.kr/article/1903808"
+    },
+    {
+      "id": "moir_01",
+      "category": "winter_outer",
+      "title": "에스프레소 브라운 울 카멜 코트 + 뉴트럴 니트 레이어링",
+      "formula": "에스프레소 브라운 롱/미디 울 카멜 코트 + 아이보리·오트밀 터틀넥 + 슬림 블랙/데님 팬츠",
+      "bestFor": [
+        "winter_outer",
+        "color_pairing",
+        "tpo_office"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "brand_rss",
+      "channel": "MOIR SEOUL",
+      "season": "2026 F/W",
+      "key_colors": [
+        "espresso brown",
+        "oatmeal",
+        "black"
+      ],
+      "source": "MOIR SEOUL",
+      "sourceUrl": "https://moirseoul.com/product/엘리너-울-카멜-코트-에스프레소브라운/29695/"
+    },
+    {
+      "id": "moir_02",
+      "category": "winter_outer",
+      "title": "차콜·카멜베이지 캐시미어 하프 코트 + 톤온톤 하의",
+      "formula": "차콜 또는 카멜베이지 캐시미어 울 하프 코트 + 동계열 니트 숄/터틀넥 + 스트레이트 팬츠",
+      "bestFor": [
+        "winter_outer",
+        "silhouette",
+        "tpo_office"
+      ],
+      "origin": "extracted_from_article",
+      "source_type": "brand_rss",
+      "channel": "MOIR SEOUL",
+      "season": "2026 F/W",
+      "key_colors": [
+        "charcoal",
+        "camel beige"
+      ],
+      "source": "MOIR SEOUL",
+      "sourceUrl": "https://moirseoul.com/product/로잘린-캐시미어-울-하프-코트-차콜/29520/"
     }
   ],
   "magazineFeedStatus": [
