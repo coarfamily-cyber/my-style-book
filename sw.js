@@ -90,7 +90,7 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
-  if (req.url.includes('hair_trends.json') || req.url.includes('style_trends.json') || req.url.includes('styling_rules.json')) {
+  if (req.url.includes('hair_trends.json') || req.url.includes('style_trends.json') || req.url.includes('styling_rules.json') || req.url.includes('makeup_trends.json')) {
     event.respondWith(fetch(req).then((res) => { if (res && res.ok) { const clone = res.clone(); caches.open(CACHE_NAME).then((c) => c.put(req, clone)); } return res; }).catch(() => caches.match(req).then((m) => m || new Response('{"items":[]}', { headers: { 'Content-Type': 'application/json' } }))));
     return;
   }

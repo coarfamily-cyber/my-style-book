@@ -1,0 +1,476 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-26T02:53:00Z",
+  "source": "jarvis-luna (9 magazine RSS + 8 beauty YouTube channels + clean beauty domain feeds)",
+  "totalCount": 50,
+  "trendingColors": [
+    {
+      "color": "글로우/윤광",
+      "mentions": 3
+    },
+    {
+      "color": "딥 레드",
+      "mentions": 2
+    },
+    {
+      "color": "플럼",
+      "mentions": 2
+    },
+    {
+      "color": "브라운",
+      "mentions": 1
+    }
+  ],
+  "items": [
+    {
+      "category": "tone_tip",
+      "tone": "cool",
+      "source": "W Korea",
+      "title": "2027 눈여겨봐야 할 컬러, 아쿠아 스플래시",
+      "url": "https://www.wkorea.com/2026/12/26/2027-%eb%88%88%ec%97%ac%ea%b2%a8%eb%b4%90%ec%95%bc-%ed%95%a0-%ec%bb%ac%eb%9f%ac-%ec%95%84%ec%bf%a0%ec%95%84-%ec%8a%a4%ed%94%8c%eb%9e%98%ec%8b%9c/",
+      "published_at": "Sat, 26 Dec 2026 01:00:00 +0000",
+      "summary": "아쿠아 스플래시 팬톤(Pantone)이 선정한 올해의 색 ‘아쿠아 스플래시(Aqua Splash)’는 맑은 물빛을 연상시킨다. 팬톤 총괄 디렉터 리트리스 아이즈먼(Leatrice Eiseman)은 마음에 평온함을 주는 동시에 새로운 활력을 불어넣는 컬"
+    },
+    {
+      "category": "tone_tip",
+      "tone": "all",
+      "source": "W Korea",
+      "title": "이번 겨울, 세련된 사람들이 고른 고귀한 컬러",
+      "url": "https://www.wkorea.com/2026/12/25/%ec%9d%b4%eb%b2%88-%ea%b2%a8%ec%9a%b8-%ec%84%b8%eb%a0%a8%eb%90%9c-%ec%82%ac%eb%9e%8c%eb%93%a4%ec%9d%b4-%ea%b3%a0%eb%a5%b8-%ea%b3%a0%ea%b7%80%ed%95%9c-%ec%bb%ac%eb%9f%ac/",
+      "published_at": "Fri, 25 Dec 2026 06:00:00 +0000",
+      "summary": "이번 겨울 포인트 컬러는 보라입니다. 요즘 유행하는 보라는 여느 보라색과는 조금 다릅니다. 이름 앞에 ‘로열’이라는 수식어가 붙는 로열 퍼플(Royal Purple)이죠. 과거 보라는 아무나 입을 수 있는 컬러가 아니었습니다. 고둥에서 추출한 보라색"
+    },
+    {
+      "category": "cheek",
+      "tone": "all",
+      "source": "ELLE KOREA",
+      "title": "나스 리퀴드 블러셔에 반한 이유, 자연스러운 혈색과 윤광",
+      "url": "https://www.elle.co.kr/article/1915113",
+      "published_at": "Fri, 25 Dec 2026 06:38:07 GMT",
+      "summary": "나스 리퀴드 블러셔에 반한 이유, 자연스러운 혈색과 윤광"
+    },
+    {
+      "category": "cheek",
+      "tone": "all",
+      "source": "ELLE KOREA",
+      "title": "블러셔 하나로 메이크업 분위기를 바꾸는 프라다 터치 블러쉬",
+      "url": "https://www.elle.co.kr/article/1915119",
+      "published_at": "Fri, 25 Dec 2026 06:21:29 GMT",
+      "summary": "블러셔 하나로 메이크업 분위기를 바꾸는 프라다 터치 블러쉬"
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "ELLE KOREA",
+      "title": "에스티 로더 더블 웨어 파운데이션, 29년 만에 무엇이 달라졌을까?",
+      "url": "https://www.elle.co.kr/article/1915081",
+      "published_at": "Fri, 25 Dec 2026 05:59:58 GMT",
+      "summary": "에스티 로더 더블 웨어 파운데이션, 29년 만에 무엇이 달라졌을까?"
+    },
+    {
+      "category": "eye",
+      "tone": "all",
+      "source": "Harper's Bazaar Korea",
+      "title": "가인의 무쌍 스모키 메이크업이 다시 주목받는 이유",
+      "url": "https://www.harpersbazaar.co.kr/article/1915539",
+      "published_at": "Fri, 25 Dec 2026 04:28:27 GMT",
+      "summary": "가인의 무쌍 스모키 메이크업이 다시 주목받는 이유"
+    },
+    {
+      "category": "tone_tip",
+      "tone": "all",
+      "source": "Cosmopolitan Korea",
+      "title": "[저스트 메이크업] 시즌2 컬러샤먼과 팔레트몬스터가 완성한 이효리 파격적 화보 공개",
+      "url": "https://www.cosmopolitan.co.kr/article/1915481",
+      "published_at": "Sat, 26 Dec 2026 01:00:00 GMT",
+      "summary": "의 두 파이널리스.. ]]>"
+    },
+    {
+      "category": "tone_tip",
+      "tone": "all",
+      "source": "Cosmopolitan Korea",
+      "title": "[저스트 메이크업] 시즌2 최종 우승자, 컬러샤먼이 그려낸 이효리 커버 공개",
+      "url": "https://www.cosmopolitan.co.kr/article/1915473",
+      "published_at": "Fri, 25 Dec 2026 13:00:00 GMT",
+      "summary": "[저스트 메이크업] 시즌2 최종 우승자, 컬러샤먼이 그려낸 이효리 커버 공개"
+    },
+    {
+      "category": "cheek",
+      "tone": "all",
+      "source": "Vogue",
+      "title": "The 11 Best Powder Blushes for a Flush That Actually Lasts",
+      "url": "https://www.vogue.com/article/best-powder-blushes",
+      "published_at": "Thu, 24 Dec 2026 12:00:00 +0000",
+      "summary": "From demure to bold, the best powder blush formulas are buildable and blendable—wear them on their own, or atop your favorite liquid and cre"
+    },
+    {
+      "category": "eye",
+      "tone": "all",
+      "source": "Elle",
+      "title": "The Best Holiday Perfumes to Wear to Every Party, Dinner, and Cozy Night In",
+      "url": "https://www.elle.com/beauty/makeup-skin-care/a74745727/best-holiday-perfumes/",
+      "published_at": "Wed, 23 Dec 2026 14:00:00 +0000",
+      "summary": "From smoky woods to cozy gourmands, these fragrances capture holiday magic."
+    },
+    {
+      "category": "eye",
+      "tone": "all",
+      "source": "Harper's Bazaar",
+      "title": "Charli XCX’s Smoky Eye Is So New Year’s Eve-Coded",
+      "url": "https://www.harpersbazaar.com/beauty/makeup/a74759701/charli-xcx-snl-smoky-eye-makeup-photos/",
+      "published_at": "Mon, 21 Dec 2026 19:38:08 +0000",
+      "summary": "Here’s how to get the look"
+    },
+    {
+      "category": "eye",
+      "tone": "all",
+      "source": "Allure",
+      "title": "9 Best Mascaras That Lift and Lengthen",
+      "url": "https://www.allure.com/gallery/editors-favorite-mascaras",
+      "published_at": "Fri, 25 Dec 2026 13:30:00 +0000",
+      "summary": "They bring all of the drama, none of the clumping."
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "Allure",
+      "title": "8 Best Medium Coverage Foundations of 2026 for a Skin-Like Finish",
+      "url": "https://www.allure.com/story/best-medium-coverage-foundations",
+      "published_at": "Thu, 24 Dec 2026 12:00:00 +0000",
+      "summary": "These expert-approved formulas blur without caking."
+    },
+    {
+      "category": "lip",
+      "tone": "all",
+      "source": "Allure",
+      "title": "6 Best Lip Plumpers 2026 to Add Volume and Shine",
+      "url": "https://www.allure.com/gallery/best-lip-plumpers",
+      "published_at": "Tue, 22 Dec 2026 13:30:00 +0000",
+      "summary": "Bonus: These plumpers double as lip tints, glosses, and balms."
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "Allure",
+      "title": "7 Drugstore Foundations for Every Skin Type and Finish",
+      "url": "https://www.allure.com/gallery/best-drugstore-foundation",
+      "published_at": "Mon, 21 Dec 2026 13:30:00 +0000",
+      "summary": "Pros keep these affordable formulas in their kits for a reason."
+    },
+    {
+      "category": "tone_tip",
+      "tone": "warm",
+      "source": "Allure",
+      "title": "6 Best Tanning Mousses for a Beach-Worthy Bronze",
+      "url": "https://www.allure.com/story/best-tanning-mousses",
+      "published_at": "Sat, 19 Dec 2026 13:30:00 +0000",
+      "summary": "They deliver a warm wash of color without patchiness, transfer, or that telltale tanner smell."
+    },
+    {
+      "category": "lip",
+      "tone": "all",
+      "source": "Allure",
+      "title": "Charli XCX Matched Her Lipstick to Her Festive Little Cocktail - See Photo",
+      "url": "https://www.allure.com/story/charli-xcx-matching-lipstick-drink",
+      "published_at": "Fri, 18 Dec 2026 20:21:55 +0000",
+      "summary": "Gloss before liquor, never looked slicker."
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "Allure",
+      "title": "8 Best Full-Coverage Foundations That Feel Breathable",
+      "url": "https://www.allure.com/story/best-full-coverage-foundations",
+      "published_at": "Fri, 18 Dec 2026 15:00:00 +0000",
+      "summary": "Yes, it's possible."
+    },
+    {
+      "category": "lip",
+      "tone": "all",
+      "source": "Allure",
+      "title": "9 Best Lip Balms for Dry Lips",
+      "url": "https://www.allure.com/story/best-lip-balms-for-dry-lips",
+      "published_at": "Fri, 18 Dec 2026 13:00:00 +0000",
+      "summary": "Can't-live-without status."
+    },
+    {
+      "category": "tone_tip",
+      "tone": "all",
+      "source": "YSL Beauty",
+      "title": "Holiday Makeup Tutorial I YSL Beauty Holiday 2026",
+      "url": "https://www.youtube.com/watch?v=7ldLuBoK8kg",
+      "published_at": null,
+      "summary": "YSL Beauty 공식 YouTube 채널 공개 영상"
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "헤라HERA",
+      "title": "여배우 피부는 이렇게 만들어요👩‍🎨 원제홍 원장이 알려주는 글로우 베이스 메이크업 워크샵 | HERA REFLECTION SKIN GLOW FOUNDATION",
+      "url": "https://www.youtube.com/watch?v=xXUN50UdJWo",
+      "published_at": null,
+      "summary": "헤라HERA 공식 YouTube 채널 공개 영상"
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "롬앤 romand",
+      "title": "잡티종말, 모공종말! 완벽하게 커버되는 #울트라풀커버 롬앤 NEW #UFO쿠션 🛸",
+      "url": "https://www.youtube.com/watch?v=ZUk7Lr4BuPE",
+      "published_at": null,
+      "summary": "롬앤 romand 공식 YouTube 채널 공개 영상"
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "코스모닝",
+      "title": "올리브영·네이버 베이스메이크업 키워드 - 코스모닝",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VTW1LWHBCd25ITjBjSWg4bHRqcHkyV1dxVU1iUjlCalFKT09UMGdFaFM3cGxNX0NrTERrb2NQdENwQVlQcklPQTlCU1BwcEM2bTVMeDVMLVVIZ2ZhV1E?oc=5",
+      "published_at": "Mon, 16 Jun 2025 07:00:00 GMT",
+      "summary": "올리브영·네이버 베이스메이크업 키워드 - 코스모닝"
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "코스인코리아닷컴",
+      "title": "지베르니, 고밀착 시그니처 라인 '고밀착 시그니처 쿠션' 출시 - 코스인코리아닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85U0RMYWV5bFZjMzBOVUdOd3B2Q0I1OWtwZlV1UERrWWwwcEJLcTZhUVo2NW1kZ1JQckN6anlqT1g2OFZMcndBQ1pZNlYtQWQ4UF9wNjRRYnR6TFBhYWc?oc=5",
+      "published_at": "Mon, 05 Sep 2022 07:00:00 GMT",
+      "summary": "지베르니, 고밀착 시그니처 라인 '고밀착 시그니처 쿠션' 출시 - 코스인코리아닷컴"
+    },
+    {
+      "category": "base",
+      "tone": "neutral",
+      "source": "얼루어 코리아",
+      "title": "내 피부에 딱 맞는 인기 절정 베이스컬러 21호 - 얼루어 코리아",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOcVV5SmJiaVZyb21WbzkyWjViTjRkdmlId281LW9GT3ZaXzBrd3Rib2JhMjRpSXZjN1M4NFFUa2tERE1RTmJaNUFrU1Q3cjhuUnluQTc5aUtTOGtvOGt6dlFKUDd1TVpXMVlDYkRoNzZHMmtFQVA5elIzNGhXaF9jRWhHekVzcVhPNTlrWmZpUnZoMFcwekM0akttMlQtd0FlY1o2bUdkclRnbEdkVGFXdFZsald6X3loRktTYjRqSmxmcnNmY0VvODRBYjFCdWJMczhMMW94WTEzcU9LMUpWTmxfUkF3M3BXd3JYR1dPYUFubkdkc3dfUDkzSS1zSks3bE9HQTBLeERFWmN6TEEzTUx2MjItS0ZwVDY4ckdwV1VVWHZGX1J0Rzhn?oc=5",
+      "published_at": "Tue, 23 Aug 2016 07:00:00 GMT",
+      "summary": "내 피부에 딱 맞는 인기 절정 베이스컬러 21호 - 얼루어 코리아"
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "엘르 코리아 │ ELLE KOREA",
+      "title": "헤라 블랙 쿠션이 K뷰티의 아이콘으로 자리 잡은 이유 - 엘르 코리아 │ ELLE KOREA",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40d1lUQzRWX0g0UjNrSTR6SXlPUUR3em5TNVBsUTZFaUZ1ejl6dGluRUJ0VzNBVzAxRmZBMVhtSE9FSjVUd3JBMTU0Q2duR0E?oc=5",
+      "published_at": "Thu, 24 Dec 2026 08:00:00 GMT",
+      "summary": "헤라 블랙 쿠션이 K뷰티의 아이콘으로 자리 잡은 이유 - 엘르 코리아 │ ELLE KOREA"
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "우먼센스",
+      "title": "진짜 달라진 뉴 파운데이션 라인업 - 우먼센스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UZjM1aGhxYVFtY0pVeFF3el9IUDF5ZVBuUkU2X1ZMR21JMDU5WVh1U2hlWlRCVEQxWFRGOEhBc3Z5b3dIZ1NobEMyZF9QMXNNaW93MlJhdkhWamxmRnoyN0RPa0RFSV95SVl4R0Ytcw?oc=5",
+      "published_at": "Sat, 28 Feb 2026 08:00:00 GMT",
+      "summary": "진짜 달라진 뉴 파운데이션 라인업 - 우먼센스"
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "브런치",
+      "title": "쿠션 색을 바꾼다는 결정에 대하여 - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lLXZQeTFscEVobVl4Sk9JR3FiQzhKeGhURks0VzlmbkxCandvbFliX0pkZGZMYWRCdG8xWEJmN0ZEMG9lSWVqRjVJTEd1dw?oc=5",
+      "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "summary": "쿠션 색을 바꾼다는 결정에 대하여 - 브런치"
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "주간신문씨엠엔",
+      "title": "헤라 쿠션 8년 연속 1위…블랙 쿠션 인기 잇는다 - 주간신문씨엠엔",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83VUZINEFPRnk3bkxtOWFQTkVOWWlub1J3SHA1QmVId2V4MmVfZ0pPLVVJdm8tRmFWM1c5QUsxeUZCUmZleVZLSy1jY2NLWWg2RUpuZFhqUGxzV3ZuQkxRM3NGa0xSaFExTXI4?oc=5",
+      "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "summary": "헤라 쿠션 8년 연속 1위…블랙 쿠션 인기 잇는다 - 주간신문씨엠엔"
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "우먼컨슈머",
+      "title": "헤라, 국내 쿠션 시장 8년 연속 1위… 블랙 쿠션 인기 이어간다 - 우먼컨슈머",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCaWd4S013WkxlVGo0X2VTLUtYYWdFbG9KYmFYOXB6UFFFd000eVNYZFA2R1BsUGZOZlpfZkxQbFVueW1fTzlEUmFWNHJvVW9RWGlJaVBnWVdDVlNRTi1PV0E5YWo0bXV1OVhONg?oc=5",
+      "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "summary": "헤라, 국내 쿠션 시장 8년 연속 1위… 블랙 쿠션 인기 이어간다 - 우먼컨슈머"
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "조세일보",
+      "title": "\"블랙 쿠션 누적 1400만개\"…헤라, 국내 쿠션 시장 8년 연속 1위 - 조세일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84Mk5LSUJieTlVYlp0Mlh4bGFSVS16aTNxemd4UjNvYjBoQ2NvTHhzTFE4RWNxRjdFemJaSUZOTThzQnd1cVNIYmVSTTZ1YU1EeExnSWhxM08xTVBmU2pOYktIN0YzOEZLV3B3eUZLbw?oc=5",
+      "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "summary": "\"블랙 쿠션 누적 1400만개\"…헤라, 국내 쿠션 시장 8년 연속 1위 - 조세일보"
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "뉴스웍스",
+      "title": "아모레퍼시픽 헤라, 블랙 쿠션 파운데이션 앞세워 국내 쿠션 시장 8년 연속 1위 - 뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wN19YNFdNbEVlR0VUdTZaSzRheGNuVDZxbTd5dlpVX2VVUEMzM1pYWlNCYTE2anZWQ2pSTEpRckJpUzhzTTJHUFpaN0dlOFZqRWV5Tm5YWjEyWjFKTVR0djBQY21MZkpnSUhTUEtoUdIBc0FVX3lxTE1RU2p0OGFRQjNaX1RMMjNuTks5NFFKQWFnTzhKVnEybGE3eUxBQ3djdVBwMEwzS2VadmhrR0VIMU81VFNXWFYxNVlabjJBemJCWDJNVFJ5cmFYUnhiUVhuUUlGR3Bjc2UtdS1vT1l2Ymw4bXc?oc=5",
+      "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "summary": "아모레퍼시픽 헤라, 블랙 쿠션 파운데이션 앞세워 국내 쿠션 시장 8년 연속 1위 - 뉴스웍스"
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "코스인코리아닷컴",
+      "title": "아모레퍼시픽 헤라, 국내 쿠션 시장 8년 연속 1위 기록 브랜드 경쟁력 입증 - 코스인코리아닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TQW9TSjNKQ0l4U251RE1MUlNGY2FZVjkyVmt4NkdRUVVDeGlzTGdsWjhqZl9za1F2WTFuUXV3OEJrZ3g3U0N1TUpEZkJ5c3RrcmozRElWR21ZeTFDeHZuZ2RPYw?oc=5",
+      "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "summary": "아모레퍼시픽 헤라, 국내 쿠션 시장 8년 연속 1위 기록 브랜드 경쟁력 입증 - 코스인코리아닷컴"
+    },
+    {
+      "category": "base",
+      "tone": "all",
+      "source": "ER 이코노믹리뷰",
+      "title": "아모레퍼시픽 '헤라', 韓 쿠션 시장 호령 - ER 이코노믹리뷰",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmLXdMeWxZRGpHV0M0NC1sbENVTGJ6RVdsYW1sd3h0cC1JSV83emVHRFBKOUlraUozMmYwUWp0eVdhTFhLMi1qSkNFVXdRTE93MFhYbzdJU0l1SDVFWTdMMG10MXVVWnR5blVuVA?oc=5",
+      "published_at": "Mon, 23 Nov 2026 01:33:58 GMT",
+      "summary": "아모레퍼시픽 '헤라', 韓 쿠션 시장 호령 - ER 이코노믹리뷰"
+    },
+    {
+      "category": "eye",
+      "tone": "warm",
+      "source": "하퍼스 바자 코리아",
+      "title": "스모키 메이크업, 블랙 대신 브라운이면 달라진다 - 하퍼스 바자 코리아",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kSTBuczd4bTY1U3dUUUpRdTRYWFg5QXNVOGhtN05YcWFmZE1Td2VoT3JIXzV5eklOUVRvUktmOEZKQjlscTFrckFYS25WNEVkOGpEN2d2enR6MUE?oc=5",
+      "published_at": "Thu, 22 Oct 2026 07:00:00 GMT",
+      "summary": "스모키 메이크업, 블랙 대신 브라운이면 달라진다 - 하퍼스 바자 코리아"
+    },
+    {
+      "category": "tone_tip",
+      "tone": "all",
+      "source": "여성동아",
+      "title": "24 F/W 메이크업 트렌드 리포트 - 여성동아",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nZHpyYW9PVG9jV29wWnJDY2NzbzRqY2RqTUtLcURDN3did0ZVR19YYjFacU1ONDhhTGlVVWU4dzJFOG1jMzFLZjJhVk9oZlF4dUFvalljM0FnMXlWN3E4Rms5ZEU?oc=5",
+      "published_at": "Wed, 02 Oct 2024 07:00:00 GMT",
+      "summary": "24 F/W 메이크업 트렌드 리포트 - 여성동아"
+    },
+    {
+      "category": "eye",
+      "tone": "all",
+      "source": "CNC NEWS",
+      "title": "에뛰드, 팔레트 하나로 완성하는 블러링 메이크업 ‘플레이 멀티 아이즈’ - CNC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ub2hxWE1Xc1F2blNxZExzRExTRHV5eVA0MmZQRmdsQnpTQ25jMlJrNnliZnJWWmxqanNINDNhLXBSblc4WVNqQmFPZEVyRnRrcTNwc1A2OG53M2FQNlluRA?oc=5",
+      "published_at": "Mon, 21 Oct 2024 07:00:00 GMT",
+      "summary": "에뛰드, 팔레트 하나로 완성하는 블러링 메이크업 ‘플레이 멀티 아이즈’ - CNC NEWS"
+    },
+    {
+      "category": "eye",
+      "tone": "all",
+      "source": "코스모폴리탄 코리아",
+      "title": "겨울 아이 메이크업 5, 진한 아이라인 없이 눈매 살리는 법 - 코스모폴리탄 코리아",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PMnMyUy1iaEg3clFzb1JTOW5yUWs0a2dNNHdWZ1lJdjRSX05mMmZXZ2tFQy1Qcl9saTh2cjlUbThwRjlYYk5sWW40b01QRVBpRXc0TmFVcG5MZw?oc=5",
+      "published_at": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "summary": "겨울 아이 메이크업 5, 진한 아이라인 없이 눈매 살리는 법 - 코스모폴리탄 코리아"
+    },
+    {
+      "category": "tone_tip",
+      "tone": "all",
+      "source": "allure Korea",
+      "title": "올가을, ‘이것’ 하나로 메이크업이 달라집니다 - allure Korea",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOZ01ULU9DUUtmN0VmWGp1VnMwZ2tjdmhSWWhBSUJ6YWNsUi1VcWlUWE1YOTR6YVhfcVNsNjY3aDhDclRhWS1jdkE0VGtlanU0V2lxR2JTdWtqWDMxLXljN1IxQUM0QTR4ZE1ZNl95S0hFaUlrQjI2bEJnNVpreHJKRlRrbURrMU9reHBDLW1lcWMzVk12Q1BTdDFyVlZXd05zYmJGbTVQMld2SkkxbnNUaE9Wd2ZpTVJnNmpwS09EOHpWVkVIal95STE0ODFLV2E3ZnBZa29JaE5WdWxZVlowWDZaOFJoalNGc2NCcDhEWmR0bFY1Rng0WWlSZV9ZTDNWXzNKWXVzR2RRQ1lyMGhCejdnR2FreFhweGszenRCYVJ5bWFkNFdLdU5DaGtZTDQ?oc=5",
+      "published_at": "Tue, 15 Sep 2026 07:00:00 GMT",
+      "summary": "올가을, ‘이것’ 하나로 메이크업이 달라집니다 - allure Korea"
+    },
+    {
+      "category": "eye",
+      "tone": "all",
+      "source": "allure Korea",
+      "title": "출근부터 파티까지 다 가능해요! ‘데일리 스모키 아이’ - allure Korea",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNSmFEN2VXSmZ6bUt4S0I0MFBqSFctQlNiS0JPS3ZIZjIzMjVfYlpJczR1TlhFaVRseHZfemRtNUE1UV8yV2xtRmRUWkgzUmQ4dG5XT0t0c3VyY3A2MmFwTUlxdzFZVkZOWlhqS3hReThOWDJDODVOcldFdUlOMUg1SGt6NVJ3TjVpZjBBZGdpdzNZdUExMzBaY20tVExWcW9GUFZyR1FBZ0dvS1huNmhjMnp1eWJLMnVPR3VSNG9YcHFnUmtFR2oxdEtfSG54TzZMUFMwR0JEN1JkUlR4VHZ0aVFLVWpTN2xSczdtOEw5TTdUajg0aUNoVGlQOHhvVi1uZUR5cFV3c1h4UGNyVmlTZmotWmJaaWVkdGp3dUEtcXVwTFZkSzZBbFBaN1JmRjQ0NGRybG00Vzh5ZF82?oc=5",
+      "published_at": "Mon, 02 Nov 2026 08:00:00 GMT",
+      "summary": "출근부터 파티까지 다 가능해요! ‘데일리 스모키 아이’ - allure Korea"
+    },
+    {
+      "category": "eye",
+      "tone": "all",
+      "source": "코스모폴리탄 코리아",
+      "title": "무쌍이라면 주목! 눈이 2배 또렷해 보이는 아이 메이크업 - 코스모폴리탄 코리아",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PT21aRkN6NkFVeGdpT1BmZmNReHpNLWVZM0FPNHZrRGpDbWM2MUFrdFVSLWtSc2F1ZTRGVlpyT0tZSm1QVlpRalJmTWJKb1BwQlR0SzJEN2ZYQQ?oc=5",
+      "published_at": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "summary": "무쌍이라면 주목! 눈이 2배 또렷해 보이는 아이 메이크업 - 코스모폴리탄 코리아"
+    },
+    {
+      "category": "eye",
+      "tone": "all",
+      "source": "스타뉴스",
+      "title": "지연수, 쌍꺼풀 수술 후 생긴 외모 고충 \"아이라인 문신 짝짝이 돼\" [연수롭다] - 스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yc0ZsamFIM3RZRDhIaDIxaWlDVGxyRnQ4eEJNZXFObTFLRGpxYlFpVUFiR09QT3NOLUdNVmxOYnprY3BCRXVCTzdZRTl2VXVQc1U3VVl1dDJrM2dmUTVCNkRaZ3FZQy1uNzVpTFlLeGZfZWs?oc=5",
+      "published_at": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "summary": "지연수, 쌍꺼풀 수술 후 생긴 외모 고충 \"아이라인 문신 짝짝이 돼\" [연수롭다] - 스타뉴스"
+    },
+    {
+      "category": "lip",
+      "tone": "all",
+      "source": "코스모폴리탄 코리아",
+      "title": "올가을 대유행할 딥 레드 립스틱 추천 - 코스모폴리탄 코리아",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JNUVMVEZ6bFhHSDM5RmozV2YtQ3otVzUwTkNqb21DSDBFY0VFWGIzdndxUENTVThPeFVHeE5rQ1BWekF6R0k4WVhUZkw3YXJCVDlZd3NzZHNIdw?oc=5",
+      "published_at": "Tue, 13 Oct 2026 07:00:00 GMT",
+      "summary": "올가을 대유행할 딥 레드 립스틱 추천 - 코스모폴리탄 코리아"
+    },
+    {
+      "category": "tone_tip",
+      "tone": "all",
+      "source": "W Korea",
+      "title": "컬러에 빠진 가을, 2026 F/W 뷰티 트렌드 – 2 - W Korea",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMmQ5QThfY1dhQ3VjRnJXVGFPX1k3YmhReUdrZngyYXN2RzZJOXFTNkhMZHlqcURsdnA3ZnBUakVfMUlxeXh0TU16bDlfVjZGNm5fZk1pM0k0aGRTSi15TjBtTnB6aVVzN2tudXZubnBWOXJnRVVXdkhNeFNGby1OT1hFWmVaa2RYRUdyMXk0eEdPQ29SNFBxMVQ0aTVSeElNVExlQ2ZIaVpaQ3h2U3lnX1IzX1I1N0d1YXJVczhVaFd0OFF4MlZQWjRfTzZvOTRuQjNJaVR1azY0SngzcmlNeXJ0TFZhVzBrNU01dlpaRQ?oc=5",
+      "published_at": "Tue, 28 Jul 2026 07:00:00 GMT",
+      "summary": "컬러에 빠진 가을, 2026 F/W 뷰티 트렌드 – 2 - W Korea"
+    },
+    {
+      "category": "lip",
+      "tone": "all",
+      "source": "THE K BEAUTY SCIENCE",
+      "title": "코스맥스, 젤리 제형·‘안묻립’ 기술로 여름 색조 시장 공략 - THE K BEAUTY SCIENCE",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94R1h5Sl9vcm5JYl9Ub3NVcGQ1ekViN0R0NzdOV1pVSm9hRXZIcGYyRGFNOUVlem5xU2xzckdkX19mSHNyZnY2ZVgzU2FxOUhBM1czdHJxc0VuRUFvdEo0M0ZlSVo5SERtYWc?oc=5",
+      "published_at": "Thu, 30 Jul 2026 07:00:00 GMT",
+      "summary": "코스맥스, 젤리 제형·‘안묻립’ 기술로 여름 색조 시장 공략 - THE K BEAUTY SCIENCE"
+    },
+    {
+      "category": "lip",
+      "tone": "all",
+      "source": "엘르 코리아 │ ELLE KOREA",
+      "title": "카즈하 입술에서 반짝인 올가을 립 메이크업 트렌드 - 엘르 코리아 │ ELLE KOREA",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ia0k0QUFmQlVtVXVaUTBmZVJ2X0t5MFJ0b0MtRWFCV0s2aU1WcXV4cHl0b1dLYlhYQnpfNGFSWlZnMmNNRFpzcU1yMFZ1M1E?oc=5",
+      "published_at": "Mon, 20 Oct 2025 07:00:00 GMT",
+      "summary": "카즈하 입술에서 반짝인 올가을 립 메이크업 트렌드 - 엘르 코리아 │ ELLE KOREA"
+    },
+    {
+      "category": "lip",
+      "tone": "all",
+      "source": "한스경제",
+      "title": "[고예인의 #사길잘했템] 올리브영 셀러에게 추천받은 립스틱 1위템 ‘3CEvs페리페라vs웨이크메이크’ 비교해봤다 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1saGFoWlBMX0ZVSGd2T2llcXdHTXNJeUJ2TmhlRlU0TXhCVnY1b1RoR0NCeGhmRk5GSjdDMzVRY3hqeFFmRE9aRmNmOWdqVDJacW9pazBPZ055VE1WYllOcnVwQTAzc1Q1V3M00gFvQVVfeXFMTm43eE1IcTk5UFdJZXVTSElkeFRVOFZIUzJyV0gtOTZxZ0wxUlBQU0VmZ3kxV0V5QzdCWVMxOGc2bnB4U2RZZXVfcWtoUlhpTTNEcEhMUW4tNWw4UUhPQm8wSy1UZlBNM01EM1o2REdV?oc=5",
+      "published_at": "Thu, 17 Sep 2020 07:00:00 GMT",
+      "summary": "[고예인의 #사길잘했템] 올리브영 셀러에게 추천받은 립스틱 1위템 ‘3CEvs페리페라vs웨이크메이크’ 비교해봤다 - 한스경제"
+    },
+    {
+      "category": "lip",
+      "tone": "all",
+      "source": "뉴스케이프",
+      "title": "‘립스틱 다시 바르고 매장 북적’…색조화장품 매출 56% '쑥’ - 뉴스케이프",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKVmExUXQ3NmVORlFjaThSV21NNklPb3NYT2dncTdxYnJfQklKYkhnSTBXb1ZCOExmbFVsV3FFZ3VhaUI1dEtnUEpQYWQtMXlWOVl5UjdDd3RkcV9BX2xmMFR6Vm4wSnRnU1Fj0gFvQVVfeXFMT0l0Sl9sYlVnUFFFN0dOQlNmcEtob0tLWWxvMmlsbmR0VU5IUXpPLS1fSmo2Q2dqWEd0NTN3RzhhZ3hlRUVqMzlhMFNQaFczU05qdEQ1czJmWllMOGxvWk9qUVRCRlJMYzV3TThmU0Nz?oc=5",
+      "published_at": "Wed, 11 May 2022 07:00:00 GMT",
+      "summary": "‘립스틱 다시 바르고 매장 북적’…색조화장품 매출 56% '쑥’ - 뉴스케이프"
+    },
+    {
+      "category": "lip",
+      "tone": "all",
+      "source": "코스인코리아닷컴",
+      "title": "[베트남 리포트] 베트남 여성, 가장 선호하는 립틴트 컬러 10가지는? - 코스인코리아닷컴",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUNGdzdV9lOHdfMEgzQUxkcG83enQxZUFsSTI3WklTV3Y1a1hZYmpsd0JVWlVPSGUxWWZHSk9sQ3d2Wnk4akJnRUE4cTRyUWF2MExRQWJ6cl9TcW4ySVQwb3FFdw?oc=5",
+      "published_at": "Fri, 25 Feb 2022 08:00:00 GMT",
+      "summary": "[베트남 리포트] 베트남 여성, 가장 선호하는 립틴트 컬러 10가지는? - 코스인코리아닷컴"
+    },
+    {
+      "category": "lip",
+      "tone": "all",
+      "source": "시장경제신문",
+      "title": "\"립틴트의 기적은 올해도 계속\"... 롬앤, 2분기 최고 매출 경신 - 시장경제신문",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrN211cGRDdDEyY0pGSHlLZF84eGd5cGhhVThXTzFnd2ZjOUF3alpacm56MFRuaEk5N18wVldwZVJmYU9ZaEpMOGtBQXptTnkzeElpQV8yVGk0SUxITFpUcERRYjFrZFBXVHhDZGVuMWE?oc=5",
+      "published_at": "Fri, 15 Aug 2025 07:00:00 GMT",
+      "summary": "\"립틴트의 기적은 올해도 계속\"... 롬앤, 2분기 최고 매출 경신 - 시장경제신문"
+    }
+  ]
+}
