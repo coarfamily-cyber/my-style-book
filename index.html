@@ -5920,6 +5920,17 @@ body.mode-cover .topbar-subbar {
   .v86-rec-btn:hover{opacity:.88;}
 
 
+
+  /* === v87: Pure clean hero mannequin (zero overlaid numbers, badges, or captions) === */
+  #s6-studio-host .v67-bt-badge,
+  #s6-studio-host .cs-pin,
+  #s6-studio-host .v58-pin,
+  #s6-studio-host .v54-legend-row,
+  #s6-studio-host .v56-stage-cap,
+  #s6-studio-host .v58-fitmap-cap{
+    display:none !important;
+  }
+
 </style>
 </head>
 <body>
@@ -10407,7 +10418,7 @@ body.mode-cover .topbar-subbar {
       tintPaths: {
         outer: 'M35,22 L44,21 L46,42 L37,42 L36,52 L31,52 L32,33 Z M65,22 L56,21 L54,42 L63,42 L64,52 L69,52 L68,33 Z',
         top: 'M46,28 L54,28 L53,42 L47,42 Z',
-        bottom: 'M38,43 L62,43 L63,87 L52,87 L50,59 L48,87 L37,87 Z'
+        bottom: 'M38.2,43.5 L61.8,43.5 L62.4,57 L61.8,70 L60.8,84.8 L52.7,84.8 L52.3,70 L50,58.5 L47.7,70 L47.0,84.8 L38.6,84.8 L37.7,70 L37.2,57 Z'
       }
     },
     sweatCargo: {
@@ -11010,13 +11021,13 @@ body.mode-cover .topbar-subbar {
               <span class="v58-stage-caption">${activePreset.label} · ${cur} 사이즈 · 밀착/여유 부위</span>
 
             </div>
-            <main class="v56-stage-box">${(!isM && useFitMap) ? `<span class="v67-bt-badge">${activeBT.label} 체형${activeBTId===autoBT?' · 자동':''}</span>` : ''}
+            <main class="v56-stage-box">
               <div class="cs-svg-wrap v54-body-wrap ${useFitMap ? 'v58-fitmap-wrap' : ''}" style="${useFitMap ? nonBaseScaleStyle : `transform:scale(${sx.toFixed(3)},${sy.toFixed(3)});`}">
                 ${useFitMap
                   ? `<img class="v58-fitmap-img${activePreset.isHeatmapBase ? ' v83-mono-base' : ''}" src="${stageImgSrc}" alt="${activePreset.label} 알라바스터 마네킹">${v60BuildTintOverlay(activePreset, cols)}`
                   : csBuildStudioPhoto(cols)}
                 ${csState.heatmap ? `<div class="v54-hm-layer" id="v54-hm-layer" style="background:${hmGradient};"></div>` : ''}
-                ${pinCoords.map(p => `<button type="button" class="cs-pin v58-pin${csState.heatmap ? ' hm-on' : ''}" data-fit-pin="${p.n}" style="left:${p.x}%;top:${p.y}%;background:${p.col};" aria-label="핀 ${p.n}">${p.n}</button>`).join('')}
+                
               </div>
               <div class="v54-legend-row" style="margin-top:10px;">
                 <span><i style="background:${V54_STATUS_COL.tight};"></i>타이트</span>
