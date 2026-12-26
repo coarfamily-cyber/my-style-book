@@ -5291,6 +5291,52 @@ body.mode-cover .topbar-subbar {
     flex:0 0 auto;min-width:0;background:#F1EEE8;color:#3E3A34;border:1px solid #DDD7CD;
   }
   .v75-up-btn:hover{opacity:.9;}
+
+  /* === v77: Minimalist 13660.jpg hero + collapsed advanced drawer + daily auto-rec pill === */
+  .v77-daily-pill{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+    width:100%;margin:8px 0 10px;padding:9px 14px;border-radius:999px;
+    background:#FAF9F6;border:1px solid #DFDAD1;color:#2E2B26;
+    font-size:11.5px;font-weight:700;cursor:pointer;text-align:left;
+    transition:border-color .15s ease,background .15s ease;
+  }
+  .v77-daily-pill:hover{border-color:#1B1A17;background:#F3F0EA;}
+  .v77-daily-pill-left{display:inline-flex;align-items:center;gap:7px;}
+  .v77-daily-dot{
+    width:7px;height:7px;border-radius:999px;background:#2E8B4D;flex-shrink:0;
+  }
+  .v77-daily-sub{font-size:10.5px;font-weight:600;color:#736D63;}
+  .v77-adv-details{
+    margin-top:10px;background:#fff;border:1px solid #E4DFD6;border-radius:14px;
+    overflow:hidden;
+  }
+  .v77-adv-details > summary{
+    list-style:none;cursor:pointer;padding:10px 14px;
+    display:flex;align-items:center;justify-content:space-between;gap:8px;
+    font-size:12px;font-weight:800;color:#2B2823;background:#FAF9F6;
+  }
+  .v77-adv-details > summary::-webkit-details-marker{display:none;}
+  .v77-adv-details > summary::after{
+    content:'▾';font-size:12px;color:#7A7368;transition:transform .15s ease;
+  }
+  .v77-adv-details[open] > summary::after{transform:rotate(180deg);}
+  .v77-adv-body{
+    padding:10px 12px;border-top:1px solid #ECE8E1;
+    display:flex;flex-direction:column;gap:8px;
+  }
+  #s6-studio-host .v58-stage-top{display:none !important;}
+  #s6-studio-host .v77-adv-body .v58-stage-top{display:flex !important;}
+
+  /* === v78: Right column = 악세사리 · 슈즈 · 헤어, fit chart tucked in details === */
+  #s6-studio-host .v78-acc-col{
+    display:flex;flex-direction:column;gap:8px;
+  }
+  #s6-studio-host .v78-acc-col .v64-shoe-card{margin:0;}
+  #s6-studio-host .v78-acc-col .v64-shoe-picker{margin:2px 0 0;}
+  #s6-studio-host .v78-acc-col .v73-acc-wrap{margin:2px 0 0;}
+  #s6-studio-host .v77-adv-body .v52-card{
+    box-shadow:none;border-color:#E8E3DA;background:#FAF9F6;
+  }
 </style>
 </head>
 <body>
@@ -5739,6 +5785,7 @@ body.mode-cover .topbar-subbar {
       <p class="step-sub">3단 색상·스타일 미리보기와 추출 3컬러 조합을 한눈에 확인해요.</p>
     </div>
 
+    <div id="v77-s9-daily-host"></div>
     <div id="v72-ed-flatlay-host"></div>
     <div id="v75-upgrade-host"></div>
     <div id="cs-studio-host" style="margin-bottom:16px;"></div>
@@ -7511,6 +7558,13 @@ body.mode-cover .topbar-subbar {
   function renderStep9() {
     try { if (typeof v72RenderEditorialFlatlay === "function") v72RenderEditorialFlatlay(); } catch (_) {}
     try { if (typeof v75RenderUpgradeCard === "function") v75RenderUpgradeCard(); } catch (_) {}
+    try {
+      const dp = document.getElementById('v77-s9-daily-host');
+      if (dp && typeof v77RenderDailyPillHTML === 'function') {
+        dp.innerHTML = v77RenderDailyPillHTML();
+        dp.querySelectorAll('[data-v77-open-cal]').forEach(btn => btn.addEventListener('click', v77OpenDailyCal));
+      }
+    } catch (_) {}
     const sampleLook = media().look;
     const hasMy = !!uploadedOutfitUrl;
     if (!hasMy) adjSource = 'sample';
@@ -7555,6 +7609,7 @@ body.mode-cover .topbar-subbar {
     }
     if (typeof renderStep9Collage === 'function') renderStep9Collage();
     if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
+    document.querySelectorAll('[data-v77-open-cal]').forEach(btn => btn.addEventListener('click', v77OpenDailyCal));
     if (typeof renderFlatlayGrid === 'function') renderFlatlayGrid();
     if (typeof renderDailyCalendarCard === 'function') renderDailyCalendarCard();
     const isCool = state.tone.undertone.includes('쿨');
@@ -9692,10 +9747,10 @@ body.mode-cover .topbar-subbar {
         bottom: { name: '레더 펜슬 스커트', hex: '#8B543A', design: '펜슬·미디 스커트' }
       },
       pins: [
-        { n: 1, x: 55, y: 31, col: '#1B1A17' },
-        { n: 2, x: 63, y: 24, col: '#1B1A17' },
-        { n: 3, x: 67, y: 48, col: '#1B1A17' },
-        { n: 4, x: 44, y: 44, col: '#1B1A17' }
+        { n: 1, x: 54, y: 30, col: '#1B1A17' },
+        { n: 2, x: 60, y: 24, col: '#1B1A17' },
+        { n: 3, x: 64, y: 46, col: '#1B1A17' },
+        { n: 4, x: 45, y: 45, col: '#1B1A17' }
       ]
     },
     teeWide: {
@@ -10156,6 +10211,57 @@ body.mode-cover .topbar-subbar {
   }
 
 
+
+  // === v77: Daily auto-recommendation time pill ===
+  function v77GetDailyTimeStr() {
+    try {
+      const keys = ['coar_daily_cal_v1', 'msb_daily_cal', 'dailyCalCfg'];
+      for (const k of keys) {
+        const raw = localStorage.getItem(k);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && parsed.time) return String(parsed.time);
+        }
+      }
+      if (typeof state !== 'undefined' && state && state.dailyTime) return String(state.dailyTime);
+    } catch (_) {}
+    const el = document.getElementById('daily-cal-status');
+    if (el) {
+      const m = el.textContent.match(/(\d{2}:\d{2})/);
+      if (m) return m[1];
+    }
+    return '07:30';
+  }
+  function v77FormatKoTime(hhmm) {
+    const parts = String(hhmm || '07:30').split(':');
+    const h = parseInt(parts[0], 10);
+    const mm = parts[1] || '30';
+    if (isNaN(h)) return '오전 07:30';
+    const ampm = h < 12 ? '오전' : '오후';
+    const h12 = h === 0 ? 12 : (h > 12 ? h - 12 : h);
+    return `${ampm} ${String(h12).padStart(2, '0')}:${mm}`;
+  }
+  function v77RenderDailyPillHTML() {
+    const tStr = v77FormatKoTime(v77GetDailyTimeStr());
+    return `<button type="button" class="v77-daily-pill" data-v77-open-cal="1">
+      <span class="v77-daily-pill-left"><span class="v77-daily-dot"></span><span>매일 ${tStr} 자동 스타일링 추천</span></span>
+      <span class="v77-daily-sub">등록한 옷·신발·악세사리 조합 · 시간 변경 →</span>
+    </button>`;
+  }
+  function v77OpenDailyCal() {
+    const tabPrev = document.getElementById('tab-mode-preview');
+    if (tabPrev) tabPrev.click();
+    setTimeout(() => {
+      const cal = document.getElementById('daily-cal-card');
+      if (cal) {
+        cal.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        cal.style.transition = 'box-shadow .25s ease';
+        cal.style.boxShadow = '0 0 0 2px #1B1A17';
+        setTimeout(() => { cal.style.boxShadow = ''; }, 1400);
+      }
+    }, 120);
+  }
+
   function v58MountStudio(host, forcedView) {
     if (!host) return;
     v55FetchStylingRules();
@@ -10309,9 +10415,6 @@ body.mode-cover .topbar-subbar {
                 <button type="button" class="v58-pill-btn${csState.heatmap ? ' on' : ''}" id="cs-toggle-hm">◈ 3D 핏 지도</button>
               </div>
             </div>
-            ${presetBarHTML}
-            ${v74RenderPairBarHTML()}
-            ${btBarHTML}
             <main class="v56-stage-box">${(!isM && useFitMap) ? `<span class="v67-bt-badge">${activeBT.label} 체형${activeBTId===autoBT?' · 자동':''}</span>` : ''}
               <div class="cs-svg-wrap v54-body-wrap ${useFitMap ? 'v58-fitmap-wrap' : ''}" style="${useFitMap ? nonBaseScaleStyle : `transform:scale(${sx.toFixed(3)},${sy.toFixed(3)});`}">
                 ${useFitMap
@@ -10327,16 +10430,28 @@ body.mode-cover .topbar-subbar {
               </div>
             </main>
           </div>
-          ${rightCardHTML}
+          <section class="v52-card v78-acc-col" id="v78-right-acc-col">
+            <div class="v52-card-h"><b>악세사리 · 슈즈 · 헤어</b><span>눌러서 바꾸기</span></div>
+            <div id="v78-right-acc-body"></div>
+          </section>
         </div>
+        ${v77RenderDailyPillHTML()}
+        <details class="v77-adv-details">
+          <summary><span>핏 수치 · 세부 설정 보기</span><span style="font-size:10.5px;font-weight:600;color:#787166;">마네킹에 맞는 정도 · 11종 프리셋 · 배색 · 체형</span></summary>
+          <div class="v77-adv-body">
+            ${rightCardHTML}
+            ${presetBarHTML}
+            ${v74RenderPairBarHTML()}
+            ${btBarHTML}
+          </div>
+        </details>
       </div>`;
 
-      const leftCard = host.querySelector('.v52-grid > section.v52-card');
-      if (leftCard && !leftCard.querySelector('.v64-shoe-card')) {
+      const rightAccBody = host.querySelector('#v78-right-acc-body');
+      if (rightAccBody) {
         const curShoe = V64_SHOES[v58State.shoe] || V64_SHOES.boots;
         const shoeUrl = STUDIO_MEDIA[curShoe.srcKey];
-        const slots = leftCard.querySelectorAll('.v53-slot');
-        const pickerHTML = !v58State.shoeOpen ? '' : `<div class="v64-shoe-picker">
+        const shoePickerHTML = !v58State.shoeOpen ? '' : `<div class="v64-shoe-picker">
           ${V64_SHOE_ORDER.map(sid => {
             const sh = V64_SHOES[sid];
             return `<button type="button" class="v64-shoe-opt${sid===curShoe.id?' on':''}" data-v64-shoe="${sid}">
@@ -10347,32 +10462,15 @@ body.mode-cover .topbar-subbar {
         </div>`;
         const shoeHTML = `<div class="v64-shoe-card${v58State.shoeOpen?' open':''}" id="v64-shoe-toggle" role="button" tabindex="0" aria-label="신발 변경">
           <div class="v64-shoe-thumb"><img src="${shoeUrl}" alt="${curShoe.name}"></div>
-          <div class="v64-shoe-meta"><b>${curShoe.name}</b><span>${curShoe.sub}</span></div>
+          <div class="v64-shoe-meta"><b>${curShoe.name}</b><span>슈즈 · ${curShoe.sub}</span></div>
           <span class="v61-shoe-tag">${v58State.shoeOpen ? '닫기' : '바꾸기'}</span>
-        </div>${pickerHTML}`;
-        if (slots.length) slots[slots.length - 1].insertAdjacentHTML('afterend', shoeHTML);
-        leftCard.querySelector('#v64-shoe-toggle')?.addEventListener('click', () => {
-          v58State.shoeOpen = !v58State.shoeOpen;
-          renderColorStyleStudio();
-        });
-        leftCard.querySelectorAll('[data-v64-shoe]').forEach(btn => btn.addEventListener('click', (ev) => {
-          ev.stopPropagation();
-          const sid = btn.dataset.v64Shoe;
-          v58State.shoe = sid;
-          v58State.shoeOpen = false;
-          const sh = V64_SHOES[sid];
-          if (sh && typeof v55State !== 'undefined' && v55State.extraSlots && v55State.extraSlots.shoes && !v55State.extraSlots.shoes.photoKey) {
-            v55State.extraSlots.shoes = { name: sh.name, hex: sh.hex, photoKey: null, studioSrc: STUDIO_MEDIA[sh.srcKey] };
-          }
-          renderColorStyleStudio();
-        }));
-      }
-if (leftCard && !leftCard.querySelector('#v65-hair-toggle')) {
+        </div>${shoePickerHTML}`;
+
         const curHair = V65_HAIRS[v58State.hair] || V65_HAIRS.wave;
         const hairThumbHTML = curHair.srcKey
           ? `<div class="v64-shoe-thumb"><img src="${STUDIO_MEDIA[curHair.srcKey]}" alt="${curHair.name}"></div>`
           : `<div class="v65-hair-badge">기본<br>웨이브</div>`;
-        const hPickerHTML = !v58State.hairOpen ? '' : `<div class="v64-shoe-picker">
+        const hairPickerHTML = !v58State.hairOpen ? '' : `<div class="v64-shoe-picker">
           ${V65_HAIR_ORDER.map(hid => {
             const hr = V65_HAIRS[hid];
             const thumb = hr.srcKey
@@ -10386,30 +10484,41 @@ if (leftCard && !leftCard.querySelector('#v65-hair-toggle')) {
         </div>`;
         const hairHTML = `<div class="v64-shoe-card${v58State.hairOpen?' open':''}" id="v65-hair-toggle" role="button" tabindex="0" aria-label="헤어 스타일 변경">
           ${hairThumbHTML}
-          <div class="v64-shoe-meta"><b>${curHair.name}</b><span>${curHair.sub}</span></div>
+          <div class="v64-shoe-meta"><b>${curHair.name}</b><span>헤어 · ${curHair.sub}</span></div>
           <span class="v61-shoe-tag">${v58State.hairOpen ? '닫기' : '바꾸기'}</span>
-        </div>${hPickerHTML}`;
-        const lastShoePicker = leftCard.querySelector('.v64-shoe-picker') || leftCard.querySelector('#v64-shoe-toggle');
-        if (lastShoePicker) lastShoePicker.insertAdjacentHTML('afterend', hairHTML);
-        leftCard.querySelector('#v65-hair-toggle')?.addEventListener('click', () => {
+        </div>${hairPickerHTML}`;
+
+        rightAccBody.innerHTML = `<div style="display:flex;flex-direction:column;gap:8px;">${shoeHTML}${hairHTML}${v73RenderAccPickerHTML(true)}</div>`;
+
+        rightAccBody.querySelector('#v64-shoe-toggle')?.addEventListener('click', () => {
+          v58State.shoeOpen = !v58State.shoeOpen;
+          renderColorStyleStudio();
+        });
+        rightAccBody.querySelectorAll('[data-v64-shoe]').forEach(btn => btn.addEventListener('click', (ev) => {
+          ev.stopPropagation();
+          const sid = btn.dataset.v64Shoe;
+          v58State.shoe = sid;
+          v58State.shoeOpen = false;
+          const sh = V64_SHOES[sid];
+          if (sh && typeof v55State !== 'undefined' && v55State.extraSlots && v55State.extraSlots.shoes && !v55State.extraSlots.shoes.photoKey) {
+            v55State.extraSlots.shoes = { name: sh.name, hex: sh.hex, photoKey: null, studioSrc: STUDIO_MEDIA[sh.srcKey] };
+          }
+          renderColorStyleStudio();
+        }));
+        rightAccBody.querySelector('#v65-hair-toggle')?.addEventListener('click', () => {
           v58State.hairOpen = !v58State.hairOpen;
           renderColorStyleStudio();
         });
-        leftCard.querySelectorAll('[data-v65-hair]').forEach(btn => btn.addEventListener('click', (ev) => {
+        rightAccBody.querySelectorAll('[data-v65-hair]').forEach(btn => btn.addEventListener('click', (ev) => {
           ev.stopPropagation();
           v58State.hair = btn.dataset.v65Hair;
           v58State.hairOpen = false;
           renderColorStyleStudio();
         }));
-        // v73: compact accessory multi-toggle picker inside 6/9 left Outfit sidebar
-        const v73Anchor = leftCard.querySelector('#v65-hair-toggle');
-        if (v73Anchor && !leftCard.querySelector('[data-v73-acc-box]')) {
-          v73Anchor.insertAdjacentHTML('afterend', v73RenderAccPickerHTML(true));
-          leftCard.querySelectorAll('[data-v73-acc]').forEach(btn => btn.addEventListener('click', (ev) => {
-            ev.stopPropagation();
-            v73ToggleAcc(btn.dataset.v73Acc);
-          }));
-        }
+        rightAccBody.querySelectorAll('[data-v73-acc]').forEach(btn => btn.addEventListener('click', (ev) => {
+          ev.stopPropagation();
+          v73ToggleAcc(btn.dataset.v73Acc);
+        }));
       }
             v53BindLeftRail(host, () => renderColorStyleStudio());
       host.querySelectorAll('[data-v67-bt]').forEach(btn => btn.addEventListener('click', () => {
@@ -10557,6 +10666,7 @@ if (leftCard && !leftCard.querySelector('#v65-hair-toggle')) {
     </div>`;
 
     host.querySelector('#v58-btn-go6')?.addEventListener('click', v58GoToStep6);
+    host.querySelectorAll('[data-v77-open-cal]').forEach(btn => btn.addEventListener('click', v77OpenDailyCal));
     host.querySelectorAll('[data-v74-pair]').forEach(btn => btn.addEventListener('click', () => {
       v74ApplyPairing(btn.dataset.v74Pair, false, false);
     }));
