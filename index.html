@@ -5337,6 +5337,26 @@ body.mode-cover .topbar-subbar {
   #s6-studio-host .v77-adv-body .v52-card{
     box-shadow:none;border-color:#E8E3DA;background:#FAF9F6;
   }
+
+  /* === v79: Auto-driven studio (hide manual 11-preset, body-type, hair-picker clutter) === */
+  #s6-studio-host .v60-preset-bar,
+  #s6-studio-host .v67-bt-bar,
+  #s6-studio-host #v65-hair-picker-wrap{display:none !important;}
+  .v79-auto-tag{
+    font-size:9.5px;font-weight:700;color:#5E584F;background:#F1EEE8;
+    border:1px solid #DFDAD1;border-radius:999px;padding:2px 7px;white-space:nowrap;
+  }
+
+  /* === v80: Remove redundant mode pills, duplicate size chips & cm inputs from 6/9 === */
+  #s6-studio-host .v58-stage-actions,
+  #s6-studio-host .v58-stage-top,
+  #s6-studio-host #v58-toggle-stagemode,
+  #s6-studio-host #v60-toggle-tint,
+  #s6-studio-host #v54-toggle-body,
+  #s6-studio-host #cs-toggle-hm,
+  #s6-studio-host .v54-cmp-bar,
+  #s6-studio-host .v52-lbl,
+  #s6-studio-host .v52-inps{display:none !important;}
 </style>
 </head>
 <body>
@@ -9234,12 +9254,6 @@ body.mode-cover .topbar-subbar {
       <div class="v52-sizes" id="v52-sizes">
         ${['S','M','L','XL'].map(s => `<button type="button" class="v52-sz-btn${s===curSize?' on':''}" data-v52-sz="${s}">${s}${s===rec.best?'<span class="v54-rec-pill">추천</span>':''}</button>`).join('')}
       </div>
-      <div class="v54-cmp-bar" id="v54-cmp-bar">
-        ${['S','M','L','XL'].map(s => `<div class="v54-cmp-chip${s===curSize?' cur':''}${s===rec.best?' rec':''}" data-v52-sz="${s}" style="cursor:pointer;"><b>${s}</b>${rec.summary[s].shortLbl}</div>`).join('')}
-      </div>
-      <label class="v52-lbl">내 가슴둘레 cm<input id="v52-chest" class="v52-inp" type="number" inputmode="decimal" value="${me.chest}"></label>
-      <label class="v52-lbl">내 어깨너비 cm<input id="v52-shoulder" class="v52-inp" type="number" inputmode="decimal" value="${me.shoulder}"></label>
-      <label class="v52-lbl">내 팔길이 cm<input id="v52-sleeve" class="v52-inp" type="number" inputmode="decimal" value="${me.sleeve}"></label>
     </section>`;
   }
 
@@ -10262,6 +10276,18 @@ body.mode-cover .topbar-subbar {
     }, 120);
   }
 
+
+  // === v79: Auto-sync hair from Step 2/9 & body type from Step 5/9 ===
+  function v79SyncHairFromStep2() {
+    const h = String((typeof state !== 'undefined' && state && state.hair) || '').toLowerCase();
+    if (!h) return 'wave';
+    if (/포니|묶음|번|업|올림|ponytail|updo/.test(h)) return 'ponytail';
+    if (/단발|보브|숏|태슬|허쉬 단발|보니|bob|short/.test(h)) return 'bob';
+    if (/중단발|미디엄|빌드|쇄골|레이어드 미디엄|layered|mid/.test(h)) return 'medium';
+    if (/생머리|스트레이트|슬릭|straight/.test(h)) return 'straight';
+    return 'wave';
+  }
+
   function v58MountStudio(host, forcedView) {
     if (!host) return;
     v55FetchStylingRules();
@@ -10385,7 +10411,8 @@ body.mode-cover .topbar-subbar {
       </div>` : '';
 
       const autoBT = v67DetectBodyType(me);
-      const activeBTId = v58State.bodyTypeOverride || autoBT;
+      v58State.bodyTypeOverride = null;
+      const activeBTId = autoBT;
       const activeBT = V67_BODY_TYPES[activeBTId] || V67_BODY_TYPES.std;
       const stageImgSrc = (useFitMap && activePreset.isHeatmapBase)
         ? (STUDIO_MEDIA[activeBT.srcKey] || STUDIO_MEDIA.fitMap)
@@ -10408,12 +10435,7 @@ body.mode-cover .topbar-subbar {
           <div class="v58-stage-col">
             <div class="v58-stage-topbar">
               <span class="v58-stage-caption">${activePreset.label} · ${cur} 사이즈 · 밀착/여유 부위</span>
-              <div class="v58-stage-actions">
-                ${!isM ? `<button type="button" class="v58-pill-btn${!useFitMap ? ' on' : ''}" id="v58-toggle-stagemode">${useFitMap ? '실사 착색 보기' : '마네킹 프리셋'}</button>` : ''}
-                ${(useFitMap && !activePreset.isHeatmapBase) ? `<button type="button" class="v58-pill-btn${v58State.tintActive ? ' on' : ''}" id="v60-toggle-tint">컬러 틴트 ${v58State.tintActive ? 'ON' : 'OFF'}</button>` : ''}
-                <button type="button" class="v58-pill-btn${v53State.useBodyScale ? ' on' : ''}" id="v54-toggle-body">내 체형 반영</button>
-                <button type="button" class="v58-pill-btn${csState.heatmap ? ' on' : ''}" id="cs-toggle-hm">◈ 3D 핏 지도</button>
-              </div>
+
             </div>
             <main class="v56-stage-box">${(!isM && useFitMap) ? `<span class="v67-bt-badge">${activeBT.label} 체형${activeBTId===autoBT?' · 자동':''}</span>` : ''}
               <div class="cs-svg-wrap v54-body-wrap ${useFitMap ? 'v58-fitmap-wrap' : ''}" style="${useFitMap ? nonBaseScaleStyle : `transform:scale(${sx.toFixed(3)},${sy.toFixed(3)});`}">
@@ -10437,12 +10459,10 @@ body.mode-cover .topbar-subbar {
         </div>
         ${v77RenderDailyPillHTML()}
         <details class="v77-adv-details">
-          <summary><span>핏 수치 · 세부 설정 보기</span><span style="font-size:10.5px;font-weight:600;color:#787166;">마네킹에 맞는 정도 · 11종 프리셋 · 배색 · 체형</span></summary>
+          <summary><span>핏 수치 · 내 옷 사진 등록/3색 추출</span><span style="font-size:10.5px;font-weight:600;color:#787166;">마네킹에 맞는 정도 · 배색 틴트</span></summary>
           <div class="v77-adv-body">
             ${rightCardHTML}
-            ${presetBarHTML}
             ${v74RenderPairBarHTML()}
-            ${btBarHTML}
           </div>
         </details>
       </div>`;
@@ -10466,27 +10486,18 @@ body.mode-cover .topbar-subbar {
           <span class="v61-shoe-tag">${v58State.shoeOpen ? '닫기' : '바꾸기'}</span>
         </div>${shoePickerHTML}`;
 
+        v58State.hair = v79SyncHairFromStep2();
+        v58State.hairOpen = false;
         const curHair = V65_HAIRS[v58State.hair] || V65_HAIRS.wave;
+        const s2HairName = (typeof state !== 'undefined' && state && state.hair) ? state.hair : curHair.name;
         const hairThumbHTML = curHair.srcKey
           ? `<div class="v64-shoe-thumb"><img src="${STUDIO_MEDIA[curHair.srcKey]}" alt="${curHair.name}"></div>`
           : `<div class="v65-hair-badge">기본<br>웨이브</div>`;
-        const hairPickerHTML = !v58State.hairOpen ? '' : `<div class="v64-shoe-picker">
-          ${V65_HAIR_ORDER.map(hid => {
-            const hr = V65_HAIRS[hid];
-            const thumb = hr.srcKey
-              ? `<img src="${STUDIO_MEDIA[hr.srcKey]}" alt="${hr.name}">`
-              : `<div style="width:100%;aspect-ratio:1/1;border-radius:5px;background:#EAE6E1;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:800;color:#514B42;">기본</div>`;
-            return `<button type="button" class="v64-shoe-opt${hid===curHair.id?' on':''}" data-v65-hair="${hid}">
-              ${thumb}
-              <span>${hid==='wave'?'웨이브':(hid==='medium'?'중단발':(hid==='straight'?'생머리':(hid==='bob'?'보브':'포니테일')))}</span>
-            </button>`;
-          }).join('')}
-        </div>`;
-        const hairHTML = `<div class="v64-shoe-card${v58State.hairOpen?' open':''}" id="v65-hair-toggle" role="button" tabindex="0" aria-label="헤어 스타일 변경">
+        const hairHTML = `<div class="v64-shoe-card" id="v65-hair-toggle" style="cursor:default;">
           ${hairThumbHTML}
-          <div class="v64-shoe-meta"><b>${curHair.name}</b><span>헤어 · ${curHair.sub}</span></div>
-          <span class="v61-shoe-tag">${v58State.hairOpen ? '닫기' : '바꾸기'}</span>
-        </div>${hairPickerHTML}`;
+          <div class="v64-shoe-meta"><b>${s2HairName}</b><span>헤어 · 2 / 9 자동 연동</span></div>
+          <span class="v79-auto-tag">자동</span>
+        </div>`;
 
         rightAccBody.innerHTML = `<div style="display:flex;flex-direction:column;gap:8px;">${shoeHTML}${hairHTML}${v73RenderAccPickerHTML(true)}</div>`;
 
@@ -10505,16 +10516,7 @@ body.mode-cover .topbar-subbar {
           }
           renderColorStyleStudio();
         }));
-        rightAccBody.querySelector('#v65-hair-toggle')?.addEventListener('click', () => {
-          v58State.hairOpen = !v58State.hairOpen;
-          renderColorStyleStudio();
-        });
-        rightAccBody.querySelectorAll('[data-v65-hair]').forEach(btn => btn.addEventListener('click', (ev) => {
-          ev.stopPropagation();
-          v58State.hair = btn.dataset.v65Hair;
-          v58State.hairOpen = false;
-          renderColorStyleStudio();
-        }));
+
         rightAccBody.querySelectorAll('[data-v73-acc]').forEach(btn => btn.addEventListener('click', (ev) => {
           ev.stopPropagation();
           v73ToggleAcc(btn.dataset.v73Acc);
