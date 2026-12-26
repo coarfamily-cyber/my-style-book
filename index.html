@@ -4020,6 +4020,8 @@ body.mode-cover .topbar-subbar {
   .cs-stage { min-height: 340px; }
 }
 
+
+#cs-studio-host > .cs-card { margin-top: 0; }
 </style>
 </head>
 <body>
@@ -4040,6 +4042,7 @@ body.mode-cover .topbar-subbar {
       <button type="button" class="mode-tab" data-mode="cover" id="tab-mode-cover">커버</button>
       <button type="button" class="mode-tab" data-mode="home" id="tab-mode-home">플레이북 홈</button>
       <button type="button" class="mode-tab" data-mode="wizard" id="tab-mode-wizard">기초 등록 (1~9)</button>
+      <button type="button" class="mode-tab" id="tab-mode-preview">스타일 미리보기</button>
     </div>
     <button type="button" class="quick-link" id="btn-skip-today" style="display:none;">오늘 코디 (6단계) →</button>
   </div>
@@ -4444,10 +4447,12 @@ body.mode-cover .topbar-subbar {
   <section class="wiz-step" data-step="9">
     <div class="step-head">
       <h1 class="step-title">오늘의 플랫레이 코디</h1>
-      <p class="step-sub">실시간 날씨와 오늘 일정에 맞춰 내 북에 저장된 옷·악세사리로 조합했어요.</p>
+      <p class="step-sub">3단 색상·스타일 미리보기와 추출 3컬러 조합을 한눈에 확인해요.</p>
     </div>
 
-    <!-- Main Hero: v25 Visual Magazine Poster (Pantone COLOR VALUE cards + Real Lip Macro) -->
+    <div id="cs-studio-host" style="margin-bottom:16px;"></div>
+
+    <!-- v50 Clean 3colors combination card (no burned-in subtitle screenshot as default hero!) -->
     <div class="card">
       <div class="ed-card-head">
         <div>
@@ -4457,17 +4462,17 @@ body.mode-cover .topbar-subbar {
         <span class="quiet-meta" id="s9-left-badge">샘플 프리셋</span>
       </div>
 
-      <div class="mag-poster-grid">
-        <div class="mag-poster-photo">
-          <img id="s9-left-img" class="ed-clean-img" src="./assets/lookbook-f-real.webp" alt="오늘의 코디 사진" />
-        </div>
-        <div class="pantone-stack" id="s9-color-trio"></div>
-      </div>
+      <div class="pantone-stack" id="s9-color-trio"></div>
 
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;">
-        <span style="font-size:11.5px;color:#777;" id="s9-left-label">샘플 프리셋 룩</span>
-        <button type="button" class="btn btn-sm" id="btn-s9-reupload" style="padding:4px 11px;font-size:11.5px;">옷 사진 바꾸기 →</button>
-      </div>
+      <details class="ref-fold" style="margin-top:12px;">
+        <summary><span id="s9-left-label">등록한 옷 원본 사진 보기</span><span>보기 ▾</span></summary>
+        <div class="ref-fold-body" style="text-align:center;">
+          <img id="s9-left-img" class="ed-clean-img" src="./assets/lookbook-f-real.webp" alt="오늘의 코디 사진" style="max-height:360px;object-fit:contain;border-radius:12px;margin:0 auto;display:block;" />
+          <div style="margin-top:8px;">
+            <button type="button" class="btn btn-sm" id="btn-s9-reupload" style="padding:5px 12px;font-size:11.5px;">새 옷걸이 사진 올리기 →</button>
+          </div>
+        </div>
+      </details>
 
       <div id="s9-lip-macro"></div>
       <div class="s9-acc-strip" id="s9-acc-strip"></div>
@@ -4608,7 +4613,6 @@ body.mode-cover .topbar-subbar {
     </details>
 
     <div class="demo-disclaimer">실제 AI 착장 실사 합성은 추후 서버 연동 시 추가됩니다.</div>
-      <div id="cs-studio-host"></div>
       <div id="s9-flatlay-grid-wrap"></div>
     <div class="daily-cal-card" id="daily-cal-card">
       <div class="daily-cal-head">
@@ -4855,21 +4859,47 @@ body.mode-cover .topbar-subbar {
       : { key: 'warm', src: LIP_MEDIA.warm, label: '웜·뉴트럴 · 브릭', prod: '브릭 테라코타 벨벳 립' };
   }
   function colorName(hex) {
-    const h = (hex || '#888888').replace('#', '');
-    if (h.length !== 6) return 'Tone';
-    const r = parseInt(h.slice(0,2),16), g = parseInt(h.slice(2,4),16), b = parseInt(h.slice(4,6),16);
-    const max = Math.max(r,g,b), min = Math.min(r,g,b), d = max - min;
-    const l = (max + min) / 510;
-    if (l < 0.14) return 'Obsidian';
-    if (l > 0.90) return 'Ivory';
-    if (d < 18) return l > 0.72 ? 'Cream' : l > 0.42 ? 'Stone Gray' : 'Charcoal';
-    if (r >= g && r >= b) {
-      if (g > b + 28) return l > 0.70 ? 'Beige' : l > 0.42 ? 'Camel' : 'Espresso';
-      if (r - g > 45 && b > g) return 'Dusty Rose';
-      return l > 0.65 ? 'Blush' : l > 0.36 ? 'Terracotta' : 'Burgundy';
+    const h = String(hex || '#888888').replace('#', '').trim();
+    const full = h.length === 3 ? h.split('').map(c => c + c).join('') : h;
+    if (full.length !== 6) return 'Tone';
+    const r = parseInt(full.slice(0,2), 16), g = parseInt(full.slice(2,4), 16), b = parseInt(full.slice(4,6), 16);
+    if ([r, g, b].some(Number.isNaN)) return 'Tone';
+    const PALETTE = [
+      ['Obsidian',      28,  28,  30],
+      ['Charcoal',      62,  62,  66],
+      ['Warm Slate',    96,  98, 104],
+      ['Stone Gray',   148, 147, 142],
+      ['Silver Mist',  198, 198, 200],
+      ['Ivory',        245, 242, 234],
+      ['Cream',        234, 230, 222],
+      ['Oatmeal',      218, 209, 194],
+      ['Sand Beige',   214, 196, 170],
+      ['Soft Taupe',   168, 152, 138],
+      ['Olive Khaki',  150, 134, 104],
+      ['Moss Green',    92, 104,  82],
+      ['Sage',         154, 170, 148],
+      ['Warm Apricot', 219, 169, 138],
+      ['Muted Peach',  228, 186, 162],
+      ['Camel',        184, 138,  92],
+      ['Cognac',       148,  92,  58],
+      ['Espresso',      74,  54,  44],
+      ['Terracotta',   180,  96,  74],
+      ['Dusty Rose',   192, 142, 146],
+      ['Blush',        228, 198, 198],
+      ['Burgundy',     102,  44,  52],
+      ['Sky Blue',     164, 194, 220],
+      ['Slate Blue',   108, 128, 154],
+      ['Navy',          46,  58,  78],
+      ['Butter Cream', 238, 224, 172],
+      ['Warm Honey',   224, 194, 122]
+    ];
+    let best = PALETTE[0][0], bestD = Infinity;
+    for (const [nm, pr, pg, pb] of PALETTE) {
+      const dr = r - pr, dg = g - pg, db = b - pb;
+      const dist = dr * dr * 0.30 + dg * dg * 0.59 + db * db * 0.11;
+      if (dist < bestD) { bestD = dist; best = nm; }
     }
-    if (g >= r && g >= b) return l > 0.62 ? 'Sage' : 'Moss Green';
-    return l > 0.68 ? 'Sky Blue' : l > 0.38 ? 'Slate Blue' : 'Navy';
+    return best;
   }
   function copyHexToast(hx) {
     if (navigator.clipboard?.writeText) navigator.clipboard.writeText(hx).catch(() => {});
@@ -5119,6 +5149,8 @@ body.mode-cover .topbar-subbar {
       state.savedBooks.unshift({ label: `자동 저장 · ${state.tpo}`, outfit: state.outfitName, date: new Date().toLocaleDateString('ko-KR') });
     }
     save();
+    document.getElementById('tab-mode-wizard')?.classList.toggle('active', appMode === 'wizard' && state.step !== 9);
+    document.getElementById('tab-mode-preview')?.classList.toggle('active', appMode === 'wizard' && state.step === 9);
     renderAll();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -8422,7 +8454,8 @@ body.mode-cover .topbar-subbar {
     document.body.classList.toggle('mode-wizard', appMode === 'wizard');
     document.getElementById('tab-mode-cover')?.classList.toggle('active', appMode === 'cover');
     document.getElementById('tab-mode-home')?.classList.toggle('active', appMode === 'home');
-    document.getElementById('tab-mode-wizard')?.classList.toggle('active', appMode === 'wizard');
+    document.getElementById('tab-mode-wizard')?.classList.toggle('active', appMode === 'wizard' && state.step !== 9);
+    document.getElementById('tab-mode-preview')?.classList.toggle('active', appMode === 'wizard' && state.step === 9);
     if (appMode === 'home') renderPlaybookHome();
     if (appMode === 'cover' || appMode === 'home') window.scrollTo({ top: 0, behavior: 'auto' });
   }
@@ -9147,6 +9180,11 @@ body.mode-cover .topbar-subbar {
   });
 
   document.getElementById('btn-s6-open-cs')?.addEventListener('click', () => { if (typeof go === 'function') go(9); });
+  document.getElementById('tab-mode-preview')?.addEventListener('click', () => {
+    setAppMode('wizard');
+    go(9);
+    requestAnimationFrame(() => document.getElementById('cs-studio-host')?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+  });
   renderStep2Hair();
   renderAll();
 })();
