@@ -4901,6 +4901,138 @@ body.mode-cover .topbar-subbar {
   }
   #s6-studio-host .v67-ratio-badge b{color:#1B1A17;font-weight:700}
 
+
+  /* === v68: Ensure Step 7 beauty mood board displays cleanly at top === */
+  .wiz-step[data-step="7"] .step-head{margin-bottom:10px}
+  #s7-lip-macro .beauty-board{margin-top:0}
+  #s7-lip-macro{min-height:1px}
+
+
+  /* === v69: Step 7 makeup_trends.json feed card === */
+  .v69-mt-card{
+    background:#fff;border:1px solid #E6E3DD;border-radius:14px;padding:12px 14px;
+  }
+  .v69-mt-h{
+    display:flex;justify-content:space-between;align-items:center;gap:8px;
+    font-size:12.5px;color:#1B1A17;margin-bottom:6px;
+  }
+  .v69-mt-badge{
+    font-size:10px;font-weight:700;color:#787166;background:#F7F5F1;
+    border:1px solid #E6E3DD;border-radius:999px;padding:2px 8px;
+  }
+  .v69-mt-body{font-size:11.5px;line-height:1.5;color:#625C53}
+  .v69-mt-list{margin:4px 0 0;padding-left:16px;font-size:12px;color:#3A3630;line-height:1.55}
+
+
+  /* === v70: Step 7 7-shade lip swatch picker === */
+  .v70-lip-hex{
+    display:inline-flex;align-items:center;gap:4px;
+    font-size:10px;font-weight:700;color:#6E685F;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    margin-top:2px;letter-spacing:0.01em;
+  }
+  .v70-lip-hex-dot{
+    width:7px;height:7px;border-radius:999px;display:inline-block;
+    border:1px solid rgba(27,26,23,.14);flex-shrink:0;
+  }
+  .v70-lip-picker{
+    margin-top:10px;padding-top:9px;border-top:1px solid #ECE8E1;
+  }
+  .v70-lip-picker-head{
+    display:flex;align-items:center;justify-content:space-between;gap:8px;
+    margin-bottom:7px;font-size:11px;color:#5E584F;
+  }
+  .v70-lip-picker-head strong{color:#1B1A17;font-weight:800;font-size:11.5px;}
+  .v70-lip-swatches{
+    display:flex;flex-wrap:wrap;gap:6px;align-items:center;
+  }
+  .v70-lip-chip{
+    display:inline-flex;align-items:center;gap:5px;
+    padding:4px 9px 4px 5px;border-radius:999px;
+    border:1px solid #E2DDD4;background:#FAF9F6;color:#3A3630;
+    font-size:11px;font-weight:600;cursor:pointer;line-height:1.2;
+    transition:all .15s ease;
+  }
+  .v70-lip-chip:hover{border-color:#B7AFA2;background:#F3F0EA;}
+  .v70-lip-chip.active{
+    border-color:#1B1A17;background:#1B1A17;color:#fff;
+    box-shadow:0 2px 6px rgba(27,26,23,.16);
+  }
+  .v70-lip-dot{
+    width:13px;height:13px;border-radius:999px;flex-shrink:0;
+    border:1px solid rgba(0,0,0,.12);
+    box-shadow:inset 0 1px 1px rgba(255,255,255,.35);
+  }
+  .v70-lip-chip.active .v70-lip-dot{
+    border-color:rgba(255,255,255,.7);
+  }
+
+  /* === v71: Offline-ready jarvis-luna trend feeds + status pill === */
+  .v71-data-pill{
+    display:inline-flex;align-items:center;gap:4px;
+    font-size:10px;font-weight:700;padding:2px 8px;border-radius:999px;
+    border:1px solid #DFDAD1;background:#F6F4EF;color:#666057;
+    white-space:nowrap;letter-spacing:0.01em;
+  }
+  .v71-data-pill::before{
+    content:'';width:6px;height:6px;border-radius:999px;background:#A69D8E;flex-shrink:0;
+  }
+  .v71-data-pill.live{
+    border-color:#B7D6C0;background:#EEF7F0;color:#235C36;
+  }
+  .v71-data-pill.live::before{background:#2E8B4D;}
+  .v71-mt-tabs{
+    display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 9px;
+  }
+  .v71-mt-tab{
+    padding:4px 10px;border-radius:999px;font-size:11px;font-weight:600;
+    border:1px solid #E2DDD4;background:#FAF9F6;color:#4C4740;cursor:pointer;
+    transition:all .14s ease;
+  }
+  .v71-mt-tab:hover{border-color:#BDB5A8;background:#F1EEE8;}
+  .v71-mt-tab.active{background:#1B1A17;border-color:#1B1A17;color:#fff;}
+  .v71-mt-colors{
+    display:flex;flex-wrap:wrap;gap:5px;margin:0 0 9px;padding-bottom:8px;
+    border-bottom:1px solid #EFECE6;
+  }
+  .v71-mt-color-chip{
+    display:inline-flex;align-items:center;gap:5px;
+    font-size:10.5px;font-weight:600;color:#3E3A34;
+    background:#FAF9F6;border:1px solid #E6E2DA;border-radius:999px;
+    padding:3px 8px 3px 4px;cursor:default;
+  }
+  .v71-mt-color-chip.clickable{cursor:pointer;}
+  .v71-mt-color-chip.clickable:hover{border-color:#1B1A17;background:#F3F0EA;}
+  .v71-mt-color-dot{
+    width:10px;height:10px;border-radius:999px;border:1px solid rgba(0,0,0,.14);flex-shrink:0;
+  }
+  .v71-mt-items{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:7px;
+  }
+  .v71-mt-item{
+    background:#FAF9F6;border:1px solid #ECE8E1;border-radius:10px;padding:8px 10px;
+  }
+  .v71-mt-item-top{
+    display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:3px;
+  }
+  .v71-mt-item-top b{font-size:11.5px;color:#1B1A17;}
+  .v71-mt-cat{
+    font-size:9.5px;font-weight:700;color:#6E685F;background:#ECE8E1;
+    border-radius:999px;padding:1px 6px;flex-shrink:0;
+  }
+  .v71-mt-item p{margin:0;font-size:11px;line-height:1.45;color:#544F47;}
+  .v71-formula-row{
+    display:flex;flex-wrap:wrap;gap:5px;margin-top:6px;
+  }
+  .v71-formula-chip{
+    display:inline-flex;align-items:center;gap:4px;font-size:10.5px;font-weight:600;
+    color:#2E2B26;background:#F5F2EC;border:1px solid #E2DDD3;border-radius:8px;
+    padding:3px 7px;
+  }
+  .v71-formula-score{
+    font-size:10px;font-weight:800;color:#1B1A17;background:#EAE4D8;
+    border-radius:999px;padding:1px 5px;
+  }
 </style>
 </head>
 <body>
@@ -5257,6 +5389,13 @@ body.mode-cover .topbar-subbar {
       <p class="step-sub">피부톤 · 옷 3색 · 날씨 · 상황에 맞춘 6단계 루틴이에요.</p>
     </div>
     <div id="s7-lip-macro" style="margin-bottom:12px;"></div>
+    <div id="s7-makeup-trends" class="v69-mt-card" style="margin-bottom:12px;">
+      <div class="v69-mt-h">
+        <b>메이크업 트렌드 & 컬러 가이드</b>
+        <span id="s7-mt-status" class="v71-data-pill seed">내장 데이터 표시 중</span>
+      </div>
+      <div id="s7-mt-body" class="v69-mt-body"></div>
+    </div>
     <div class="mk-stage-list" id="s7-mk-list"></div>
   </section>
 
@@ -5662,7 +5801,15 @@ body.mode-cover .topbar-subbar {
     hairPonytail: './assets/hair-studio-ponytail.jpg',
     bodySlim: './assets/body-type-slim.jpg',
     bodyCurvy: './assets/body-type-curvy.jpg',
-    bodyPlus: './assets/body-type-plus.jpg'
+    bodyPlus: './assets/body-type-plus.jpg',
+    cheekCool: './assets/beauty-cheek-cool.jpg',
+    lipCoolMacro: './assets/beauty-lip-cool.jpg',
+    cheekSpring: './assets/beauty-cheek-spring.jpg',
+    lipWinterMacro: './assets/beauty-lip-winter.jpg',
+    lipCoralMacro: './assets/beauty-lip-coral.jpg',
+    lipMlbbMacro: './assets/beauty-lip-mlbb.jpg',
+    lipRedMacro: './assets/beauty-lip-red.jpg',
+    lipMauveMacro: './assets/beauty-lip-mauve.jpg'
   };
   const SHADE_SWATCH_MEDIA = './assets/shade-arm-swatch.webp';
   const SHADE_COLS = [
@@ -5725,32 +5872,83 @@ body.mode-cover .topbar-subbar {
     if (item && shoeThumbMap[item.id]) return shoeThumbMap[item.id];
     return ITEM_MEDIA[zoneKey] || ITEM_MEDIA.bag;
   }
+  const V70_LIP_SHADES = [
+    { id: 'brick',      label: '브릭 테라코타', fullLabel: '브릭 테라코타 벨벳', hex: '#A64B3C', srcKey: 'warmLip' },
+    { id: 'coral',      label: '피치 코랄',     fullLabel: '피치 코랄 글로스',   hex: '#DF7F6D', srcKey: 'lipCoralMacro' },
+    { id: 'mlbb',       label: 'MLBB 누드',     fullLabel: 'MLBB 누드 로즈',     hex: '#BC7C6E', srcKey: 'lipMlbbMacro' },
+    { id: 'red',        label: '클래식 레드',   fullLabel: '클래식 레드 벨벳',   hex: '#AD3133', srcKey: 'lipRedMacro' },
+    { id: 'coolRose',   label: '쿨 로즈·베리',  fullLabel: '쿨 로즈·베리 벨벳',  hex: '#B36772', srcKey: 'lipCoolMacro' },
+    { id: 'mauve',      label: '모브 핑크',     fullLabel: '모브 핑크',          hex: '#C47782', srcKey: 'lipMauveMacro' },
+    { id: 'winterPlum', label: '딥 플럼·체리',  fullLabel: '겨울 딥 플럼·체리',  hex: '#7A283A', srcKey: 'lipWinterMacro' }
+  ];
+  const V70_TONE_DEFAULT_LIP = {
+    warm: 'brick',
+    spring: 'coral',
+    cool: 'coolRose',
+    winter: 'winterPlum'
+  };
+  let selectedLipShadeId = null;
+
+  function v70GetLipShade(toneKey) {
+    const k = toneKey || activeLipTone();
+    const id = selectedLipShadeId || V70_TONE_DEFAULT_LIP[k] || 'brick';
+    const found = V70_LIP_SHADES.find(s => s.id === id) || V70_LIP_SHADES[0];
+    const sm = (typeof STUDIO_MEDIA !== 'undefined') ? STUDIO_MEDIA : {};
+    const src = found.srcKey === 'warmLip'
+      ? LIP_MEDIA.warm
+      : (sm[found.srcKey] || LIP_MEDIA.warm);
+    return Object.assign({}, found, { src });
+  }
+
   function beautyInfo(toneKey) {
     const k = toneKey || activeLipTone();
-    const isCool = k === 'cool';
+    const sm = (typeof STUDIO_MEDIA !== 'undefined') ? STUDIO_MEDIA : {};
+    const lipObj = v70GetLipShade(k);
+    const lipTile = { src: lipObj.src, cat: '립', label: lipObj.fullLabel, hex: lipObj.hex, shadeId: lipObj.id, shortLabel: lipObj.label };
+    if (k === 'cool') {
+      return {
+        key: 'cool',
+        eye:   { src: BEAUTY_MEDIA.eyeCool || BEAUTY_MEDIA.eye, cat: '아이라인', label: '에스프레소 블랙 라인' },
+        blush: { src: sm.cheekCool || BEAUTY_MEDIA.blushCool,    cat: '볼터치',   label: '쿨 로즈·라벤더 치크' },
+        lip:   lipTile
+      };
+    }
+    if (k === 'spring') {
+      return {
+        key: 'spring',
+        eye:   { src: BEAUTY_MEDIA.eye,                          cat: '아이라인', label: '소프트 브라운 슬림 라인' },
+        blush: { src: sm.cheekSpring || BEAUTY_MEDIA.blushWarm,  cat: '볼터치',   label: '봄 웜 살구·코랄 글로우' },
+        lip:   lipTile
+      };
+    }
+    if (k === 'winter') {
+      return {
+        key: 'winter',
+        eye:   { src: BEAUTY_MEDIA.eyeCool || BEAUTY_MEDIA.eye,  cat: '아이라인', label: '딥 에스프레소 라인' },
+        blush: { src: sm.cheekCool || BEAUTY_MEDIA.blushCool,    cat: '볼터치',   label: '시어 쿨 로즈 치크' },
+        lip:   lipTile
+      };
+    }
     return {
-      key: k,
-      eye: isCool
-        ? { src: BEAUTY_MEDIA.eyeCool || BEAUTY_MEDIA.eye, cat: '아이라인', label: '에스프레소 블랙 라인' }
-        : { src: BEAUTY_MEDIA.eye, cat: '아이라인', label: '브라운 슬림 라인' },
-      blush: isCool
-        ? { src: BEAUTY_MEDIA.blushCool, cat: '볼터치', label: '수채화 더스티 핑크' }
-        : { src: BEAUTY_MEDIA.blushWarm, cat: '볼터치', label: '살구 피치 크림' },
-      lip: isCool
-        ? { src: LIP_MEDIA.cool, cat: '립', label: '더스티 로즈 벨벳' }
-        : { src: LIP_MEDIA.warm, cat: '립', label: '브릭 테라코타 벨벳' }
+      key: 'warm',
+      eye:   { src: BEAUTY_MEDIA.eye,       cat: '아이라인', label: '브라운 슬림 라인' },
+      blush: { src: BEAUTY_MEDIA.blushWarm, cat: '볼터치',   label: '살구 피치 크림' },
+      lip:   lipTile
     };
   }
   function renderBeautyBoardHTML() {
     const b = beautyInfo();
     const items = [b.eye, b.blush, b.lip];
+    const activeShade = b.lip.shadeId || 'brick';
     return `
       <div class="beauty-board">
-        <div class="beauty-board-head">
+        <div class="beauty-board-head" style="flex-wrap:wrap;gap:6px;">
           <span style="font-size:12.5px;font-weight:800;color:#111;">${state.tone.shade} ${state.tone.undertone} · 뷰티 무드 보드</span>
-          <div class="lip-toggle">
+          <div class="lip-toggle" style="flex-wrap:wrap;gap:3px;">
             <button type="button" class="lip-pill-btn ${b.key === 'warm' ? 'active' : ''}" data-liptone="warm">웜·뉴트럴</button>
             <button type="button" class="lip-pill-btn ${b.key === 'cool' ? 'active' : ''}" data-liptone="cool">쿨톤</button>
+            <button type="button" class="lip-pill-btn ${b.key === 'spring' ? 'active' : ''}" data-liptone="spring">봄 웜</button>
+            <button type="button" class="lip-pill-btn ${b.key === 'winter' ? 'active' : ''}" data-liptone="winter">겨울 딥</button>
           </div>
         </div>
         <div class="beauty-grid-3">
@@ -5760,8 +5958,22 @@ body.mode-cover .topbar-subbar {
               <div class="beauty-tile-meta">
                 <div class="beauty-tile-k">${it.cat}</div>
                 <div class="beauty-tile-v">${it.label}</div>
+                ${it.hex ? `<div class="v70-lip-hex"><span class="v70-lip-hex-dot" style="background:${it.hex};"></span>${it.hex}</div>` : ''}
               </div>
             </div>`).join('')}
+        </div>
+        <div class="v70-lip-picker">
+          <div class="v70-lip-picker-head">
+            <strong>립 컬러 스와치 (7종)</strong>
+            <span>${b.lip.shortLabel || b.lip.label} · ${b.lip.hex || ''}</span>
+          </div>
+          <div class="v70-lip-swatches">
+            ${V70_LIP_SHADES.map(sh => `
+              <button type="button" class="v70-lip-chip ${activeShade === sh.id ? 'active' : ''}" data-lipshade="${sh.id}" aria-pressed="${activeShade === sh.id ? 'true' : 'false'}">
+                <span class="v70-lip-dot" style="background:${sh.hex};"></span>
+                <span>${sh.label}</span>
+              </button>`).join('')}
+          </div>
         </div>
       </div>`;
   }
@@ -5839,10 +6051,12 @@ body.mode-cover .topbar-subbar {
       </div>`;
   }
   function bindLipToggle(scopeEl) {
-    (scopeEl || document).querySelectorAll('[data-liptone]').forEach(btn => {
+    const scope = scopeEl || document;
+    scope.querySelectorAll('[data-liptone]').forEach(btn => {
       btn.addEventListener('click', () => {
-        lipPreviewTone = btn.dataset.liptone; // 'warm' | 'cool'
-        const isCoolPick = lipPreviewTone === 'cool';
+        lipPreviewTone = btn.dataset.liptone; // 'warm' | 'cool' | 'spring' | 'winter'
+        selectedLipShadeId = V70_TONE_DEFAULT_LIP[lipPreviewTone] || 'brick';
+        const isCoolPick = (lipPreviewTone === 'cool' || lipPreviewTone === 'winter');
         const num = String((state.tone && state.tone.shade) || '21호').replace(/[^0-9]/g, '') || '21';
         const targetCol = isCoolPick ? 'cool' : 'neutral';
         const picked = (typeof SHADE_MATRIX !== 'undefined') ? (SHADE_MATRIX[`${num}-${targetCol}`] || SHADE_MATRIX[`21-${targetCol}`]) : null;
@@ -5856,6 +6070,13 @@ body.mode-cover .topbar-subbar {
         renderStep8();
         renderStep9();
         if (typeof renderPlaybookHome === 'function' && appMode === 'home') renderPlaybookHome();
+      });
+    });
+    scope.querySelectorAll('[data-lipshade]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        selectedLipShadeId = btn.dataset.lipshade;
+        renderStep7();
+        renderStep9();
       });
     });
   }
@@ -6068,6 +6289,12 @@ body.mode-cover .topbar-subbar {
       state.savedBooks.unshift({ label: `자동 저장 · ${state.tpo}`, outfit: state.outfitName, date: new Date().toLocaleDateString('ko-KR') });
     }
     save();
+    try {
+      if (state.step === 6 && typeof renderStep6 === 'function') renderStep6();
+      if (state.step === 7 && typeof renderStep7 === 'function') renderStep7();
+      if (state.step === 8 && typeof renderStep8 === 'function') renderStep8();
+      if (state.step === 9 && typeof renderStep9 === 'function') renderStep9();
+    } catch (e) { console.warn('go step hook:', e); }
     document.getElementById('tab-mode-wizard')?.classList.toggle('active', appMode === 'wizard' && state.step !== 9);
     document.getElementById('tab-mode-preview')?.classList.toggle('active', appMode === 'wizard' && state.step === 9);
     renderAll();
@@ -6559,7 +6786,117 @@ body.mode-cover .topbar-subbar {
   }
 
   let pendingSwap = null;
+  
+  const DEFAULT_MAKEUP_TRENDS = {
+    source: 'builtin',
+    trendingColors: [
+      { name: '브릭 테라코타', hex: '#A64B3C', lipShadeId: 'brick' },
+      { name: '피치 코랄',     hex: '#DF7F6D', lipShadeId: 'coral' },
+      { name: 'MLBB 누드',     hex: '#BC7C6E', lipShadeId: 'mlbb' },
+      { name: '클래식 레드',   hex: '#AD3133', lipShadeId: 'red' },
+      { name: '쿨 로즈·베리',  hex: '#B36772', lipShadeId: 'coolRose' },
+      { name: '모브 핑크',     hex: '#C47782', lipShadeId: 'mauve' },
+      { name: '딥 플럼·체리',  hex: '#7A283A', lipShadeId: 'winterPlum' }
+    ],
+    items: [
+      { category: '베이스', title: '결광 세미매트 레이어링', tip: '얼굴 중앙만 얇게 얹어 무너짐과 들뜸을 줄이는 기본 베이스 공식이에요.' },
+      { category: '베이스', title: '습도별 픽싱 조절', tip: '강수 확률이 높은 날엔 T존 위주로 파우더를 가볍게 터치해요.' },
+      { category: '아이',   title: '소프트 브라운 슬림 라인', tip: '웜·뉴트럴 톤은 눈꼬리만 얇게 빼 자연스러운 깊이감을 살려요.' },
+      { category: '아이',   title: '에스프레소 음영 정돈', tip: '쿨·겨울 딥 톤은 붉은기 적은 딥 브라운~블랙 라인이 또렷해요.' },
+      { category: '치크',   title: '광대 위 가로 블렌딩', tip: '살구·로즈 치크를 광대 위 0.5cm 위치에 얇게 펴 생기 있는 인상을 만들어요.' },
+      { category: '치크',   title: '쿨 로즈·라벤더 레이어', tip: '피부 노란기를 정리하고 투명한 혈색을 더해 쿨톤 착장과 잘 맞아요.' },
+      { category: '립',     title: '안쪽 그라데이션 마무리', tip: '립 중앙에 포인트를 주고 외곽을 풀어 자연스러운 K-뷰티 립을 완성해요.' },
+      { category: '립',     title: '글로스 vs 벨벳 질감 매치', tip: '봄 웜은 글로우 텍스처, 가을·겨울은 벨벳·시럽 텍스처로 균형을 맞춰요.' },
+      { category: '톤 팁',  title: '웜·뉴트럴 밸런스 공식', tip: '살구 치크 + 브릭·피치 코랄 립 조합으로 얼굴톤을 따뜻하게 이어줘요.' },
+      { category: '톤 팁',  title: '쿨·겨울 딥 대비 공식', tip: '쿨 로즈 치크 + 베리·플럼 립으로 선명한 포인트 대비를 살려요.' }
+    ]
+  };
+  let v71MakeupTrendsData = DEFAULT_MAKEUP_TRENDS;
+  let v71MakeupTrendsLive = false;
+  let v71MakeupCat = '전체';
+  let v69MtFetched = false;
+
+  function v71RenderMakeupTrends() {
+    const el = document.getElementById('s7-mt-body');
+    const stEl = document.getElementById('s7-mt-status');
+    if (stEl) {
+      stEl.className = 'v71-data-pill ' + (v71MakeupTrendsLive ? 'live' : 'seed');
+      stEl.textContent = v71MakeupTrendsLive ? '실시간 데이터 연동' : '내장 데이터 표시 중';
+    }
+    if (!el) return;
+    const data = v71MakeupTrendsData || DEFAULT_MAKEUP_TRENDS;
+    const cats = ['전체', '베이스', '아이', '치크', '립', '톤 팁'];
+    const rawItems = Array.isArray(data) ? data : (data.items || data.trends || DEFAULT_MAKEUP_TRENDS.items);
+    const normItems = rawItems.map(it => typeof it === 'string'
+      ? { category: '톤 팁', title: '스타일 노트', tip: it }
+      : { category: it.category || it.cat || '톤 팁', title: it.title || it.name || '뷰티 팁', tip: it.tip || it.desc || '' });
+    const filtered = v71MakeupCat === '전체'
+      ? normItems
+      : normItems.filter(it => String(it.category).includes(v71MakeupCat));
+    const colors = Array.isArray(data.trendingColors) && data.trendingColors.length
+      ? data.trendingColors
+      : DEFAULT_MAKEUP_TRENDS.trendingColors;
+
+    el.innerHTML = `
+      <div class="v71-mt-tabs">
+        ${cats.map(c => `<button type="button" class="v71-mt-tab ${c === v71MakeupCat ? 'active' : ''}" data-v71-mcat="${c}">${c}</button>`).join('')}
+      </div>
+      <div class="v71-mt-colors">
+        ${colors.map(c => {
+          const hex = c.hex || '#B36772';
+          const sid = c.lipShadeId || '';
+          return `<button type="button" class="v71-mt-color-chip ${sid ? 'clickable' : ''}" ${sid ? `data-v71-lip="${sid}"` : ''}>
+            <span class="v71-mt-color-dot" style="background:${hex};"></span>
+            <span>${c.name || hex}</span>
+          </button>`;
+        }).join('')}
+      </div>
+      <div class="v71-mt-items">
+        ${(filtered.length ? filtered : normItems.slice(0, 2)).slice(0, 6).map(it => `
+          <div class="v71-mt-item">
+            <div class="v71-mt-item-top"><b>${it.title}</b><span class="v71-mt-cat">${it.category}</span></div>
+            <p>${it.tip}</p>
+          </div>`).join('')}
+      </div>`;
+
+    el.querySelectorAll('[data-v71-mcat]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        v71MakeupCat = btn.dataset.v71Mcat;
+        v71RenderMakeupTrends();
+      });
+    });
+    el.querySelectorAll('[data-v71-lip]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (typeof selectedLipShadeId !== 'undefined') {
+          selectedLipShadeId = btn.dataset.v71Lip;
+          renderStep7();
+          if (typeof renderStep9 === 'function') renderStep9();
+        }
+      });
+    });
+  }
+
+  function v69FetchMakeupTrends() {
+    v71RenderMakeupTrends();
+    if (v69MtFetched) return;
+    v69MtFetched = true;
+    try {
+      if (typeof fetch !== 'function' || location.protocol === 'file:') return;
+      fetch('./data/makeup_trends.json', { cache: 'no-store' })
+        .then(r => r.ok ? r.json() : null)
+        .then(data => {
+          if (!data || typeof data !== 'object') return;
+          const items = Array.isArray(data) ? data : (data.items || data.trends || []);
+          if (!items.length) return;
+          v71MakeupTrendsData = data;
+          v71MakeupTrendsLive = true;
+          v71RenderMakeupTrends();
+        })
+        .catch(() => {});
+    } catch (_) {}
+  }
   function renderStep7() {
+    try { v69FetchMakeupTrends(); } catch (_) {}
     const w = getWeather();
     const t = state.tone;
     const stages = [
@@ -6571,7 +6908,14 @@ body.mode-cover .topbar-subbar {
       { id: '픽싱', cat: '픽싱', def: w.precip >= 40 ? '보송 픽싱 파우더' : '내추럴 픽서 미스트', tip: '25cm 떨어져 가볍게 분사' }
     ];
     const s7Lip = document.getElementById('s7-lip-macro');
-    if (s7Lip) renderLiveBeautyBoard(s7Lip);
+    if (s7Lip) {
+      if (typeof renderBeautyBoardHTML === 'function') {
+        s7Lip.innerHTML = renderBeautyBoardHTML();
+        if (typeof bindLipToggle === 'function') bindLipToggle(s7Lip);
+      } else if (typeof renderLiveBeautyBoard === 'function') {
+        renderLiveBeautyBoard(s7Lip);
+      }
+    }
     document.getElementById('s7-mk-list').innerHTML = stages.map(st => {
       const owned = state.pouch.find(p => p.cat === st.cat);
       const isBad = owned && owned.sat === 'bad';
@@ -7356,13 +7700,19 @@ body.mode-cover .topbar-subbar {
   }
 
   function renderAll() {
-    if (typeof renderStylebookDrawer === 'function') renderStylebookDrawer();
-    renderChrome();
-    renderStep1();
-    if (typeof renderStep2Hair === 'function') renderStep2Hair();
-    renderStep3(); renderStep4(); renderStep5();
-    renderStep6(); renderStep7(); renderStep8(); renderStep9();
-    if (typeof renderStudioBlock === 'function') renderStudioBlock();
+    const safeRun = (fn, name) => { try { if (typeof fn === 'function') fn(); } catch (e) { console.warn('render ' + name + ':', e); } };
+    safeRun(typeof renderStylebookDrawer === 'function' ? renderStylebookDrawer : null, 'drawer');
+    safeRun(renderChrome, 'chrome');
+    safeRun(renderStep1, 'step1');
+    safeRun(typeof renderStep2Hair === 'function' ? renderStep2Hair : null, 'step2');
+    safeRun(renderStep3, 'step3');
+    safeRun(renderStep4, 'step4');
+    safeRun(renderStep5, 'step5');
+    safeRun(renderStep6, 'step6');
+    safeRun(renderStep7, 'step7');
+    safeRun(renderStep8, 'step8');
+    safeRun(renderStep9, 'step9');
+    safeRun(typeof renderStudioBlock === 'function' ? renderStudioBlock : null, 'studioBlock');
   }
 
   // v33: Free 100% client-side IndexedDB photo store & real-time canvas engines
@@ -8300,6 +8650,7 @@ body.mode-cover .topbar-subbar {
     return `<div class="v54-advice-card" id="v54-advice-card">
       <div class="v54-advice-h">
         <b>오늘의 스타일 추천 코멘트</b>
+        <span class="v71-data-pill ${(typeof v55RulesLive !== 'undefined' && v55RulesLive) ? 'live' : 'seed'}">${(typeof v55RulesLive !== 'undefined' && v55RulesLive) ? '실시간 데이터 연동' : '내장 데이터 표시 중'}</span>
         <div class="v54-advice-tags">
           <span class="v54-advice-tag">추천 ${rec.best}</span>
           <span class="v54-advice-tag">${toneName}</span>
@@ -8785,18 +9136,36 @@ body.mode-cover .topbar-subbar {
   }
 
   // v55 External styling rules feed (from jarvis-luna, optional & offline-safe)
-  let v55StylingRules = null;
+  const DEFAULT_STYLING_RULES = {
+    source: 'builtin',
+    rules: [
+      '3색 배색은 주조(60%) · 보조(30%) · 포인트(10%) 비율이 가장 안정적이에요.',
+      '상의와 하의의 명도 대비를 35~125 범위로 두면 체형 비율이 깔끔하게 정리돼요.',
+      '아우터는 어깨선 자연 맞춤, 이너는 허리선·소매 끝 여유로 핏 밸런스를 맞춰요.'
+    ],
+    verifiedFormulas: [
+      { name: '뉴트럴 톤온톤 공식',   outer: '베이지·올리브', top: '아이보리',   bottom: '차콜·브라운', score: 94, note: '차분하고 실패 없는 데일리 균형' },
+      { name: '클린 고대비 공식',     outer: '블랙·네이비',   top: '화이트',     bottom: '중청 데님',   score: 92, note: '또렷한 실루엣과 깔끔한 인상' },
+      { name: '소프트 파스텔 공식',   outer: '라이트 그레이', top: '소프트 핑크', bottom: '에크루',      score: 89, note: '화사하고 부드러운 봄·여름 무드' },
+      { name: '모노크롬 에디토리얼', outer: '차콜 그레이',   top: '블랙',       bottom: '블랙·그레이', score: 95, note: '미니멀하고 길어 보이는 세로선' }
+    ]
+  };
+  let v55StylingRules = DEFAULT_STYLING_RULES;
+  let v55RulesLive = false;
   let v55RulesLoaded = false;
   function v55FetchStylingRules() {
     if (v55RulesLoaded) return;
     v55RulesLoaded = true;
     try {
+      if (typeof fetch !== 'function' || location.protocol === 'file:') return;
       fetch('./data/styling_rules.json', { cache: 'no-store' })
         .then(r => r.ok ? r.json() : null)
         .then(json => {
           if (json && typeof json === 'object') {
             v55StylingRules = json;
+            v55RulesLive = true;
             if (document.getElementById('cs-studio-host')) renderColorStyleStudio();
+            if (typeof renderStep9 === 'function') renderStep9();
           }
         })
         .catch(() => {});
@@ -9731,8 +10100,15 @@ if (leftCard && !leftCard.querySelector('#v65-hair-toggle')) {
       </div>
 
       ${refRules ? `<div class="v55-ref-card">
-        <div class="v55-ref-h"><span>오늘의 스타일링 레퍼런스</span><span class="v55-ref-badge">styling_rules.json</span></div>
+        <div class="v55-ref-h">
+          <span>오늘의 스타일링 레퍼런스</span>
+          <span class="v71-data-pill ${v55RulesLive ? 'live' : 'seed'}">${v55RulesLive ? '실시간 데이터 연동' : '내장 데이터 표시 중'}</span>
+        </div>
         <ul class="v55-ref-list">${refRules.map(x => `<li>${typeof x === 'string' ? x : (x.tip || x.title || '')}</li>`).join('')}</ul>
+        ${(v55StylingRules && Array.isArray(v55StylingRules.verifiedFormulas) && v55StylingRules.verifiedFormulas.length)
+          ? `<div class="v71-formula-row">${v55StylingRules.verifiedFormulas.slice(0, 4).map(f =>
+              `<span class="v71-formula-chip">${f.name || f.title || '배색 공식'} <span class="v71-formula-score">${f.score || 90}점</span></span>`
+            ).join('')}</div>` : ''}
       </div>` : ''}
     </div>`;
 
@@ -11639,8 +12015,26 @@ function v58GoToStep6() {
     if (typeof renderGarmentLayer === 'function') renderGarmentLayer();
     if (typeof hasAnyDressedGarment === 'function' && hasAnyDressedGarment()) updateCompositeSnapshot();
   });
-  // v57 Step 2 Hair Trends extension feed (./data/hair_trends.json)
-  let v57HairTrendsData = null;
+  // v71 Step 2 Hair Trends extension feed (built-in verified catalog fallback + live ./data/hair_trends.json)
+  const DEFAULT_HAIR_TRENDS = {
+    source: 'builtin',
+    styles: [
+      { name: '태슬컷',             category: '단발·중단발',   note: '턱선 아래 일자 라인으로 깔끔한 인상' },
+      { name: '칼단발 보브',        category: '단발·중단발',   note: '미니멀·시크 착장과 높은 조화' },
+      { name: '허쉬 단발',          category: '단발·중단발',   note: '가벼운 질감으로 캐주얼 룩에 적합' },
+      { name: '레이어드 미디엄',    category: '단발·중단발',   note: '쇄골 라인 볼륨으로 얼굴형 보정' },
+      { name: '빌드펌',             category: '펌·웨이브',     note: 'C·S컬 믹스로 손질이 편한 데일리 펌' },
+      { name: '젤리펌(히피)',       category: '펌·웨이브',     note: '풍성한 컬로 빈티지·스트릿 무드' },
+      { name: 'S컬 미디엄 웨이브',  category: '펌·웨이브',     note: '부드러운 곡선으로 우아한 분위기' },
+      { name: '레이어드 롱',        category: '장발·레이어드', note: '세로 흐름으로 답답함을 덜어낸 긴 머리' },
+      { name: '롱 스트레이트',      category: '장발·레이어드', note: '윤기와 정돈감이 돋보이는 클래식' },
+      { name: '댄디컷',             category: '남성 헤어',     note: '차분한 앞머리로 단정한 데일리 스타일' },
+      { name: '가일컷',             category: '남성 헤어',     note: '포멀·세미정장에 어울리는 입체감' },
+      { name: '리프컷',             category: '남성 헤어',     note: '자연스러운 흐름의 미디엄 기장' }
+    ]
+  };
+  let v57HairTrendsData = DEFAULT_HAIR_TRENDS;
+  let v57HairTrendsLive = false;
   let v57HairTrendsCat = '전체';
   function v57RenderHairTrendsExt() {
     const host = document.getElementById('s2h-trends-ext');
@@ -11656,14 +12050,14 @@ function v58GoToStep6() {
     host.innerHTML = `<div class="v57-ht-card">
       <div class="v57-ht-head">
         <b>헤어 스타일 트렌드 확장</b>
-        <span class="v57-ht-badge">./data/hair_trends.json</span>
+        <span class="v71-data-pill ${v57HairTrendsLive ? 'live' : 'seed'}">${v57HairTrendsLive ? '실시간 데이터 연동' : '내장 데이터 표시 중'}</span>
       </div>
       <div class="v57-chip-row">
         ${cats.map(c => `<button type="button" class="v57-chip${c===v57HairTrendsCat?' on':''}" data-v57-hcat="${c}" style="padding:5px 10px;font-size:11px;">${c}</button>`).join('')}
       </div>
       ${filtered.length ? `<div class="v57-ht-list">
         ${filtered.slice(0, 8).map(it => `<div class="v57-ht-item"><b>${it.name || it.title || ''}</b><span>${it.category || it.cat || ''}</span></div>`).join('')}
-      </div>` : `<div style="font-size:11.5px;color:#787166;line-height:1.45;">${items.length ? '선택한 카테고리의 확장 항목이 아직 없어요.' : '최신 매거진·유튜브 헤어 트렌드 JSON 피드가 연결되면 여기에 자동 표시돼요. (현재 오프라인 기본 24종 실사 헤어 제공 중)'}</div>`}
+      </div>` : `<div style="font-size:11.5px;color:#787166;line-height:1.45;">선택한 카테고리의 항목이 아직 없어요.</div>`}
     </div>`;
 
     host.querySelectorAll('[data-v57-hcat]').forEach(b => b.addEventListener('click', () => {
@@ -11672,12 +12066,25 @@ function v58GoToStep6() {
     }));
   }
   try {
-    fetch('./data/hair_trends.json', { cache: 'no-store' })
-      .then(r => r.ok ? r.json() : null)
-      .then(d => { if (d && typeof d === 'object') { v57HairTrendsData = d; v57RenderHairTrendsExt(); } })
-      .catch(() => {});
+    if (typeof fetch === 'function' && location.protocol !== 'file:') {
+      fetch('./data/hair_trends.json', { cache: 'no-store' })
+        .then(r => r.ok ? r.json() : null)
+        .then(d => {
+          if (d && typeof d === 'object') {
+            const arr = Array.isArray(d.styles) ? d.styles : (Array.isArray(d.items) ? d.items : []);
+            if (arr.length) {
+              v57HairTrendsData = d;
+              v57HairTrendsLive = true;
+              v57RenderHairTrendsExt();
+            }
+          }
+        })
+        .catch(() => {});
+    }
   } catch (_) {}
   v57RenderHairTrendsExt();
+  try { if (typeof v69FetchMakeupTrends === 'function') v69FetchMakeupTrends(); } catch (_) {}
+  try { if (typeof v55FetchStylingRules === 'function') v55FetchStylingRules(); } catch (_) {}
 
 </script>
   <script src="./jarvis-sync.js" defer></script>
