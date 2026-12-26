@@ -1,6 +1,6 @@
 {
-  "name": "My style book.",
-  "short_name": "My style book.",
+  "name": "My stylist",
+  "short_name": "My stylist",
   "description": "Coar Family K-Beauty AI 스튜디오 워크스페이스 (모바일 우선 PWA 데모)",
   "start_url": "./index.html",
   "scope": "./",
