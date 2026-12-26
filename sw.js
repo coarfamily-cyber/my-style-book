@@ -1,4 +1,4 @@
-const CACHE_NAME = 'my-style-book-v71';
+const CACHE_NAME = 'my-style-book-v74';
 const APP_SHELL = [
   './',
   './index.html',
@@ -51,6 +51,12 @@ const APP_SHELL = [
   './assets/beauty-lip-mlbb.jpg',
   './assets/beauty-lip-red.jpg',
   './assets/beauty-lip-mauve.jpg',
+  './assets/flatlay-burgundy-denim.jpg',
+  './assets/flatlay-black-argyle.jpg',
+  './assets/acc-hat.jpg',
+  './assets/acc-scarf.jpg',
+  './assets/acc-bag.jpg',
+  './assets/acc-sunglasses-watch.jpg',
   './assets/eye-cool-espresso.webp',
   './assets/blush-warm-peach.webp',
   './assets/blush-cool-pink.webp',

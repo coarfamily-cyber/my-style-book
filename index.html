@@ -5033,6 +5033,189 @@ body.mode-cover .topbar-subbar {
     font-size:10px;font-weight:800;color:#1B1A17;background:#EAE4D8;
     border-radius:999px;padding:1px 5px;
   }
+
+  /* === v72: Editorial Flatlay Lookbook (옷 · 구두 · 악세사리, zero humans) === */
+  .v72-ed-card{
+    background:#EDEAE4;border:1px solid #DFDAD0;border-radius:18px;
+    padding:14px;margin-bottom:16px;
+  }
+  .v72-ed-head{
+    display:flex;justify-content:space-between;align-items:center;gap:8px;
+    flex-wrap:wrap;margin-bottom:10px;
+  }
+  .v72-ed-title-wrap b{
+    display:block;font-size:13.5px;font-weight:800;color:#1B1A17;letter-spacing:-0.01em;
+  }
+  .v72-ed-title-wrap span{
+    display:block;font-size:11px;color:#625D55;margin-top:1px;
+  }
+  .v72-ed-toggle{
+    display:inline-flex;gap:4px;background:#E2DDD4;padding:3px;border-radius:999px;
+  }
+  .v72-ed-btn{
+    border:none;background:transparent;color:#4E4942;font-size:11px;font-weight:700;
+    padding:5px 11px;border-radius:999px;cursor:pointer;transition:all .15s ease;
+    white-space:nowrap;
+  }
+  .v72-ed-btn.active{
+    background:#1B1A17;color:#fff;box-shadow:0 1px 4px rgba(0,0,0,.18);
+  }
+  .v72-ed-layout{
+    display:grid;grid-template-columns:minmax(220px,360px) minmax(200px,1fr);
+    gap:14px;align-items:center;
+  }
+  @media (max-width:680px){
+    .v72-ed-layout{grid-template-columns:1fr;}
+  }
+  .v72-ed-frame{
+    position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;
+    background:#8F8C86;box-shadow:0 6px 20px rgba(27,26,23,.12);
+    max-width:360px;width:100%;margin:0 auto;
+  }
+  .v72-ed-img{
+    width:100%;height:100%;object-fit:cover;display:block;
+  }
+  .v72-ed-caption{
+    position:absolute;left:0;right:0;bottom:0;
+    padding:26px 14px 12px;text-align:center;
+    background:linear-gradient(to top, rgba(42,39,35,.78) 0%, rgba(42,39,35,.28) 55%, rgba(42,39,35,0) 100%);
+    color:#fff;
+  }
+  .v72-ed-cap-main{
+    font-size:15px;font-weight:800;letter-spacing:0.08em;line-height:1.15;
+    text-transform:uppercase;
+  }
+  .v72-ed-cap-sub{
+    font-size:11px;font-weight:500;opacity:0.92;margin-top:3px;letter-spacing:0.02em;
+  }
+  .v72-ed-side{
+    display:flex;flex-direction:column;gap:10px;
+  }
+  .v72-ed-items-box{
+    background:#F8F6F2;border:1px solid #E2DDD4;border-radius:12px;padding:11px 12px;
+  }
+  .v72-ed-items-k{
+    font-size:10px;font-weight:800;color:#746E64;letter-spacing:0.08em;
+    text-transform:uppercase;margin-bottom:6px;
+  }
+  .v72-ed-items-list{
+    margin:0;padding-left:15px;font-size:12px;line-height:1.6;color:#2E2B26;
+  }
+  .v72-ed-demo-box{
+    background:#F8F6F2;border:1px solid #E2DDD4;border-radius:12px;padding:10px 12px;
+  }
+  .v72-ed-demo-badge{
+    display:inline-block;background:#1B1A17;color:#fff;font-size:9.5px;
+    font-weight:800;letter-spacing:0.08em;padding:2px 8px;border-radius:999px;
+    margin-bottom:8px;
+  }
+  .v72-ed-swatch-row{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:8px;
+  }
+  .v72-ed-swatch{
+    background:#fff;border:1px solid #E6E2DA;border-radius:10px;padding:7px 8px;
+    text-align:center;
+  }
+  .v72-ed-sw-chip{
+    height:22px;border-radius:6px;border:1px solid rgba(0,0,0,.1);margin-bottom:5px;
+  }
+  .v72-ed-sw-name{font-size:11px;font-weight:700;color:#1B1A17;}
+  .v72-ed-sw-hex{font-size:10px;color:#736D63;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;}
+
+  /* === v73: 4 standalone alabaster studio accessory picker === */
+  .v73-acc-wrap{
+    background:#fff;border:1px solid #E6E3DD;border-radius:11px;
+    padding:8px 10px;margin:6px 0 8px;
+  }
+  .v73-acc-head{
+    display:flex;justify-content:space-between;align-items:center;gap:6px;
+    margin-bottom:7px;font-size:11.5px;color:#1B1A17;
+  }
+  .v73-acc-head span{font-size:10px;font-weight:700;color:#787166;}
+  .v73-acc-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:6px;
+  }
+  .v73-acc-btn{
+    display:flex;flex-direction:column;align-items:center;gap:3px;
+    background:#FAF9F6;border:1px solid #E4DFD6;border-radius:9px;
+    padding:4px 3px 5px;cursor:pointer;transition:all .14s ease;
+    color:#4A453E;
+  }
+  .v73-acc-btn:hover{border-color:#BDB5A8;background:#F2EFE9;}
+  .v73-acc-btn.on{
+    border:1.5px solid #1B1A17;background:#1B1A17;color:#fff;
+    box-shadow:0 2px 6px rgba(27,26,23,.14);
+  }
+  .v73-acc-btn img{
+    width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;
+    background:#E3DFDC;display:block;
+  }
+  .v73-acc-btn span{
+    font-size:9.5px;font-weight:700;line-height:1.15;text-align:center;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;
+  }
+  .v73-flatlay-acc{
+    margin-top:12px;background:#F8F6F2;border:1px solid #E4DFD6;
+    border-radius:14px;padding:11px 12px;
+  }
+  .v73-flatlay-acc .v73-acc-grid{
+    grid-template-columns:repeat(4,minmax(64px,110px));
+    justify-content:start;gap:8px;
+  }
+  @media (max-width:540px){
+    .v73-flatlay-acc .v73-acc-grid{grid-template-columns:repeat(4,1fr);}
+  }
+
+  /* === v74: 1-tap recommended color pairings bar & apply-to-mannequin CTA === */
+  .v74-apply-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    width:100%;margin-top:9px;padding:9px 12px;border-radius:10px;
+    border:none;background:#1B1A17;color:#fff;font-size:12px;font-weight:700;
+    cursor:pointer;transition:opacity .15s ease,transform .12s ease;
+    letter-spacing:-0.01em;
+  }
+  .v74-apply-btn:hover{opacity:.9;transform:translateY(-1px);}
+  .v74-apply-inline{
+    display:inline-flex;align-items:center;gap:5px;
+    padding:7px 12px;border-radius:999px;border:none;
+    background:#1B1A17;color:#fff;font-size:11.5px;font-weight:700;
+    cursor:pointer;white-space:nowrap;transition:opacity .15s ease;
+  }
+  .v74-apply-inline:hover{opacity:.88;}
+  .v74-pair-bar{
+    display:flex;align-items:center;gap:6px;flex-wrap:nowrap;
+    overflow-x:auto;padding:4px 0 6px;margin:2px 0 4px;
+    scrollbar-width:thin;-webkit-overflow-scrolling:touch;
+  }
+  .v74-pair-lbl{
+    font-size:10.5px;font-weight:800;color:#6E685F;white-space:nowrap;
+    margin-right:2px;flex-shrink:0;
+  }
+  .v74-pair-chip{
+    display:inline-flex;align-items:center;gap:5px;flex-shrink:0;
+    padding:4px 9px 4px 6px;border-radius:999px;
+    border:1px solid #DFDBD3;background:#fff;color:#3E3A34;
+    font-size:10.5px;font-weight:700;cursor:pointer;white-space:nowrap;
+    transition:all .14s ease;
+  }
+  .v74-pair-chip:hover{border-color:#1B1A17;background:#F7F5F0;}
+  .v74-pair-chip.on{
+    border-color:#1B1A17;background:#1B1A17;color:#fff;
+  }
+  .v74-pair-dots{
+    display:inline-flex;align-items:center;gap:0;
+  }
+  .v74-pair-dots i{
+    width:10px;height:10px;border-radius:999px;display:inline-block;
+    border:1px solid rgba(0,0,0,.16);margin-left:-3px;
+  }
+  .v74-pair-dots i:first-child{margin-left:0;}
+  .v74-pair-reset{
+    flex-shrink:0;padding:4px 9px;border-radius:999px;
+    border:1px dashed #C7C1B6;background:#FAF9F6;color:#5A544B;
+    font-size:10.5px;font-weight:700;cursor:pointer;white-space:nowrap;
+  }
+  .v74-pair-reset:hover{border-color:#1B1A17;color:#1B1A17;}
 </style>
 </head>
 <body>
@@ -5481,6 +5664,7 @@ body.mode-cover .topbar-subbar {
       <p class="step-sub">3단 색상·스타일 미리보기와 추출 3컬러 조합을 한눈에 확인해요.</p>
     </div>
 
+    <div id="v72-ed-flatlay-host"></div>
     <div id="cs-studio-host" style="margin-bottom:16px;"></div>
 
     <!-- v50 Clean 3colors combination card (no burned-in subtitle screenshot as default hero!) -->
@@ -5809,7 +5993,13 @@ body.mode-cover .topbar-subbar {
     lipCoralMacro: './assets/beauty-lip-coral.jpg',
     lipMlbbMacro: './assets/beauty-lip-mlbb.jpg',
     lipRedMacro: './assets/beauty-lip-red.jpg',
-    lipMauveMacro: './assets/beauty-lip-mauve.jpg'
+    lipMauveMacro: './assets/beauty-lip-mauve.jpg',
+    flatlayBurgundy: './assets/flatlay-burgundy-denim.jpg',
+    flatlayBlackArgyle: './assets/flatlay-black-argyle.jpg',
+    accHat: './assets/acc-hat.jpg',
+    accScarf: './assets/acc-scarf.jpg',
+    accBag: './assets/acc-bag.jpg',
+    accSunglassesWatch: './assets/acc-sunglasses-watch.jpg'
   };
   const SHADE_SWATCH_MEDIA = './assets/shade-arm-swatch.webp';
   const SHADE_COLS = [
@@ -7243,6 +7433,7 @@ body.mode-cover .topbar-subbar {
   }
 
   function renderStep9() {
+    try { if (typeof v72RenderEditorialFlatlay === "function") v72RenderEditorialFlatlay(); } catch (_) {}
     const sampleLook = media().look;
     const hasMy = !!uploadedOutfitUrl;
     if (!hasMy) adjSource = 'sample';
@@ -9886,6 +10077,7 @@ body.mode-cover .topbar-subbar {
               </div>
             </div>
             ${presetBarHTML}
+            ${v74RenderPairBarHTML()}
             ${btBarHTML}
             <main class="v56-stage-box">${(!isM && useFitMap) ? `<span class="v67-bt-badge">${activeBT.label} 체형${activeBTId===autoBT?' · 자동':''}</span>` : ''}
               <div class="cs-svg-wrap v54-body-wrap ${useFitMap ? 'v58-fitmap-wrap' : ''}" style="${useFitMap ? nonBaseScaleStyle : `transform:scale(${sx.toFixed(3)},${sy.toFixed(3)});`}">
@@ -9976,6 +10168,15 @@ if (leftCard && !leftCard.querySelector('#v65-hair-toggle')) {
           v58State.hairOpen = false;
           renderColorStyleStudio();
         }));
+        // v73: compact accessory multi-toggle picker inside 6/9 left Outfit sidebar
+        const v73Anchor = leftCard.querySelector('#v65-hair-toggle');
+        if (v73Anchor && !leftCard.querySelector('[data-v73-acc-box]')) {
+          v73Anchor.insertAdjacentHTML('afterend', v73RenderAccPickerHTML(true));
+          leftCard.querySelectorAll('[data-v73-acc]').forEach(btn => btn.addEventListener('click', (ev) => {
+            ev.stopPropagation();
+            v73ToggleAcc(btn.dataset.v73Acc);
+          }));
+        }
       }
             v53BindLeftRail(host, () => renderColorStyleStudio());
       host.querySelectorAll('[data-v67-bt]').forEach(btn => btn.addEventListener('click', () => {
@@ -10023,6 +10224,7 @@ if (leftCard && !leftCard.querySelector('#v65-hair-toggle')) {
           <p class="v52-sub">내 옷 사진의 #HEX · 디자인 태그 · 퍼스널톤으로 TOP 3 코디를 자동 추천해요.</p>
         </div>
         <div class="v52-mode-right">
+          <button type="button" class="v74-apply-inline" id="v74-btn-flatlay-apply">이 배색으로 마네킹에 입히기 →</button>
           <button type="button" class="v55-btn-light" id="v58-btn-go6">6 / 9 핏 스튜디오로 이동</button>
           <button type="button" class="v55-btn-light" id="v55-btn-shuffle">다른 조합 추천</button>
           <button type="button" class="v55-btn-dark" id="v55-btn-export">900×1200 저장</button>
@@ -10052,8 +10254,16 @@ if (leftCard && !leftCard.querySelector('#v65-hair-toggle')) {
         <div class="v55-grid">
           ${boardSlots.map(s => {
             const curShoeObj = (s.key === 'shoes' && !s.data.photoKey) ? (V64_SHOES[v58State.shoe] || V64_SHOES.boots) : null;
-            const url = s.data.photoKey ? v53ImgCache[s.data.photoKey] : (curShoeObj ? STUDIO_MEDIA[curShoeObj.srcKey] : null);
-            const displayName = (curShoeObj ? curShoeObj.name : s.data.name);
+            const selAccs = v73GetAccs();
+            const v73AccSlotObj = (!s.data.photoKey && s.key === 'bag' && selAccs.includes('bag'))
+              ? V73_ACCS.find(a => a.id === 'bag')
+              : ((!s.data.photoKey && s.key === 'jewelry' && selAccs.includes('sunglasses'))
+                ? V73_ACCS.find(a => a.id === 'sunglasses')
+                : null);
+            const url = s.data.photoKey
+              ? v53ImgCache[s.data.photoKey]
+              : (curShoeObj ? STUDIO_MEDIA[curShoeObj.srcKey] : (v73AccSlotObj ? STUDIO_MEDIA[v73AccSlotObj.srcKey] : null));
+            const displayName = (curShoeObj ? curShoeObj.name : (v73AccSlotObj ? v73AccSlotObj.name : s.data.name));
             const cn = typeof colorName === 'function' ? colorName(s.data.hex) : s.data.hex;
             return `<article class="v55-slot">
               <div class="v55-media">
@@ -10078,6 +10288,7 @@ if (leftCard && !leftCard.querySelector('#v65-hair-toggle')) {
           <div class="v55-sc-box"><span>톤 매칭</span><b>${activeCombo.score.toneScore} / 24</b></div>
           <div class="v55-sc-box"><span>날씨 · TPO</span><b>${activeCombo.score.tpoScore} / 18</b></div>
         </div>
+        ${v73RenderAccPickerHTML(false)}
       </section>
 
       ${comboHTML}
@@ -10113,6 +10324,25 @@ if (leftCard && !leftCard.querySelector('#v65-hair-toggle')) {
     </div>`;
 
     host.querySelector('#v58-btn-go6')?.addEventListener('click', v58GoToStep6);
+    host.querySelectorAll('[data-v74-pair]').forEach(btn => btn.addEventListener('click', () => {
+      v74ApplyPairing(btn.dataset.v74Pair, false, false);
+    }));
+    host.querySelector('[data-v74-reset]')?.addEventListener('click', () => {
+      v74ResetTint();
+    });
+    host.querySelector('#v74-btn-flatlay-apply')?.addEventListener('click', () => {
+      v74ApplyCustomColors(
+        { name: activeCombo.outer.name,  hex: activeCombo.outer.hex },
+        { name: activeCombo.top.name,    hex: activeCombo.top.hex },
+        { name: activeCombo.bottom.name, hex: activeCombo.bottom.hex },
+        'longcoatSlacks',
+        true,
+        null
+      );
+    });
+    host.querySelectorAll('[data-v73-acc]').forEach(btn => btn.addEventListener('click', () => {
+      v73ToggleAcc(btn.dataset.v73Acc);
+    }));
     host.querySelector('#v55-btn-shuffle')?.addEventListener('click', () => {
       v55State.shuffleSeed += 1;
       v55State.recIdx = 0;
@@ -12086,6 +12316,258 @@ function v58GoToStep6() {
   try { if (typeof v69FetchMakeupTrends === 'function') v69FetchMakeupTrends(); } catch (_) {}
   try { if (typeof v55FetchStylingRules === 'function') v55FetchStylingRules(); } catch (_) {}
 
+
+
+
+  // === v74: Recommended outfit pairings -> 1-tap monochrome mannequin tint ===
+  const V74_COLOR_PAIRINGS = [
+    {
+      id: 'burgundy',
+      label: '버건디 & 그레이',
+      preset: 'longcoatSlacks',
+      outer:  { name: '버건디 롱코트',   hex: '#6E2231' },
+      top:    { name: '그레이 터틀넥',   hex: '#8C8F94' },
+      bottom: { name: '데님 팬츠',       hex: '#5B7898' }
+    },
+    {
+      id: 'blackCream',
+      label: '블랙 & 크림',
+      preset: 'longcoatSlacks',
+      outer:  { name: '블랙 코트',       hex: '#24262B' },
+      top:    { name: '크림 니트',       hex: '#EDE6D8' },
+      bottom: { name: '크림 슬랙스',     hex: '#EDE6D8' }
+    },
+    {
+      id: 'navyBeige',
+      label: '네이비 & 베이지',
+      preset: 'longcoatSlacks',
+      outer:  { name: '네이비 코트',     hex: '#233148' },
+      top:    { name: '아이보리 이너',   hex: '#F0ECE3' },
+      bottom: { name: '베이지 슬랙스',   hex: '#CBBBA0' }
+    },
+    {
+      id: 'oliveIvory',
+      label: '올리브 & 아이보리',
+      preset: 'longcoatSlacks',
+      outer:  { name: '올리브 코트',     hex: '#596348' },
+      top:    { name: '아이보리 니트',   hex: '#F3EFE6' },
+      bottom: { name: '샌드 슬랙스',     hex: '#D9CFC1' }
+    },
+    {
+      id: 'charcoalBlue',
+      label: '차콜 & 블루',
+      preset: 'longcoatSlacks',
+      outer:  { name: '차콜 코트',       hex: '#3B3F46' },
+      top:    { name: '소프트 블루',     hex: '#DDE5EE' },
+      bottom: { name: '미디엄 데님',     hex: '#4F6E91' }
+    }
+  ];
+  let v74ActivePairId = null;
+
+  function v74ApplyCustomColors(outerObj, topObj, bottomObj, preferredPreset, goTo6, pairId) {
+    if (typeof v58State === 'undefined' || typeof v53State === 'undefined') return;
+    const curPresetObj = (typeof V60_PRESETS !== 'undefined') ? V60_PRESETS[v58State.preset] : null;
+    // Always switch to a monochrome mannequin if currently on pre-colored heatmap 'belted'
+    let targetPreset = preferredPreset || ((curPresetObj && !curPresetObj.isHeatmapBase) ? v58State.preset : 'longcoatSlacks');
+    if (typeof V60_PRESETS !== 'undefined' && (!V60_PRESETS[targetPreset] || V60_PRESETS[targetPreset].isHeatmapBase)) {
+      targetPreset = 'longcoatSlacks';
+    }
+    v58State.preset = targetPreset;
+    v58State.stageMode = 'fitmap';
+    v58State.tintActive = true;
+    v74ActivePairId = pairId || null;
+    if (typeof V64_PRESET_SHOE !== 'undefined' && V64_PRESET_SHOE[targetPreset]) {
+      v58State.shoe = V64_PRESET_SHOE[targetPreset];
+    }
+    const applySlot = (key, obj) => {
+      if (!obj || !v53State.slots[key]) return;
+      if (obj.name) v53State.slots[key].name = obj.name;
+      if (obj.hex) v53State.slots[key].hex = obj.hex;
+      v53State.slots[key].photoKey = null;
+    };
+    applySlot('outer', outerObj);
+    applySlot('top', topObj);
+    applySlot('bottom', bottomObj);
+    if (typeof v53SyncColorsAndSave === 'function') v53SyncColorsAndSave();
+    if (goTo6 && typeof v58GoToStep6 === 'function') {
+      v58GoToStep6();
+    }
+    if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
+  }
+
+  function v74ApplyPairing(pairId, goTo6, forcePreset) {
+    const p = V74_COLOR_PAIRINGS.find(x => x.id === pairId);
+    if (!p) return;
+    const curPresetObj = (typeof V60_PRESETS !== 'undefined' && typeof v58State !== 'undefined') ? V60_PRESETS[v58State.preset] : null;
+    const chosenPreset = forcePreset
+      ? p.preset
+      : ((curPresetObj && !curPresetObj.isHeatmapBase) ? v58State.preset : p.preset);
+    v74ApplyCustomColors(p.outer, p.top, p.bottom, chosenPreset, goTo6, p.id);
+  }
+
+  function v74ResetTint() {
+    if (typeof v58State === 'undefined') return;
+    v58State.tintActive = false;
+    v74ActivePairId = null;
+    if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
+  }
+
+  function v74RenderPairBarHTML() {
+    const onTint = (typeof v58State !== 'undefined') && v58State.tintActive;
+    return `<div class="v74-pair-bar" aria-label="추천 배색 입히기">
+      <span class="v74-pair-lbl">추천 배색 입히기</span>
+      ${V74_COLOR_PAIRINGS.map(p => {
+        const active = onTint && v74ActivePairId === p.id;
+        return `<button type="button" class="v74-pair-chip${active ? ' on' : ''}" data-v74-pair="${p.id}">
+          <span class="v74-pair-dots">
+            <i style="background:${p.outer.hex};"></i>
+            <i style="background:${p.top.hex};"></i>
+            <i style="background:${p.bottom.hex};"></i>
+          </span>
+          <span>${p.label}</span>
+        </button>`;
+      }).join('')}
+      <button type="button" class="v74-pair-reset" data-v74-reset="1">원본 무채색</button>
+    </div>`;
+  }
+
+  // === v73: Standalone alabaster studio accessory catalog (multi-toggle) ===
+  const V73_ACCS = [
+    { id: 'hat',        short: '모자',         name: '모자 (비니 & 볼캡)',        srcKey: 'accHat' },
+    { id: 'scarf',      short: '머플러',       name: '머플러 / 캐시미어 스카프',  srcKey: 'accScarf' },
+    { id: 'bag',        short: '가방',         name: '가죽 숄더백',               srcKey: 'accBag' },
+    { id: 'sunglasses', short: '선글라스·시계', name: '선글라스 · 시계 · 주얼리', srcKey: 'accSunglassesWatch' }
+  ];
+  function v73GetAccs() {
+    if (typeof v58State !== 'undefined') {
+      if (!Array.isArray(v58State.accs)) v58State.accs = ['bag', 'sunglasses'];
+      return v58State.accs;
+    }
+    if (!Array.isArray(window._v73Accs)) window._v73Accs = ['bag', 'sunglasses'];
+    return window._v73Accs;
+  }
+  function v73ToggleAcc(id) {
+    const arr = v73GetAccs();
+    const idx = arr.indexOf(id);
+    if (idx >= 0) arr.splice(idx, 1);
+    else arr.push(id);
+    if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
+  }
+  function v73RenderAccPickerHTML(compact) {
+    const sm = (typeof STUDIO_MEDIA !== 'undefined') ? STUDIO_MEDIA : {};
+    const sel = v73GetAccs();
+    const cls = compact ? 'v73-acc-wrap' : 'v73-flatlay-acc';
+    return `<div class="${cls}" data-v73-acc-box>
+      <div class="v73-acc-head">
+        <b>악세사리 매칭 (${sel.length}/4)</b>
+        <span>${sel.length ? sel.map(id => (V73_ACCS.find(a => a.id === id) || {}).short).filter(Boolean).join(' · ') : '선택 없음'}</span>
+      </div>
+      <div class="v73-acc-grid">
+        ${V73_ACCS.map(a => {
+          const on = sel.includes(a.id);
+          return `<button type="button" class="v73-acc-btn${on ? ' on' : ''}" data-v73-acc="${a.id}" aria-pressed="${on ? 'true' : 'false'}" title="${a.name}">
+            <img src="${sm[a.srcKey] || ''}" alt="${a.name}" />
+            <span>${a.short}</span>
+          </button>`;
+        }).join('')}
+      </div>
+    </div>`;
+  }
+
+  // === v72: Editorial Flatlay Lookbook (옷 · 구두 · 악세사리, zero humans) ===
+  const V72_FLATLAY_LOOKS = [
+    {
+      id: 'burgundy',
+      tab: '버건디 & 그레이',
+      title: 'BURGUNDY & GRAY',
+      subtitle: 'Timeless Winter Layering',
+      srcKey: 'flatlayBurgundy',
+      items: ['버건디 롱코트', '그레이 터틀넥 니트', '스트레이트 데님 팬츠', '블랙 벨트 · 시계 · 선글라스 · 앵클부츠'],
+      swatches: [
+        { name: '버건디', hex: '#59232C' },
+        { name: '헤더 그레이', hex: '#7A7E82' },
+        { name: '미디엄 데님', hex: '#4B6786' }
+      ],
+      note: '깊은 버건디 아우터에 차분한 그레이·데님을 더해 계절감 있는 대비를 완성해요.'
+    },
+    {
+      id: 'argyle',
+      tab: '블랙 & 크림',
+      title: 'BLACK & CREAM',
+      subtitle: 'Argyle Classic, Effortless Style',
+      srcKey: 'flatlayBlackArgyle',
+      items: ['블랙 테일러드 코트', '버건디·차콜 아가일 니트', '크림 와이드 팬츠', '블랙 벨트 · 시계 · 뱅글 · 로퍼'],
+      swatches: [
+        { name: '블랙', hex: '#1E1F21' },
+        { name: '크림 아이보리', hex: '#E3DAC9' },
+        { name: '아가일 버건디', hex: '#6E2A32' }
+      ],
+      note: '블랙 코트와 크림 하의의 선명한 명도 대비를 아가일 패턴으로 부드럽게 이어줘요.'
+    }
+  ];
+  let v72ActiveFlatlay = 'burgundy';
+
+  function v72RenderEditorialFlatlay() {
+    const host = document.getElementById('v72-ed-flatlay-host');
+    if (!host) return;
+    const sm = (typeof STUDIO_MEDIA !== 'undefined') ? STUDIO_MEDIA : {};
+    const look = V72_FLATLAY_LOOKS.find(x => x.id === v72ActiveFlatlay) || V72_FLATLAY_LOOKS[0];
+    const imgSrc = sm[look.srcKey] || '';
+    host.innerHTML = `
+      <div class="v72-ed-card">
+        <div class="v72-ed-head">
+          <div class="v72-ed-title-wrap">
+            <b>에디토리얼 플랫레이 룩북</b>
+            <span>옷 · 구두 · 악세사리 순수 탑뷰 코디 보드</span>
+          </div>
+          <div class="v72-ed-toggle" role="tablist" aria-label="플랫레이 룩 선택">
+            ${V72_FLATLAY_LOOKS.map(x => `<button type="button" class="v72-ed-btn ${x.id === look.id ? 'active' : ''}" data-v72-look="${x.id}" role="tab" aria-selected="${x.id === look.id ? 'true' : 'false'}">${x.tab}</button>`).join('')}
+          </div>
+        </div>
+        <div class="v72-ed-layout">
+          <div class="v72-ed-frame">
+            <img class="v72-ed-img" src="${imgSrc}" alt="${look.title} 플랫레이" />
+            <div class="v72-ed-caption">
+              <div class="v72-ed-cap-main">${look.title}</div>
+              <div class="v72-ed-cap-sub">${look.subtitle}</div>
+            </div>
+          </div>
+          <div class="v72-ed-side">
+            <div class="v72-ed-items-box">
+              <div class="v72-ed-items-k">Flatlay Items</div>
+              <ul class="v72-ed-items-list">
+                ${look.items.map(it => `<li>${it}</li>`).join('')}
+              </ul>
+            </div>
+            <div class="v72-ed-demo-box">
+              <span class="v72-ed-demo-badge">COLOR DEMO</span>
+              <div class="v72-ed-swatch-row">
+                ${look.swatches.map(s => `
+                  <div class="v72-ed-swatch">
+                    <div class="v72-ed-sw-chip" style="background:${s.hex};"></div>
+                    <div class="v72-ed-sw-name">${s.name}</div>
+                    <div class="v72-ed-sw-hex">${s.hex}</div>
+                  </div>`).join('')}
+              </div>
+              <div style="font-size:11px;color:#5A554D;line-height:1.45;margin-top:8px;">${look.note}</div>
+              <button type="button" class="v74-apply-btn" data-v74-ed-apply="${look.id === 'argyle' ? 'blackCream' : 'burgundy'}">이 배색으로 마네킹에 입히기 →</button>
+            </div>
+          </div>
+        </div>
+      </div>`;
+    host.querySelectorAll('[data-v72-look]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        v72ActiveFlatlay = btn.dataset.v72Look;
+        v72RenderEditorialFlatlay();
+      });
+    });
+    host.querySelectorAll('[data-v74-ed-apply]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        v74ApplyPairing(btn.dataset.v74EdApply, true, true);
+      });
+    });
+  }
+  try { v72RenderEditorialFlatlay(); } catch (_) {}
 </script>
   <script src="./jarvis-sync.js" defer></script>
 </body>
