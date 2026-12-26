@@ -31,7 +31,7 @@ a{color:inherit}
   border-bottom:1px solid var(--line);
 }
 .topbar-in{
-  max-width:1160px;margin:0 auto;padding:11px 18px;
+  max-width:1560px;margin:0 auto;padding:11px 22px;
   display:flex;align-items:center;justify-content:space-between;gap:12px;
 }
 .brand{
@@ -81,7 +81,7 @@ a{color:inherit}
 .btn-outline:hover{background:#f2efe9}
 
 /* App Shell */
-.app-wrap{max-width:1160px;margin:0 auto;padding:18px 18px 56px}
+.app-wrap{max-width:1560px;margin:0 auto;padding:18px 22px 56px}
 .hidden{display:none !important}
 
 /* Mode strip */
@@ -440,6 +440,114 @@ a{color:inherit}
 @media (max-width:680px){
   .acc-grid{grid-template-columns:1fr}
   .thumb-strip{grid-template-columns:repeat(4,minmax(0,1fr)) !important}
+}
+
+
+/* === v99 (Full-size): Generous 3-column Magazine Lookbook Stage === */
+.stage-3col{
+  display:grid;
+  grid-template-columns:minmax(290px,1fr) minmax(380px,540px) minmax(290px,1fr);
+  gap:16px;
+  align-items:start;
+  margin-bottom:14px;
+}
+.stage-col{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0;
+}
+.stage-col-head{
+  display:flex;align-items:baseline;justify-content:space-between;gap:8px;
+  padding-bottom:7px;border-bottom:1px solid #f0ece4;
+}
+.stage-col-head h3{margin:0;font-size:13.5px;font-weight:800;color:#1b1a17;letter-spacing:-.015em}
+.stage-col-head small{font-size:10.5px;color:#7a7266;font-weight:600;white-space:nowrap}
+
+.stage-center{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:12px;display:flex;flex-direction:column;gap:10px;min-width:0;
+}
+/* NO max-height shrink cap: keep natural crisp 3:4 full-body mannequin proportion */
+.stage-center .look-frame{
+  background:#ede9e0;border-radius:14px;overflow:hidden;
+  width:100%;aspect-ratio:3/4;max-height:none;height:auto;
+  display:flex;align-items:center;justify-content:center;
+}
+.stage-center .look-frame img{
+  display:block;width:100%;height:100%;max-height:none;max-width:100%;
+  object-fit:contain;margin:0 auto;
+}
+.stage-center .look-nav{margin-top:0;padding:2px 4px 0}
+
+/* Left beauty column: full comfortable card size, zero text clipping */
+.stage-col .mk-sync-bar{margin:0;padding:6px 10px;font-size:10.5px;line-height:1.35}
+.stage-col .mk-grid{
+  display:flex !important;flex-direction:column !important;gap:9px !important;
+}
+.stage-col .mk-item{
+  padding:10px 11px !important;gap:8px !important;border-radius:13px !important;
+}
+.stage-col .mk-rx-shade{font-size:12.5px !important;line-height:1.3}
+.stage-col .mk-rx-sub{font-size:10px !important;line-height:1.3}
+.stage-col .mk-prod-thumb{width:52px !important;height:52px !important;border-radius:9px !important}
+.stage-col .mk-prod-name{
+  font-size:11.5px !important;white-space:normal !important;overflow:visible !important;
+  text-overflow:clip !important;line-height:1.3;
+}
+
+/* Right shoes/acc column: full comfortable card size, zero text clipping */
+.stage-col .acc-grid{
+  display:flex !important;flex-direction:column !important;gap:10px !important;
+}
+.stage-col .acc-card{
+  padding:10px 11px !important;gap:11px !important;border-radius:13px !important;
+}
+.stage-col .acc-thumb{width:64px !important;height:64px !important;border-radius:10px !important}
+.stage-col .acc-info small{font-size:9.5px !important}
+.stage-col .acc-info b{
+  font-size:12px !important;white-space:normal !important;overflow:visible !important;
+  text-overflow:clip !important;line-height:1.3;
+}
+.stage-col .acc-mat{font-size:9.5px !important;padding:2px 7px !important}
+.stage-col .jw-box{
+  margin-top:4px;padding-top:10px;border-top:1px solid #f0ece4;
+  display:flex;flex-direction:column;gap:7px;
+}
+.stage-col .jw-box-title{font-size:10px;font-weight:800;color:#7a7266}
+
+/* Below-stage compact gallery + horizontal 3-tier color pills */
+.gallery-strip-card{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:13px 16px;margin-bottom:14px;
+}
+.gallery-strip-card .look-cat-row{margin-top:0}
+.gallery-strip-card .thumb-strip{
+  grid-template-columns:repeat(auto-fill,minmax(84px,1fr)) !important;
+  gap:8px !important;margin-top:10px !important;
+}
+.below-grid{
+  display:flex;flex-direction:column;gap:14px;
+}
+.below-grid .pill-card{
+  display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:12px !important;
+  padding:14px !important;
+}
+.below-grid .color-pill{padding:12px 16px !important;min-height:74px !important}
+
+/* Medium tablet / foldable transition: keep side-by-side slightly tighter before stacking */
+@media (max-width:1180px) and (min-width:861px){
+  .stage-3col{
+    grid-template-columns:minmax(230px,1fr) minmax(300px,420px) minmax(230px,1fr);
+    gap:12px;
+  }
+}
+
+/* Truly narrow screens (portrait phone) only: flow naturally top-to-bottom */
+@media (max-width:860px){
+  .stage-3col{grid-template-columns:1fr !important}
+  .stage-center{order:1}
+  .stage-left{order:2}
+  .stage-right{order:3}
+  .below-grid .pill-card{grid-template-columns:1fr !important}
 }
 
 /* === v94: 10-look diverse winter library + category filter strip === */
@@ -1328,8 +1436,47 @@ a{color:inherit}
         ${S.calHint ? `<div class="cal-hint">일정 감지: ${S.calHint.time} ${S.calHint.summary} → <b>${S.calHint.tpo}</b> 자동 선택</div>` : ''}
       </div>
 
-      <div class="hero-grid">
-        <div class="look-card">
+      <div class="stage-3col">
+        <!-- LEFT COLUMN: 2-tier Beauty Prescription (4 stacked cards) -->
+        <aside class="stage-col stage-left" aria-label="뷰티 2단계 처방">
+          <div class="stage-col-head">
+            <h3>뷰티 2단계 처방</h3>
+            <small>${S.tone} · ${S.tpo}</small>
+          </div>
+          <div class="mk-sync-bar" aria-live="polite">
+            <span class="mk-sync-dot" style="background:${lk.lip.hex};"></span>
+            <span>${lookMoodLabel}</span>
+          </div>
+          <div class="mk-grid">
+            ${mkSet.map(m => {
+              const fbSrc = BEAUTY_PROD_IMG[m.cat] || '';
+              const imgSrc = m.imageUrl || fbSrc;
+              return `<div class="mk-item">
+                <div class="mk-tier1">
+                  <div class="mk-rx-left">
+                    <span class="mk-rx-cat">${m.cat}</span>
+                    <b class="mk-rx-shade">${m.rxShade}</b>
+                    <span class="mk-rx-sub">${m.rxReason}</span>
+                  </div>
+                  <span class="mk-hex-chip"><i style="background:${m.hex};"></i>${String(m.hex).toUpperCase()}</span>
+                </div>
+                <div class="mk-tier2">
+                  <div class="mk-prod-thumb"><img src="${imgSrc}" data-fb="${fbSrc}" alt="${m.cat} ${m.prodName}" onerror="if(this.dataset.fb && this.src!==this.dataset.fb){this.src=this.dataset.fb;}" /></div>
+                  <div class="mk-prod-body">
+                    <span class="mk-prod-name">${m.prodName}</span>
+                    <div class="mk-prod-meta">
+                      <span class="mk-tag ${m.badgeClass}" style="margin-top:0;">${m.badgeLabel}</span>
+                      ${m.productUrl ? `<a class="mk-prod-link" href="${m.productUrl}" target="_blank" rel="noopener noreferrer">공식몰 ↗</a>` : ''}
+                    </div>
+                  </div>
+                </div>
+              </div>`;
+            }).join('')}
+          </div>
+        </aside>
+
+        <!-- CENTER COLUMN: Clean full-body 3:4 studio lookbook photo (ZERO overlays) -->
+        <main class="stage-center">
           <div class="look-frame">
             <img src="${lk.img}" alt="${lk.title}" />
           </div>
@@ -1338,106 +1485,86 @@ a{color:inherit}
             <span class="look-nav-title">${lk.title} (${curIdx+1}/${LOOKS.length})</span>
             <button type="button" class="look-nav-btn" id="lk-next">다음 룩 →</button>
           </div>
-          <div class="look-cat-row" aria-label="오늘 다른 스타일 필터">
-            ${[['all','전체(14)'],['puffer','패딩'],['coat','코트'],['jacket','무스탕·자켓'],['tweed','트위드·모임'],['mini','미니·핫팬츠']].map(([k,l]) => `<button type="button" class="look-cat-chip${lookCatFilter===k?' on':''}" data-lcat="${k}">${l}</button>`).join('')}
+        </main>
+
+        <!-- RIGHT COLUMN: Shoes, Accessories & Jewelry stacked cards -->
+        <aside class="stage-col stage-right" aria-label="슈즈 · 악세사리 · 주얼리 추천">
+          <div class="stage-col-head">
+            <h3>슈즈 · 악세사리</h3>
+            <small>메탈 ${lk.metal}</small>
           </div>
-          <div class="thumb-strip" id="thumb-strip-grid">
-            ${LOOKS.map((x, i) => ({ x, i })).filter(({ x }) => lookCatFilter === 'all' || x.cat === lookCatFilter).map(({ x, i }) => `<button type="button" class="thumb-btn${i===curIdx?' on':''}" data-lk="${i}" title="${x.title}"><div class="thumb-img-wrap"><img src="${x.img}" alt="${x.title}" /></div><span class="thumb-lbl">${LOOK_SHORT_LBL[x.id] || x.title}</span></button>`).join('')}
+          <div class="acc-grid">
+            ${pickAccCards(lk, wCat).map(a => `<div class="acc-card">
+              <div class="acc-thumb"><img src="${a.img}" alt="${a.name}" /></div>
+              <div class="acc-info">
+                <small>${a.role}</small>
+                <b>${a.name}</b>
+                <span class="acc-mat${a.dark?' dark':''}">${a.mat}</span>
+              </div>
+            </div>`).join('')}
           </div>
+          <div class="jw-box">
+            <span class="jw-box-title">함께 매칭한 포인트 · 주얼리</span>
+            <div class="jw-row">
+              <span class="jw-pill dark">추천 메탈 · ${lk.metal}</span>
+              <span class="jw-pill">${lk.acc}</span>
+              ${ownedJew.map(j => `<span class="jw-pill">${j.cat}: ${j.name}</span>`).join('')}
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- BELOW STAGE: 14-look labeled wrapping gallery -->
+      <div class="gallery-strip-card">
+        <div class="look-cat-row" aria-label="오늘 다른 스타일 필터">
+          ${[['all','전체(14)'],['puffer','패딩'],['coat','코트'],['jacket','무스탕·자켓'],['tweed','트위드·모임'],['mini','미니·핫팬츠']].map(([k,l]) => `<button type="button" class="look-cat-chip${lookCatFilter===k?' on':''}" data-lcat="${k}">${l}</button>`).join('')}
+        </div>
+        <div class="thumb-strip" id="thumb-strip-grid">
+          ${LOOKS.map((x, i) => ({ x, i })).filter(({ x }) => lookCatFilter === 'all' || x.cat === lookCatFilter).map(({ x, i }) => `<button type="button" class="thumb-btn${i===curIdx?' on':''}" data-lk="${i}" title="${x.title}"><div class="thumb-img-wrap"><img src="${x.img}" alt="${x.title}" /></div><span class="thumb-lbl">${LOOK_SHORT_LBL[x.id] || x.title}</span></button>`).join('')}
+        </div>
+      </div>
+
+      <!-- BELOW STAGE: 3-tier ambient-glow color pills + compact stylist actions -->
+      <div class="below-grid">
+        <div class="pill-card" aria-label="아우터 상의 하의 컬러 배색">
+          ${pills.map(p => {
+            const cm = colorMeta(p.hex);
+            return `<div class="color-pill" style="background:${cm.hex};color:${cm.ink};box-shadow:${cm.glow};">
+              <div class="pill-l">
+                <div class="pill-hr">
+                  <span class="pill-slot" style="background:${cm.chipBg};color:${cm.ink};">${p.role}</span>
+                  <span class="pill-hex">${cm.hex}</span>
+                </div>
+                <div class="pill-codes" style="color:${cm.subInk};">C${cm.c} M${cm.m} Y${cm.y} K${cm.k}<br>R${cm.r} G${cm.g} B${cm.b}</div>
+              </div>
+              <div class="pill-r">
+                <span class="pill-cname">${p.cname}</span>
+                <span class="pill-gname" style="color:${cm.subInk};">${p.name}</span>
+              </div>
+            </div>`;
+          }).join('')}
         </div>
 
-        <div class="right-stack">
-          <div class="pill-card" aria-label="아우터 상의 하의 컬러 배색">
-            ${pills.map(p => {
-              const cm = colorMeta(p.hex);
-              return `<div class="color-pill" style="background:${cm.hex};color:${cm.ink};box-shadow:${cm.glow};">
-                <div class="pill-l">
-                  <div class="pill-hr">
-                    <span class="pill-slot" style="background:${cm.chipBg};color:${cm.ink};">${p.role}</span>
-                    <span class="pill-hex">${cm.hex}</span>
-                  </div>
-                  <div class="pill-codes" style="color:${cm.subInk};">C${cm.c} M${cm.m} Y${cm.y} K${cm.k}<br>R${cm.r} G${cm.g} B${cm.b}</div>
-                </div>
-                <div class="pill-r">
-                  <span class="pill-cname">${p.cname}</span>
-                  <span class="pill-gname" style="color:${cm.subInk};">${p.name}</span>
-                </div>
-              </div>`;
-            }).join('')}
+        <div class="rx-card">
+          <div class="rx-head">
+            <h2>오늘의 스타일 처방</h2>
+            <span class="rx-sub">${S.tone} · ${S.hair} · ${S.tpo}</span>
           </div>
-
-          <div class="rx-card">
-            <div class="rx-head">
-              <h2>오늘의 스타일 처방</h2>
-              <span class="rx-sub">${S.tone} · ${S.hair} · ${S.tpo}</span>
-            </div>
-            ${diff >= 8 ? `<div class="rx-diurnal">일교차 ${diff}°C (${wx.tmin}°~${wx.tmax}°C) · 낮엔 단독, 아침·저녁엔 아우터+머플러 레이어링 추천</div>` : ''}
-            <div class="rx-comment">${lk.note} ${S.body.height < 160 ? '아담한 비율엔 크롭·하이웨이스트 실루엣이 유리해요.' : S.body.height > 168 ? '큰 키에는 롱코트·와이드 라인이 잘 살아나요.' : ''}</div>
-            <div class="mk-sync-bar" aria-live="polite">
-              <span class="mk-sync-dot" style="background:${lk.lip.hex};"></span>
-              <span>${lookMoodLabel}</span>
-              <small>${S.tone} · ${S.tpo}</small>
-            </div>
-            <div class="mk-grid">
-              ${mkSet.map(m => {
-                const fbSrc = BEAUTY_PROD_IMG[m.cat] || '';
-                const imgSrc = m.imageUrl || fbSrc;
-                return `<div class="mk-item">
-                  <div class="mk-tier1">
-                    <div class="mk-rx-left">
-                      <span class="mk-rx-cat">${m.cat}</span>
-                      <b class="mk-rx-shade">${m.rxShade}</b>
-                      <span class="mk-rx-sub">${m.rxReason}</span>
-                    </div>
-                    <span class="mk-hex-chip"><i style="background:${m.hex};"></i>${String(m.hex).toUpperCase()}</span>
-                  </div>
-                  <div class="mk-tier2">
-                    <div class="mk-prod-thumb"><img src="${imgSrc}" data-fb="${fbSrc}" alt="${m.cat} ${m.prodName}" onerror="if(this.dataset.fb && this.src!==this.dataset.fb){this.src=this.dataset.fb;}" /></div>
-                    <div class="mk-prod-body">
-                      <span class="mk-prod-name">${m.prodName}</span>
-                      <div class="mk-prod-meta">
-                        <span class="mk-tag ${m.badgeClass}" style="margin-top:0;">${m.badgeLabel}</span>
-                        ${m.productUrl ? `<a class="mk-prod-link" href="${m.productUrl}" target="_blank" rel="noopener noreferrer">공식몰 ↗</a>` : ''}
-                      </div>
-                    </div>
-                  </div>
-                </div>`;
-              }).join('')}
-            </div>
-            <div class="acc-section">
-              <div class="acc-head">
-                <b>슈즈 · 악세사리 · 주얼리 추천</b>
-                <small>메탈 ${lk.metal} 기준 · ${lk.acc}</small>
-              </div>
-              <div class="acc-grid">
-                ${pickAccCards(lk, wCat).map(a => `<div class="acc-card">
-                  <div class="acc-thumb"><img src="${a.img}" alt="${a.name}" /></div>
-                  <div class="acc-info">
-                    <small>${a.role}</small>
-                    <b>${a.name}</b>
-                    <span class="acc-mat${a.dark?' dark':''}">${a.mat}</span>
-                  </div>
-                </div>`).join('')}
-              </div>
-              <div class="jw-row" style="margin-top:7px;">
-                <span class="jw-pill dark">추천 메탈 · ${lk.metal}</span>
-                ${ownedJew.map(j => `<span class="jw-pill">${j.cat}: ${j.name}</span>`).join('')}
-              </div>
-            </div>
-            <div class="act-row">
-              <button type="button" class="act-btn primary" id="btn-worn">오늘 입기 확정</button>
-              <button type="button" class="act-btn" id="btn-like">입었어요</button>
-              <button type="button" class="act-btn" id="btn-pass">패스</button>
-              <button type="button" class="act-btn" id="btn-clone-look">이 룩 옷장에 담기 +</button>
-              ${cd.size ? `<span style="font-size:10px;color:var(--muted);">최근 3일 착용 ${cd.size}종 쿨타임</span>` : ''}
-            </div>
-            <div class="daily-row">
-              <span>매일 추천 시각 <input type="time" class="mini-sel" id="daily-time" value="${S.dailyTime}" /></span>
-              <span style="display:inline-flex;gap:6px;flex-wrap:wrap;">
-                <button type="button" class="chip" id="btn-ics-dl">매일 알림(.ics) 저장</button>
-                <button type="button" class="chip" id="btn-notif">${S.notifEnabled ? '브라우저 알림 켜짐' : '브라우저 알림'}</button>
-              </span>
-            </div>
+          ${diff >= 8 ? `<div class="rx-diurnal">일교차 ${diff}°C (${wx.tmin}°~${wx.tmax}°C) · 낮엔 단독, 아침·저녁엔 아우터+머플러 레이어링 추천</div>` : ''}
+          <div class="rx-comment">${lk.note} ${S.body.height < 160 ? '아담한 비율엔 크롭·하이웨이스트 실루엣이 유리해요.' : S.body.height > 168 ? '큰 키에는 롱코트·와이드 라인이 잘 살아나요.' : ''}</div>
+          <div class="act-row">
+            <button type="button" class="act-btn primary" id="btn-worn">오늘 입기 확정</button>
+            <button type="button" class="act-btn" id="btn-like">입었어요</button>
+            <button type="button" class="act-btn" id="btn-pass">패스</button>
+            <button type="button" class="act-btn" id="btn-clone-look">이 룩 옷장에 담기 +</button>
+            ${cd.size ? `<span style="font-size:10px;color:var(--muted);">최근 3일 착용 ${cd.size}종 쿨타임</span>` : ''}
+          </div>
+          <div class="daily-row">
+            <span>매일 추천 시각 <input type="time" class="mini-sel" id="daily-time" value="${S.dailyTime}" /></span>
+            <span style="display:inline-flex;gap:6px;flex-wrap:wrap;">
+              <button type="button" class="chip" id="btn-ics-dl">매일 알림(.ics) 저장</button>
+              <button type="button" class="chip" id="btn-notif">${S.notifEnabled ? '브라우저 알림 켜짐' : '브라우저 알림'}</button>
+            </span>
           </div>
         </div>
       </div>
