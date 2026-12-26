@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-26T03:33:45Z",
+  "updatedAt": "2026-12-26T05:42:00Z",
   "team": "fashion_styling_curator",
   "teamLabel": "패션 스타일링 큐레이터",
   "policy": "public_rss_and_verified_official_channels_only",
-  "totalCollected": 55,
+  "totalCollected": 66,
   "magazineFeedsOk": 9,
   "magazineFeedsTotal": 15,
   "stylingArticles": [
@@ -665,6 +665,127 @@
         "layering"
       ],
       "transformation": "basic_to_chic"
+    },
+    {
+      "title": "한소희 차콜 하프 코트 공항룩",
+      "source": "한소희 (Harper's Bazaar Korea)",
+      "region": "celeb_actor",
+      "sourceKind": "celeb_actor_look",
+      "url": "https://www.harpersbazaar.co.kr/article/1914395",
+      "publishedAt": null,
+      "categories": [
+        "celeb_actor_look"
+      ]
+    },
+    {
+      "title": "제니 트위드 코트 · 공방 컬렉션 무드",
+      "source": "제니 (Harper's Bazaar Korea)",
+      "region": "celeb_actor",
+      "sourceKind": "celeb_actor_look",
+      "url": "https://www.harpersbazaar.co.kr/article/1898494",
+      "publishedAt": null,
+      "categories": [
+        "celeb_actor_look"
+      ]
+    },
+    {
+      "title": "신민아 화이트 티 · 데님 클린 캐주얼",
+      "source": "신민아 (Cosmopolitan Korea)",
+      "region": "celeb_actor",
+      "sourceKind": "celeb_actor_look",
+      "url": "https://www.cosmopolitan.co.kr/article/1902003",
+      "publishedAt": null,
+      "categories": [
+        "celeb_actor_look"
+      ]
+    },
+    {
+      "title": "닝닝·지젤·성지영 카키 집업 공항 무스탕룩",
+      "source": "닝닝·지젤·성지영 (Cosmopolitan Korea)",
+      "region": "celeb_actor",
+      "sourceKind": "celeb_actor_look",
+      "url": "https://www.cosmopolitan.co.kr/article/1910299",
+      "publishedAt": null,
+      "categories": [
+        "celeb_actor_look"
+      ]
+    },
+    {
+      "title": "로제·조 크라비츠 르 스모킹 블레이저",
+      "source": "로제 · 조 크라비츠 (Saint Laurent)",
+      "region": "celeb_actor",
+      "sourceKind": "celeb_actor_look",
+      "url": "https://www.youtube.com/watch?v=0kO6xd77cAQ",
+      "publishedAt": null,
+      "categories": [
+        "celeb_actor_look"
+      ]
+    },
+    {
+      "title": "정국 모노크롬 스트리트 아카이브 룩",
+      "source": "정국 (VOGUE KOREA LIFE IN LOOKS)",
+      "region": "celeb_actor",
+      "sourceKind": "celeb_actor_look",
+      "url": "https://www.youtube.com/watch?v=_Bbpvg_1qaM",
+      "publishedAt": null,
+      "categories": [
+        "celeb_actor_look"
+      ]
+    },
+    {
+      "title": "제니·애니 레더 글러브 모카 코트룩",
+      "source": "제니 · 올데프 애니 (Cosmopolitan Korea)",
+      "region": "celeb_actor",
+      "sourceKind": "celeb_actor_look",
+      "url": "https://www.cosmopolitan.co.kr/article/1915518",
+      "publishedAt": null,
+      "categories": [
+        "celeb_actor_look"
+      ]
+    },
+    {
+      "title": "미야오 엘라 가죽 재킷 공항패션",
+      "source": "미야오 엘라 (패션비즈)",
+      "region": "celeb_actor",
+      "sourceKind": "celeb_actor_look",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9scWFTTExybFJ6MmRNcTRtdWtHWlltZ0lObGc2Qkd0UnhSU0JWTTRvbXEzWWdEeWE4YWFTdmV5dWlkVFdLQkdHbWRadTU3US1z?oc=5",
+      "publishedAt": null,
+      "categories": [
+        "celeb_actor_look"
+      ]
+    },
+    {
+      "title": "케이트 미들턴 클래식 카멜 벨티드 코트",
+      "source": "Kate Middleton (Elle)",
+      "region": "celeb_actor",
+      "sourceKind": "celeb_actor_look",
+      "url": "https://www.elle.com/culture/celebrities/a74655212/kate-middleton-outfit-photos-rewear-details-royal-family-christmas-service-2026/",
+      "publishedAt": null,
+      "categories": [
+        "celeb_actor_look"
+      ]
+    },
+    {
+      "title": "리한나 올블랙 홀리데이 슬릭 룩",
+      "source": "Rihanna (Harper's Bazaar)",
+      "region": "celeb_actor",
+      "sourceKind": "celeb_actor_look",
+      "url": "https://www.harpersbazaar.com/celebrity/latest/a74782260/rihanna-asap-rocky-awge-2026-holiday-party-outfits-photos/",
+      "publishedAt": null,
+      "categories": [
+        "celeb_actor_look"
+      ]
+    },
+    {
+      "title": "벨라 하디드 폴로 스웨터 & 플리츠 미니",
+      "source": "Bella Hadid (Harper's Bazaar)",
+      "region": "celeb_actor",
+      "sourceKind": "celeb_actor_look",
+      "url": "https://www.harpersbazaar.com/celebrity/latest/a74790707/bella-hadid-buys-toys-for-kids-midnight-mission-volunteering-video/",
+      "publishedAt": null,
+      "categories": [
+        "celeb_actor_look"
+      ]
     }
   ],
   "verifiedFormulas": [
@@ -1424,5 +1545,458 @@
       "itemCount": 30,
       "error": null
     }
-  ]
+  ],
+  "registeredLooks": [
+    {
+      "id": "look_celeb_01",
+      "title": "한소희 차콜 하프 코트 공항룩",
+      "category": "코트",
+      "celeb_ref": "한소희 (Harper's Bazaar Korea)",
+      "source_url": "https://www.harpersbazaar.co.kr/article/1914395",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "차콜 울 하프 코트",
+        "hex": "#3B3E42"
+      },
+      "top": {
+        "name": "아이보리 파인 니트",
+        "hex": "#EFECE6"
+      },
+      "bottom": {
+        "name": "블랙 스트레이트 팬츠",
+        "hex": "#1E1F22"
+      },
+      "shoes": "블랙 레더 앵클 부츠",
+      "acc": "블랙 미니 숄더백",
+      "metal": "실버",
+      "lip_hex": "#A85C66",
+      "lip_name": "뮤트 로즈 틴트",
+      "tone": "쿨톤",
+      "hair": "내추럴 롱 스트레이트",
+      "weather": "쌀쌀",
+      "tpo": "여행",
+      "fallback_asset": "look-charcoal-double.jpg"
+    },
+    {
+      "id": "look_celeb_02",
+      "title": "제니 트위드 코트 · 공방 컬렉션 무드",
+      "category": "트위드·모임",
+      "celeb_ref": "제니 (Harper's Bazaar Korea)",
+      "source_url": "https://www.harpersbazaar.co.kr/article/1898494",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "버건디 트위드 재킷/코트",
+        "hex": "#5C222D"
+      },
+      "top": {
+        "name": "크림 실크 블라우스",
+        "hex": "#F3EFE8"
+      },
+      "bottom": {
+        "name": "블랙 울 미디 스커트",
+        "hex": "#1C1C1E"
+      },
+      "shoes": "블랙 메리제인 펌프스",
+      "acc": "퀼팅 미니백 · 진주 이어링",
+      "metal": "골드",
+      "lip_hex": "#8E313D",
+      "lip_name": "클래식 버건디 로즈",
+      "tone": "겨울 딥",
+      "hair": "로우 번 업두",
+      "weather": "쌀쌀",
+      "tpo": "하객·모임",
+      "fallback_asset": "look-tweed-burgundy.jpg"
+    },
+    {
+      "id": "look_celeb_03",
+      "title": "신민아 화이트 티 · 데님 클린 캐주얼",
+      "category": "패딩",
+      "celeb_ref": "신민아 (Cosmopolitan Korea)",
+      "source_url": "https://www.cosmopolitan.co.kr/article/1902003",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "아이보리 숏 패딩",
+        "hex": "#F2EFE9"
+      },
+      "top": {
+        "name": "화이트 코튼 티셔츠",
+        "hex": "#FAF9F6"
+      },
+      "bottom": {
+        "name": "연청 스트레이트 데님",
+        "hex": "#8FA6BE"
+      },
+      "shoes": "화이트 로우탑 스니커즈",
+      "acc": "브라운 레더 토트백",
+      "metal": "실버",
+      "lip_hex": "#C97A7E",
+      "lip_name": "내추럴 핑크 베이지",
+      "tone": "웜·뉴트럴",
+      "hair": "중단발 C컬",
+      "weather": "한파",
+      "tpo": "데일리",
+      "fallback_asset": "look-ivory-puffer-denim.jpg"
+    },
+    {
+      "id": "look_celeb_04",
+      "title": "닝닝·지젤·성지영 카키 집업 공항 무스탕룩",
+      "category": "무스탕·자켓",
+      "celeb_ref": "닝닝·지젤·성지영 (Cosmopolitan Korea)",
+      "source_url": "https://www.cosmopolitan.co.kr/article/1910299",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "다크 브라운 무스탕 재킷",
+        "hex": "#4A3A32"
+      },
+      "top": {
+        "name": "딥 카키 하프 집업 탑",
+        "hex": "#465043"
+      },
+      "bottom": {
+        "name": "크림 코듀로이 팬츠",
+        "hex": "#E6DDD0"
+      },
+      "shoes": "스웨이드 앵클 부츠",
+      "acc": "실버 후프 이어링",
+      "metal": "실버",
+      "lip_hex": "#B56A5C",
+      "lip_name": "소프트 테라코타",
+      "tone": "웜·뉴트럴",
+      "hair": "레이어드 웨이브",
+      "weather": "쌀쌀",
+      "tpo": "여행",
+      "fallback_asset": "look-mustang-corduroy.jpg"
+    },
+    {
+      "id": "look_celeb_05",
+      "title": "로제·조 크라비츠 르 스모킹 블레이저",
+      "category": "미니·핫팬츠",
+      "celeb_ref": "로제 · 조 크라비츠 (Saint Laurent)",
+      "source_url": "https://www.youtube.com/watch?v=0kO6xd77cAQ",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "블랙 테일러드 블레이저",
+        "hex": "#18181A"
+      },
+      "top": {
+        "name": "블랙 실크 탑",
+        "hex": "#222226"
+      },
+      "bottom": {
+        "name": "블랙 테일러드 쇼츠",
+        "hex": "#1A1A1D"
+      },
+      "shoes": "블랙 롱부츠",
+      "acc": "블랙 클러치 · 선글라스",
+      "metal": "골드",
+      "lip_hex": "#9A3B42",
+      "lip_name": "시크 레드 누드",
+      "tone": "겨울 딥",
+      "hair": "슬릭 스트레이트",
+      "weather": "선선",
+      "tpo": "하객·모임",
+      "fallback_asset": "look-blazer-hotpants-boots.jpg"
+    },
+    {
+      "id": "look_celeb_06",
+      "title": "정국 모노크롬 스트리트 아카이브 룩",
+      "category": "패딩",
+      "celeb_ref": "정국 (VOGUE KOREA LIFE IN LOOKS)",
+      "source_url": "https://www.youtube.com/watch?v=_Bbpvg_1qaM",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "블랙 롱 패딩",
+        "hex": "#17181B"
+      },
+      "top": {
+        "name": "차콜 후드 니트",
+        "hex": "#3C3E43"
+      },
+      "bottom": {
+        "name": "블랙 와이드 팬츠",
+        "hex": "#1F2024"
+      },
+      "shoes": "블랙 청키 스니커즈",
+      "acc": "실버 체인 · 크로스백",
+      "metal": "실버",
+      "lip_hex": "#B77C7C",
+      "lip_name": "내추럴 립밤 MLBB",
+      "tone": "쿨톤",
+      "hair": "내추럴 댄디 레이어드",
+      "weather": "한파",
+      "tpo": "데일리",
+      "fallback_asset": "look-black-longpuffer.jpg"
+    },
+    {
+      "id": "look_celeb_07",
+      "title": "제니·애니 레더 글러브 모카 코트룩",
+      "category": "코트",
+      "celeb_ref": "제니 · 올데프 애니 (Cosmopolitan Korea)",
+      "source_url": "https://www.cosmopolitan.co.kr/article/1915518",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "모카 발마칸 롱코트",
+        "hex": "#6E584B"
+      },
+      "top": {
+        "name": "오트밀 터틀넥 니트",
+        "hex": "#DDD3C6"
+      },
+      "bottom": {
+        "name": "브라운 울 슬랙스",
+        "hex": "#4D3E36"
+      },
+      "shoes": "다크 브라운 롱부츠",
+      "acc": "블랙 가죽 장갑 · 토트백",
+      "metal": "골드",
+      "lip_hex": "#9E564E",
+      "lip_name": "브릭 로즈 브라운",
+      "tone": "웜·뉴트럴",
+      "hair": "사이드 웨이브",
+      "weather": "한파",
+      "tpo": "출근·미팅",
+      "fallback_asset": "look-mocha-balmacaan.jpg"
+    },
+    {
+      "id": "look_celeb_08",
+      "title": "미야오 엘라 가죽 재킷 공항패션",
+      "category": "무스탕·자켓",
+      "celeb_ref": "미야오 엘라 (패션비즈)",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9scWFTTExybFJ6MmRNcTRtdWtHWlltZ0lObGc2Qkd0UnhSU0JWTTRvbXEzWWdEeWE4YWFTdmV5dWlkVFdLQkdHbWRadTU3US1z?oc=5",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "빈티지 블랙 레더 재킷",
+        "hex": "#232122"
+      },
+      "top": {
+        "name": "그레이 라운드 니트",
+        "hex": "#8D9095"
+      },
+      "bottom": {
+        "name": "다크 데님 스트레이트",
+        "hex": "#2E3A48"
+      },
+      "shoes": "블랙 첼시 부츠",
+      "acc": "실버 버클 벨트",
+      "metal": "실버",
+      "lip_hex": "#A95B67",
+      "lip_name": "쿨 모브 핑크",
+      "tone": "쿨톤",
+      "hair": "허쉬 레이어드컷",
+      "weather": "쌀쌀",
+      "tpo": "여행",
+      "fallback_asset": "look-mustang-corduroy.jpg"
+    },
+    {
+      "id": "look_celeb_09",
+      "title": "케이트 미들턴 클래식 카멜 벨티드 코트",
+      "category": "코트",
+      "celeb_ref": "Kate Middleton (Elle)",
+      "source_url": "https://www.elle.com/culture/celebrities/a74655212/kate-middleton-outfit-photos-rewear-details-royal-family-christmas-service-2026/",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "카멜 벨티드 롱코트",
+        "hex": "#B48A62"
+      },
+      "top": {
+        "name": "아이보리 캐시미어 니트",
+        "hex": "#F1ECE2"
+      },
+      "bottom": {
+        "name": "다크 브라운 울 스커트",
+        "hex": "#4E3A2F"
+      },
+      "shoes": "스웨이드 미들 힐 부츠",
+      "acc": "톤온톤 레더 클러치",
+      "metal": "골드",
+      "lip_hex": "#B86E68",
+      "lip_name": "소프트 로즈 코랄",
+      "tone": "봄 웜",
+      "hair": "볼륨 롱 웨이브",
+      "weather": "쌀쌀",
+      "tpo": "하객·모임",
+      "fallback_asset": "look-camel-belted.jpg"
+    },
+    {
+      "id": "look_celeb_10",
+      "title": "샬럿 공주 버건디 코트 & 리본 포인트",
+      "category": "트위드·모임",
+      "celeb_ref": "Princess Charlotte (Elle)",
+      "source_url": "https://www.elle.com/culture/celebrities/a74655885/princess-charlotte-outfit-photos-royal-family-christmas-service-2026/",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "버건디 더블 코트",
+        "hex": "#682634"
+      },
+      "top": {
+        "name": "크림 레이스 카라 니트",
+        "hex": "#F3EDE4"
+      },
+      "bottom": {
+        "name": "차콜 울 플리츠 스커트",
+        "hex": "#45484E"
+      },
+      "shoes": "블랙 메리제인 플랫",
+      "acc": "벨벳 헤어 리본",
+      "metal": "골드",
+      "lip_hex": "#B05161",
+      "lip_name": "로지 베리 립",
+      "tone": "겨울 딥",
+      "hair": "하프 업 리본 스타일",
+      "weather": "쌀쌀",
+      "tpo": "하객·모임",
+      "fallback_asset": "look-tweed-burgundy.jpg"
+    },
+    {
+      "id": "look_celeb_11",
+      "title": "켄달 제너 블루 벨벳 이브닝 미니 무드",
+      "category": "미니·핫팬츠",
+      "celeb_ref": "Kendall Jenner (Elle)",
+      "source_url": "https://www.elle.com/culture/celebrities/a74687303/kendall-jenner-schiaparelli-jacket-kardashian-jenner-christmas-eve-party-2026-photos/",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "시어링 포인트 크롭 재킷",
+        "hex": "#2A303E"
+      },
+      "top": {
+        "name": "네이비 블루 벨벳 드레스",
+        "hex": "#1F3057"
+      },
+      "bottom": {
+        "name": "일체형 미니 원피스",
+        "hex": "#1F3057"
+      },
+      "shoes": "블랙 스웨이드 롱부츠",
+      "acc": "드롭 실버 이어링",
+      "metal": "실버",
+      "lip_hex": "#9A3E4C",
+      "lip_name": "벨벳 딥 로즈",
+      "tone": "겨울 딥",
+      "hair": "클래식 번",
+      "weather": "쌀쌀",
+      "tpo": "데이트",
+      "fallback_asset": "look-shearling-minidress-boots.jpg"
+    },
+    {
+      "id": "look_celeb_12",
+      "title": "리한나 올블랙 홀리데이 슬릭 룩",
+      "category": "패딩",
+      "celeb_ref": "Rihanna (Harper's Bazaar)",
+      "source_url": "https://www.harpersbazaar.com/celebrity/latest/a74782260/rihanna-asap-rocky-awge-2026-holiday-party-outfits-photos/",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "블랙 롱 푸퍼/오버코트",
+        "hex": "#151517"
+      },
+      "top": {
+        "name": "블랙 터틀넥 탑",
+        "hex": "#1D1D20"
+      },
+      "bottom": {
+        "name": "블랙 레더 팬츠",
+        "hex": "#212124"
+      },
+      "shoes": "포인티드 블랙 부츠",
+      "acc": "실버 스테이트먼트 이어링",
+      "metal": "실버",
+      "lip_hex": "#7D2A37",
+      "lip_name": "딥 플럼 레드",
+      "tone": "겨울 딥",
+      "hair": "글로시 롱 웨이브",
+      "weather": "한파",
+      "tpo": "데이트",
+      "fallback_asset": "look-black-longpuffer.jpg"
+    },
+    {
+      "id": "look_celeb_13",
+      "title": "벨라 하디드 폴로 스웨터 & 플리츠 미니",
+      "category": "미니·핫팬츠",
+      "celeb_ref": "Bella Hadid (Harper's Bazaar)",
+      "source_url": "https://www.harpersbazaar.com/celebrity/latest/a74790707/bella-hadid-buys-toys-for-kids-midnight-mission-volunteering-video/",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "크림 니트 가디건",
+        "hex": "#ECE5DA"
+      },
+      "top": {
+        "name": "버건디 스트라이프 폴로 니트",
+        "hex": "#6D2E38"
+      },
+      "bottom": {
+        "name": "차콜 플리츠 미니스커트",
+        "hex": "#3F4147"
+      },
+      "shoes": "다크 브라운 롱부츠",
+      "acc": "빈티지 숄더백",
+      "metal": "골드",
+      "lip_hex": "#B46464",
+      "lip_name": "따뜻한 시나몬 로즈",
+      "tone": "웜·뉴트럴",
+      "hair": "자연스러운 번",
+      "weather": "선선",
+      "tpo": "카페",
+      "fallback_asset": "look-cardigan-pleatsmini-boots.jpg"
+    },
+    {
+      "id": "look_celeb_14",
+      "title": "제니퍼 로렌스 패턴 믹스 체크 미니룩",
+      "category": "미니·핫팬츠",
+      "celeb_ref": "Jennifer Lawrence (Harper's Bazaar)",
+      "source_url": "https://www.harpersbazaar.com/celebrity/latest/a74761615/jennifer-lawrence-mixes-patterns-and-prints-nyc-street-style-photos/",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "브라운 숏 울 재킷",
+        "hex": "#5D4538"
+      },
+      "top": {
+        "name": "네이비 패턴 니트",
+        "hex": "#2C354A"
+      },
+      "bottom": {
+        "name": "체크 울 미니스커트",
+        "hex": "#6B5A4E"
+      },
+      "shoes": "블랙 미들 부츠",
+      "acc": "미니 레더 크로스백",
+      "metal": "골드",
+      "lip_hex": "#C07163",
+      "lip_name": "코랄 브릭 누드",
+      "tone": "봄 웜",
+      "hair": "내추럴 레이어드 미디엄",
+      "weather": "선선",
+      "tpo": "카페",
+      "fallback_asset": "look-mini-check-boots.jpg"
+    },
+    {
+      "id": "look_celeb_15",
+      "title": "릴리 콜린스 파리지앵 로즈 플리츠 무드",
+      "category": "트위드·모임",
+      "celeb_ref": "Lily Collins (Vogue / Emily in Paris)",
+      "source_url": "https://www.vogue.com/article/the-story-final-look-on-emily-in-paris",
+      "source_type": "celeb_actor_look",
+      "outer": {
+        "name": "더스티 로즈 크롭 코트",
+        "hex": "#C7979A"
+      },
+      "top": {
+        "name": "아이보리 리본 블라우스",
+        "hex": "#F5F1EB"
+      },
+      "bottom": {
+        "name": "로즈 톤 플리츠 스커트",
+        "hex": "#C28E93"
+      },
+      "shoes": "누드 핑크 펌프스",
+      "acc": "골드 미니백 · 이어링",
+      "metal": "로즈골드",
+      "lip_hex": "#C97583",
+      "lip_name": "로즈 페탈 글로스",
+      "tone": "봄 웜",
+      "hair": "클래식 보브컷",
+      "weather": "따뜻",
+      "tpo": "데이트",
+      "fallback_asset": "look-rose-pleats.jpg"
+    }
+  ],
+  "registeredLooksCount": 15
 }
