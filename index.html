@@ -626,7 +626,7 @@ a{color:inherit}
 
   const TONES = ['웜/뉴트럴', '쿨톤', '봄 웜', '겨울 딥'];
   const HAIRS = ['단발 보브', '중단발', '긴 웨이브', '포니테일'];
-  const TPOS  = ['출근·미팅', '데이트', '하객·모임', '여행', '데일리', '카페', '운동'];
+  const TPOS  = ['출근·미팅', '데이트', '하객·모임', '술집', '여행', '데일리', '카페', '운동'];
 
   // 6 Curated Pre-rendered Visual Looks (zero overlays, crisp real textures!)
   const LOOKS = [
@@ -710,7 +710,7 @@ a{color:inherit}
       tones: ['겨울 딥', '쿨톤', '웜/뉴트럴'],
       hairs: ['긴 웨이브', '단발 보브', '중단발'],
       weathers: ['chilly', 'mild', 'freeze'],
-      tpos: ['데이트', '카페', '데일리', '여행'],
+      tpos: ['데이트', '카페', '데일리', '여행', '술집'],
       outer:  { name: '버건디 울 코트',    hex: '#6E2231', cname: 'Burgundy' },
       top:    { name: '그레이 라운드 니트', hex: '#8F9195', cname: 'Gray' },
       bottom: { name: '중청 데님 팬츠',     hex: '#556E8C', cname: 'Denim Blue' },
@@ -746,7 +746,7 @@ a{color:inherit}
       tones: ['쿨톤', '웜/뉴트럴'],
       hairs: ['단발 보브', '중단발'],
       weathers: ['freeze', 'chilly'],
-      tpos: ['데일리', '카페', '데이트'],
+      tpos: ['데일리', '카페', '데이트', '술집'],
       outer:  { name: '아이보리 숏패딩',       hex: '#EAE5D9', cname: 'Ivory Puffer' },
       top:    { name: '그레이 리브드 니트',     hex: '#9EA1A6', cname: 'Heather Gray' },
       bottom: { name: '중청 스트레이트 데님',   hex: '#496A8A', cname: 'Medium Denim' },
@@ -782,7 +782,7 @@ a{color:inherit}
       tones: ['웜/뉴트럴', '봄 웜'],
       hairs: ['중단발', '긴 웨이브', '단발 보브'],
       weathers: ['freeze', 'chilly'],
-      tpos: ['데일리', '카페', '데이트', '여행'],
+      tpos: ['데일리', '카페', '데이트', '여행', '술집'],
       outer:  { name: '에스프레소 스웨이드 무스탕', hex: '#5B3E31', cname: 'Espresso Suede' },
       top:    { name: '블랙 터틀넥',               hex: '#1C1C1E', cname: 'Black' },
       bottom: { name: '크림 코듀로이 와이드 팬츠',  hex: '#E5DDCE', cname: 'Cream Corduroy' },
@@ -800,7 +800,7 @@ a{color:inherit}
       tones: ['겨울 딥', '쿨톤', '웜/뉴트럴'],
       hairs: ['긴 웨이브', '중단발', '포니테일'],
       weathers: ['chilly', 'mild'],
-      tpos: ['하객·모임', '데이트', '출근·미팅'],
+      tpos: ['하객·모임', '데이트', '출근·미팅', '술집'],
       outer:  { name: '블랙 트위드 재킷',       hex: '#1D1D1F', cname: 'Black Tweed' },
       top:    { name: '아이보리 실크 블라우스',  hex: '#F2EEE6', cname: 'Silk Ivory' },
       bottom: { name: '버건디 울 미디 스커트',  hex: '#6E2231', cname: 'Burgundy' },
@@ -818,7 +818,7 @@ a{color:inherit}
       tones: ['쿨톤', '웜/뉴트럴'],
       hairs: ['긴 웨이브', '중단발'],
       weathers: ['chilly', 'freeze'],
-      tpos: ['데이트', '데일리', '하객·모임'],
+      tpos: ['데이트', '데일리', '하객·모임', '술집'],
       outer:  { name: '블랙 하프코트',       hex: '#1C1C1E', cname: 'Black' },
       top:    { name: '아이보리 터틀넥',     hex: '#F0ECE3', cname: 'Ivory' },
       bottom: { name: '차콜 체크 미니스커트', hex: '#4A4B4E', cname: 'Check Charcoal' },
@@ -836,7 +836,7 @@ a{color:inherit}
       tones: ['쿨톤', '겨울 딥'],
       hairs: ['단발 보브', '포니테일'],
       weathers: ['chilly', 'freeze'],
-      tpos: ['데이트', '카페', '하객·모임'],
+      tpos: ['데이트', '카페', '하객·모임', '술집'],
       outer:  { name: '차콜 오버핏 블레이저', hex: '#36383C', cname: 'Charcoal' },
       top:    { name: '블랙 터틀넥',          hex: '#1C1C1E', cname: 'Black' },
       bottom: { name: '블랙 레더 핫팬츠',     hex: '#18181A', cname: 'Leather Black' },
@@ -854,7 +854,7 @@ a{color:inherit}
       tones: ['쿨톤', '웜/뉴트럴', '봄 웜'],
       hairs: ['포니테일', '긴 웨이브'],
       weathers: ['freeze', 'chilly'],
-      tpos: ['데이트', '하객·모임', '카페'],
+      tpos: ['데이트', '하객·모임', '카페', '술집'],
       outer:  { name: '크림 시어링 크롭 재킷', hex: '#E8E1D3', cname: 'Cream Shearling' },
       top:    { name: '블랙 니트 미니 원피스', hex: '#1D1D1F', cname: 'Knit Black' },
       bottom: { name: '블랙 스웨이드 롱부츠',  hex: '#161618', cname: 'Suede Black' },
@@ -1106,6 +1106,13 @@ a{color:inherit}
       accentCard = { role: '포인트 주얼리·워치', name: `${lk.metal} 워치·선글라스`, mat: lk.metal, img: ACC_IMG.watch };
     }
 
+    if (S.tpo === '술집') {
+      return [
+        { role: '슈즈 (착화감·오염방지)', name: lk.shoes || '블랙 롱부츠', mat: shoeV.mat, img: shoeV.img, dark: true },
+        { role: '컴팩트 가방 (거치 편리)', name: '미니·컴팩트 크로스백', mat: bagMat, img: ACC_IMG.bag, dark: false },
+        { role: '포인트 주얼리', name: `${lk.metal} 포인트 후프·이어링`, mat: lk.metal, img: ACC_IMG.watch, dark: false }
+      ];
+    }
     return [
       { role: '슈즈', name: lk.shoes || '레더 부츠', mat: shoeV.mat, img: shoeV.img, dark: true },
       { role: '가방', name: bagName, mat: bagMat, img: ACC_IMG.bag, dark: false },
@@ -1233,6 +1240,10 @@ a{color:inherit}
     if (lk.hairs.includes(S.hair)) sc += 20;
     if (lk.weathers.includes(wCat)) sc += 28;
     if (lk.tpos.includes(S.tpo)) sc += 22;
+    if (S.tpo === '술집') {
+      const pubBoost = { blazerHotpants: 34, tweedBurgundy: 32, miniCheckBoots: 28, mustang: 24, shearlingMinidress: 18, burgundy: 14, ivoryPuffer: 8 };
+      sc += (pubBoost[lk.id] || -6);
+    }
     if (cd.has(lk.outer.name)) sc -= 18;
     const likes = (S.prefs && S.prefs.likes && S.prefs.likes[lk.id]) || 0;
     const passes = (S.prefs && S.prefs.passes && S.prefs.passes[lk.id]) || 0;
@@ -1294,7 +1305,7 @@ a{color:inherit}
     const map = [
       ['결혼','하객·모임'],['하객','하객·모임'],['모임','하객·모임'],
       ['미팅','출근·미팅'],['회의','출근·미팅'],['출근','출근·미팅'],
-      ['데이트','데이트'],['여행','여행'],['운동','운동'],['헬스','운동'],['카페','카페']
+      ['술집','술집'],['술자리','술집'],['회식','술집'],['와인','술집'],['포차','술집'],['한잔','술집'],['데이트','데이트'],['여행','여행'],['운동','운동'],['헬스','운동'],['카페','카페']
     ];
     for (const ev of evs) {
       for (const [k, tpo] of map) if (ev.summary.includes(k)) return { ...ev, tpo };
@@ -1336,13 +1347,25 @@ a{color:inherit}
     // Fixes pouch-override bug: only show `파우치 보유` when owned shade HEX is close to the look's target HEX.
     const safeUrl = u => (typeof u === 'string' && /^https?:\/\//i.test(u.trim())) ? u.trim() : null;
     const lookRx = LOOK_MAKEUP_RX[lk.id] || LOOK_MAKEUP_RX.camel;
-    const lookMoodLabel = lookRx.mood || `${lk.title} 맞춤`;
+    const isPub = (S.tpo === '술집');
+    const lookMoodLabel = (lookRx.mood || `${lk.title} 맞춤`) + (isPub ? ' · 저녁 조명 롱래스팅' : '');
 
+    const pubTip = (cat, base) => {
+      if (!isPub) return base;
+      const tipMap = {
+        '베이스': { add: ' · 롱래스팅 세미글로우', rAdd: ' · 어두운 조명·실내 난방 지속력' },
+        '아이':   { add: ' · 또렷 음영',           rAdd: ' · 은은한 조명에서도 선명한 눈매' },
+        '치크':   { add: ' · 롱웨어',              rAdd: ' · 붉은기 정돈·화사한 혈색 유지' },
+        '립':     { add: ' · 고지속 틴트·벨벳',    rAdd: ' · 술자리·식사에도 묻어남 최소화' }
+      };
+      const t = tipMap[cat];
+      return { ...base, shade: `${base.shade}${t.add}`, reason: `${base.reason}${t.rAdd}` };
+    };
     const prescriptions = {
-      '베이스': lookRx['베이스'],
-      '아이':   lookRx['아이'],
-      '치크':   lookRx['치크'],
-      '립':     lookRx['립']
+      '베이스': pubTip('베이스', lookRx['베이스']),
+      '아이':   pubTip('아이',   lookRx['아이']),
+      '치크':   pubTip('치크',   lookRx['치크']),
+      '립':     pubTip('립',     lookRx['립'])
     };
 
     const pickBeautyItem = (cat) => {
@@ -1551,6 +1574,7 @@ a{color:inherit}
             <span class="rx-sub">${S.tone} · ${S.hair} · ${S.tpo}</span>
           </div>
           ${diff >= 8 ? `<div class="rx-diurnal">일교차 ${diff}°C (${wx.tmin}°~${wx.tmax}°C) · 낮엔 단독, 아침·저녁엔 아우터+머플러 레이어링 추천</div>` : ''}
+          ${isPub ? `<div class="rx-diurnal" style="background:#f3ede4;border-color:#dfd4c3;color:#3f352a;">겨울 저녁 모임 팁 · 실내 난방에 맞춰 외투 탈의 후에도 단정한 이너를 고르고, 어두운 조명에 얼굴이 묻히지 않게 광채·포인트 이어링을 더하세요. 의자·테이블 거치가 편한 컴팩트 크로스백과 귀가용 머플러를 함께 챙기면 완벽해요.</div>` : ''}
           <div class="rx-comment">${lk.note} ${S.body.height < 160 ? '아담한 비율엔 크롭·하이웨이스트 실루엣이 유리해요.' : S.body.height > 168 ? '큰 키에는 롱코트·와이드 라인이 잘 살아나요.' : ''}</div>
           <div class="act-row">
             <button type="button" class="act-btn primary" id="btn-worn">오늘 입기 확정</button>
