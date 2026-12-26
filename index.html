@@ -658,6 +658,138 @@ a{color:inherit}
   // 6 Curated Pre-rendered Visual Looks (zero overlays, crisp real textures!)
   const LOOKS = [
     {
+      id: 'kieunse-puffer', cat: 'puffer', title: '기은세 · 블랙 레더 패딩',
+      img: './assets/look-kieunse-leather-puffer.jpg',
+      tones: ['겨울 딥', '쿨톤'], hairs: ['단발 보브', '중단발'], weathers: ['freeze', 'chilly'], tpos: ['데일리', '카페', '여행'],
+      outer: { name: '블랙 퍼 레더 다운 패딩', hex: '#1B1C1E', cname: 'Black' },
+      top: { name: '화이트 기본 티셔츠', hex: '#FFFFFF', cname: 'White' },
+      bottom: { name: '진청 와이드 데님', hex: '#24344E', cname: 'Dark Indigo' },
+      shoes: '레드 스니커즈', metal: '실버', acc: '그린 퍼 미니백',
+      lip: { name: '클래식 레드 립', hex: '#A62B2B' },
+      note: '블랙 패딩과 진청 데님이 무게를 잡고 레드 스니커즈와 그린 퍼 백이 포인트가 되는 기은세식 겨울 코디예요.'
+    },
+    {
+      id: 'kieunse-mustang', cat: 'jacket', title: '기은세 · 버건디 무스탕',
+      img: './assets/look-kieunse-burgundy-mustang.jpg',
+      tones: ['웜/뉴트럴', '겨울 딥'], hairs: ['긴 웨이브', '중단발'], weathers: ['freeze', 'chilly'], tpos: ['데이트', '카페', '여행'],
+      outer: { name: '버건디 시어링 무스탕', hex: '#6E2231', cname: 'Burgundy' },
+      top: { name: '라이트 옐로우 모헤어 스웨터', hex: '#F2D98C', cname: 'Light Yellow' },
+      bottom: { name: '브라운 체크 미디 스커트', hex: '#7A5A43', cname: 'Brown Check' },
+      shoes: '브라운 앵클부츠', metal: '골드', acc: '레오파드 퍼 토트백',
+      lip: { name: '베리 로즈 립', hex: '#9A4356' },
+      note: '색이 달라도 퍼 질감으로 맞추는 기은세식 매치예요. 버건디와 옐로우, 체크가 따뜻하게 이어져요.'
+    },
+    {
+      id: 'kieunse-latte', cat: 'coat', title: '기은세 · 카멜 라떼 톤온톤',
+      img: './assets/look-kieunse-camel-latte.jpg',
+      tones: ['웜/뉴트럴', '봄 웜'], hairs: ['긴 웨이브', '중단발'], weathers: ['freeze', 'chilly'], tpos: ['출근·미팅', '하객·모임', '데일리'],
+      outer: { name: '카멜 오버핏 롱코트', hex: '#B89778', cname: 'Camel' },
+      top: { name: '아이보리 터틀넥 니트', hex: '#EFE9DD', cname: 'Ivory' },
+      bottom: { name: '베이지 와이드 팬츠', hex: '#D8C6AC', cname: 'Beige' },
+      shoes: '브라운 로퍼', metal: '골드', acc: '카멜 위븐 숄더백',
+      lip: { name: 'MLBB 로즈 립', hex: '#B36C6E' },
+      note: '베이지·카멜·아이보리로 전체 톤을 맞추고 가방 재질만 달리한 기은세식 라떼 룩이에요.'
+    },
+    {
+      id: 'kieunse-leather', cat: 'jacket', title: '기은세 · 블랙 가죽재킷',
+      img: './assets/look-kieunse-leather-jacket.jpg',
+      tones: ['겨울 딥', '쿨톤'], hairs: ['단발 보브', '중단발'], weathers: ['mild', 'chilly'], tpos: ['데일리', '카페', '여행'],
+      outer: { name: '블랙 레더 재킷', hex: '#202124', cname: 'Black' },
+      top: { name: '화이트 기본 티셔츠', hex: '#FFFFFF', cname: 'White' },
+      bottom: { name: '진청 스트레이트 데님', hex: '#24344E', cname: 'Dark Indigo' },
+      shoes: '블랙 플랫 슈즈', metal: '실버', acc: '브라운 크로스백',
+      lip: { name: '모브 로즈 립', hex: '#9A5A68' },
+      note: '기본 아이템만으로 완성하는 꾸안꾸예요. 밑단을 접고 플랫 슈즈를 신어 부드럽게 마무리해요.'
+    },
+    {
+      id: 'kieunse-shirt-black', cat: 'jacket', title: '기은세 · 화이트 셔츠 레이어드',
+      img: './assets/look-kieunse-white-shirt-black.jpg',
+      tones: ['쿨톤', '겨울 딥'], hairs: ['단발 보브', '중단발'], weathers: ['mild', 'warm'], tpos: ['데일리', '카페', '출근·미팅'],
+      outer: { name: '화이트 오버핏 셔츠', hex: '#FFFFFF', cname: 'White' },
+      top: { name: '그레이 슬리브리스 니트', hex: '#9A9B9E', cname: 'Gray' },
+      bottom: { name: '블랙 스트레이트 데님', hex: '#1B1C1E', cname: 'Black' },
+      shoes: '블랙 로퍼', metal: '실버', acc: '블랙 숄더백',
+      lip: { name: '로즈 MLBB 립', hex: '#B36C6E' },
+      note: '셔츠를 아우터처럼 열어 입는 레이어드예요. 블랙 데님이 전체를 단정하게 잡아줘요.'
+    },
+    {
+      id: 'kieunse-shirt-denim', cat: 'jacket', title: '기은세 · 화이트 셔츠와 청바지',
+      img: './assets/look-kieunse-white-shirt-denim.jpg',
+      tones: ['봄 웜', '웜/뉴트럴'], hairs: ['포니테일', '긴 웨이브'], weathers: ['warm', 'mild'], tpos: ['여행', '카페', '데일리'],
+      outer: { name: '화이트 오버핏 셔츠', hex: '#FFFFFF', cname: 'White' },
+      top: { name: '화이트 슬리브리스', hex: '#F7F3EA', cname: 'Off White' },
+      bottom: { name: '연청 스트레이트 청바지', hex: '#7FA3C7', cname: 'Light Denim' },
+      shoes: '화이트 스니커즈', metal: '골드', acc: '라피아 햇 · 탄 토트백',
+      lip: { name: '코랄 립밤', hex: '#D2806A' },
+      note: '화이트와 연청의 담백한 조합에 라피아 햇으로 여름 무드를 더한 코디예요.'
+    },
+    {
+      id: 'kieunse-white-dress', cat: 'mini', title: '기은세 · 화이트 원피스',
+      img: './assets/look-kieunse-white-dress.jpg',
+      tones: ['봄 웜', '쿨톤'], hairs: ['긴 웨이브', '포니테일'], weathers: ['warm', 'mild'], tpos: ['데이트', '카페', '여행'],
+      outer: { name: '화이트 크링클 A라인 원피스', hex: '#FFFFFF', cname: 'White' },
+      top: { name: '퍼프 소매 원피스', hex: '#F7F3EA', cname: 'Off White' },
+      bottom: { name: 'A라인 미디 스커트', hex: '#FFFFFF', cname: 'White' },
+      shoes: '블랙 플랫 샌들', metal: '실버', acc: '블랙 퀼팅 숄더백',
+      lip: { name: '피치 코랄 립', hex: '#D2806A' },
+      note: '주름 질감이 체형을 자연스럽게 가려주고 블랙 백이 화이트 룩의 중심을 잡아줘요.'
+    },
+    {
+      id: 'kieunse-tweed', cat: 'tweed', title: '기은세 · 트위드와 화이트 팬츠',
+      img: './assets/look-kieunse-tweed-white.jpg',
+      tones: ['웜/뉴트럴', '봄 웜'], hairs: ['중단발', '단발 보브'], weathers: ['mild', 'chilly'], tpos: ['하객·모임', '출근·미팅', '데이트'],
+      outer: { name: '아이보리 숏 트위드 자켓', hex: '#EFE6D8', cname: 'Ivory Tweed' },
+      top: { name: '블랙 기본 티셔츠', hex: '#1B1C1E', cname: 'Black' },
+      bottom: { name: '화이트 와이드 팬츠', hex: '#FFFFFF', cname: 'White' },
+      shoes: '블랙 로퍼', metal: '골드', acc: '미니 블랙 핸드백',
+      lip: { name: '로즈 레드 립', hex: '#A84452' },
+      note: '트위드의 질감과 화이트 팬츠의 깨끗함이 만나 고급스럽게 보이는 조합이에요.'
+    },
+    {
+      id: 'kieunse-suit', cat: 'jacket', title: '기은세 · 베이지 수트 셋업',
+      img: './assets/look-kieunse-suit-set.jpg',
+      tones: ['웜/뉴트럴', '봄 웜'], hairs: ['중단발', '긴 웨이브'], weathers: ['mild', 'chilly'], tpos: ['출근·미팅', '데일리', '카페'],
+      outer: { name: '베이지 오버핏 블레이저', hex: '#CBB79B', cname: 'Beige' },
+      top: { name: '화이트 기본 티셔츠', hex: '#FFFFFF', cname: 'White' },
+      bottom: { name: '베이지 와이드 슬랙스', hex: '#D8C6AC', cname: 'Sand Beige' },
+      shoes: '화이트 스니커즈', metal: '골드', acc: '브라운 숄더백',
+      lip: { name: 'MLBB 로즈 립', hex: '#B36C6E' },
+      note: '셋업에 스니커즈를 신어 격식을 빼는 기은세식 꾸안꾸예요.'
+    },
+    {
+      id: 'kieunse-longskirt', cat: 'mini', title: '기은세 · 롱스커트와 랩 티',
+      img: './assets/look-kieunse-longskirt-wrap.jpg',
+      tones: ['봄 웜', '웜/뉴트럴'], hairs: ['긴 웨이브', '포니테일'], weathers: ['warm', 'mild'], tpos: ['여행', '데이트', '카페'],
+      outer: { name: '크림 랩 티셔츠', hex: '#F3EFE6', cname: 'Cream' },
+      top: { name: '랩 스타일 반팔 티', hex: '#EFE9DD', cname: 'Ivory' },
+      bottom: { name: '베이지 롱스커트', hex: '#D8C6AC', cname: 'Beige' },
+      shoes: '브라운 플랫 샌들', metal: '골드', acc: '위븐 스트로 토트백',
+      lip: { name: '코랄 립밤', hex: '#D2806A' },
+      note: '랩 티가 허리선을 만들고 롱스커트가 부드럽게 흘러 여성스러운 실루엣이 돼요.'
+    },
+    {
+      id: 'kieunse-cardigan-set', cat: 'tweed', title: '기은세 · 가디건 셋과 화이트 스커트',
+      img: './assets/look-kieunse-whiteskirt-cardigan.jpg',
+      tones: ['봄 웜', '쿨톤'], hairs: ['긴 웨이브', '중단발'], weathers: ['mild', 'warm'], tpos: ['데이트', '하객·모임', '카페'],
+      outer: { name: '아이보리 가디건', hex: '#EFE9DD', cname: 'Ivory' },
+      top: { name: '아이보리 슬리브리스 니트', hex: '#F7F3EA', cname: 'Off White' },
+      bottom: { name: '화이트 A라인 미디 스커트', hex: '#FFFFFF', cname: 'White' },
+      shoes: '베이지 발레 플랫', metal: '골드', acc: '골드 체인 미니백',
+      lip: { name: '피치 로즈 립', hex: '#C97A72' },
+      note: '슬리브리스와 가디건을 세트로 입어 통일감을 주는 화사한 봄 코디예요.'
+    },
+    {
+      id: 'kieunse-pastel', cat: 'jacket', title: '기은세 · 화이트 와이드와 파스텔',
+      img: './assets/look-kieunse-whitewide-pastel.jpg',
+      tones: ['봄 웜', '웜/뉴트럴'], hairs: ['긴 웨이브', '중단발'], weathers: ['mild', 'warm'], tpos: ['카페', '데이트', '데일리'],
+      outer: { name: '블랙 가디건 어깨 걸침', hex: '#1B1C1E', cname: 'Black' },
+      top: { name: '연노랑 파스텔 니트', hex: '#F2D98C', cname: 'Pastel Yellow' },
+      bottom: { name: '하이웨이스트 화이트 와이드 팬츠', hex: '#FFFFFF', cname: 'White' },
+      shoes: '블랙 로퍼', metal: '골드', acc: '블랙 곡선 숄더백',
+      lip: { name: '코랄 로즈 립', hex: '#C67360' },
+      note: '화이트와 파스텔의 담백한 매치에 블랙 가디건이 중심을 잡아주는 봄 코디예요.'
+    },
+    {
       id: 'camel',
       cat: 'coat',
       title: '카멜 벨티드 · 에스프레소',
