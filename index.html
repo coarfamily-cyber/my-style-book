@@ -5357,6 +5357,60 @@ body.mode-cover .topbar-subbar {
   #s6-studio-host .v54-cmp-bar,
   #s6-studio-host .v52-lbl,
   #s6-studio-host .v52-inps{display:none !important;}
+
+  /* === v81: MOIR SEOUL (모어서울) 프리미엄 코트 레퍼런스 카드 === */
+  .v81-moir-card{
+    background:#fff;border:1px solid #E4DFD6;border-radius:18px;
+    padding:14px;margin-bottom:16px;
+  }
+  .v81-moir-head{
+    display:flex;justify-content:space-between;align-items:flex-start;gap:8px;
+    flex-wrap:wrap;margin-bottom:10px;
+  }
+  .v81-moir-title b{display:block;font-size:13.5px;font-weight:800;color:#1B1A17;}
+  .v81-moir-title span{display:block;font-size:11px;color:#6E685F;margin-top:2px;}
+  .v81-moir-badge{
+    font-size:10px;font-weight:700;color:#4A453E;background:#F3F0EA;
+    border:1px solid #E2DDD3;border-radius:999px;padding:3px 9px;white-space:nowrap;
+  }
+  .v81-moir-summary{
+    display:flex;flex-wrap:wrap;gap:6px;margin-bottom:11px;
+  }
+  .v81-moir-tag{
+    font-size:10.5px;font-weight:600;color:#3E3A34;background:#FAF9F6;
+    border:1px solid #E6E2DA;border-radius:8px;padding:4px 8px;
+  }
+  .v81-moir-grid{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:10px;
+  }
+  .v81-moir-item{
+    background:#FAF9F6;border:1px solid #E8E3DA;border-radius:13px;
+    padding:11px;display:flex;flex-direction:column;gap:7px;
+  }
+  .v81-moir-item-top{
+    display:flex;justify-content:space-between;align-items:flex-start;gap:6px;
+  }
+  .v81-moir-item-top b{font-size:12px;color:#1B1A17;line-height:1.3;}
+  .v81-moir-cat{
+    font-size:9.5px;font-weight:700;color:#6E685F;background:#ECE8E1;
+    border-radius:999px;padding:2px 7px;white-space:nowrap;flex-shrink:0;
+  }
+  .v81-moir-meta{font-size:10.5px;line-height:1.45;color:#5A554D;}
+  .v81-moir-swatches{display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+  .v81-moir-sw{
+    display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:600;
+    color:#3A3630;background:#fff;border:1px solid #E5E0D7;border-radius:999px;
+    padding:2px 7px 2px 3px;
+  }
+  .v81-moir-sw i{
+    width:10px;height:10px;border-radius:999px;border:1px solid rgba(0,0,0,.14);display:inline-block;
+  }
+  .v81-moir-apply{
+    margin-top:auto;width:100%;border:none;border-radius:9px;padding:7px 10px;
+    background:#1B1A17;color:#fff;font-size:11px;font-weight:700;cursor:pointer;
+    transition:opacity .15s ease;
+  }
+  .v81-moir-apply:hover{opacity:.88;}
 </style>
 </head>
 <body>
@@ -5808,6 +5862,7 @@ body.mode-cover .topbar-subbar {
     <div id="v77-s9-daily-host"></div>
     <div id="v72-ed-flatlay-host"></div>
     <div id="v75-upgrade-host"></div>
+    <div id="v81-moir-host"></div>
     <div id="cs-studio-host" style="margin-bottom:16px;"></div>
 
     <!-- v50 Clean 3colors combination card (no burned-in subtitle screenshot as default hero!) -->
@@ -7578,6 +7633,7 @@ body.mode-cover .topbar-subbar {
   function renderStep9() {
     try { if (typeof v72RenderEditorialFlatlay === "function") v72RenderEditorialFlatlay(); } catch (_) {}
     try { if (typeof v75RenderUpgradeCard === "function") v75RenderUpgradeCard(); } catch (_) {}
+    try { if (typeof v81RenderMoirSection === "function") v81RenderMoirSection(); } catch (_) {}
     try {
       const dp = document.getElementById('v77-s9-daily-host');
       if (dp && typeof v77RenderDailyPillHTML === 'function') {
@@ -9098,12 +9154,18 @@ body.mode-cover .topbar-subbar {
     if (!Array.isArray(state.v53Closet)) state.v53Closet = [];
   }
 
-  function v53MiniSvg(slot, hex) {
+  function v53MiniSvg(slot, hex, labelHint) {
     if (slot === 'outer') {
       return `<svg viewBox="0 0 36 42" fill="none"><path d="M11 6l-7 5 2 20h5v5h14v-5h5l2-20-7-5-4 4h-6l-4-4z" fill="${hex}" stroke="rgba(0,0,0,.22)" stroke-width="1.2"/></svg>`;
     }
     if (slot === 'top') {
       return `<svg viewBox="0 0 36 42" fill="none"><path d="M14 5h8v4l7 4-2 14h-4v9H13v-9H9L7 13l7-4V5z" fill="${hex}" stroke="rgba(0,0,0,.22)" stroke-width="1.2"/></svg>`;
+    }
+    const hint = String(labelHint || '').toLowerCase();
+    const isSkirtOrDress = /스커트|치마|원피스|드레스|플레어|펜슬|미디|미니|맥시|skirt|dress/.test(hint);
+    const isPants = /바지|슬랙스|데님|팬츠|청바지|트라우저|와이드|스트레이트|카고|조거|쇼츠|핫팬츠|jean|pants|slacks|denim|trouser|short/.test(hint);
+    if (isSkirtOrDress && !isPants) {
+      return `<svg viewBox="0 0 36 42" fill="none"><path d="M11 7h14l4.5 27H6.5L11 7z" fill="${hex}" stroke="rgba(0,0,0,.22)" stroke-width="1.2"/><line x1="11" y1="11" x2="25" y2="11" stroke="rgba(0,0,0,.18)" stroke-width="1"/></svg>`;
     }
     return `<svg viewBox="0 0 36 42" fill="none"><path d="M11 7h14l2 29h-7l-2-15-2 15H9l2-29z" fill="${hex}" stroke="rgba(0,0,0,.22)" stroke-width="1.2"/></svg>`;
   }
@@ -9214,7 +9276,7 @@ body.mode-cover .topbar-subbar {
         const badgeSz = key === 'outer' ? curSize : 'M';
         const isOpen = v53State.openSlot === key;
         const cachedUrl = sl.photoKey ? v53ImgCache[sl.photoKey] : null;
-        const thumbHTML = cachedUrl ? `<img src="${cachedUrl}" alt="${sl.name}">` : v53MiniSvg(key, sl.hex);
+        const thumbHTML = cachedUrl ? `<img src="${cachedUrl}" alt="${sl.name}">` : v53MiniSvg(key, sl.hex, (sl.name || '') + ' ' + (sl.design || ''));
         const drawerHTML = !isOpen ? '' : `<div class="v53-drawer">
           <div class="v53-drawer-h"><span>${role} 컬러 선택</span><button type="button" style="border:0;background:none;font-size:11px;font-weight:700;color:#625c53;cursor:pointer;" data-v53-close="1">닫기</button></div>
           <div class="v54-drawer-h" style="font-size:10.5px;font-weight:800;color:#514b42;"><span>디자인 · 실루엣 태그</span></div>
@@ -9484,7 +9546,11 @@ body.mode-cover .topbar-subbar {
       { name: '뉴트럴 톤온톤 공식',   outer: '베이지·올리브', top: '아이보리',   bottom: '차콜·브라운', score: 94, note: '차분하고 실패 없는 데일리 균형' },
       { name: '클린 고대비 공식',     outer: '블랙·네이비',   top: '화이트',     bottom: '중청 데님',   score: 92, note: '또렷한 실루엣과 깔끔한 인상' },
       { name: '소프트 파스텔 공식',   outer: '라이트 그레이', top: '소프트 핑크', bottom: '에크루',      score: 89, note: '화사하고 부드러운 봄·여름 무드' },
-      { name: '모노크롬 에디토리얼', outer: '차콜 그레이',   top: '블랙',       bottom: '블랙·그레이', score: 95, note: '미니멀하고 길어 보이는 세로선' }
+      { name: '모노크롬 에디토리얼', outer: '차콜 그레이',   top: '블랙',       bottom: '블랙·그레이', score: 95, note: '미니멀하고 길어 보이는 세로선' },
+      { name: '모어서울 로잘린 카멜베이지', outer: '카멜베이지', top: '크림 아이보리', bottom: '에스프레소 브라운', score: 95, note: '캐시미어100 롱/하프 숄 칼라 벨티드 조합' },
+      { name: '모어서울 메이브 브라운', outer: '브라운', top: '오트베이지', bottom: '차콜', score: 93, note: '울90·캐시10 발마칸 벌룬 슬리브 오버핏 조합' },
+      { name: '모어서울 존 더블 차콜', outer: '차콜', top: '라이트 그레이', bottom: '블랙', score: 94, note: '더블 브레스티드 피크드 라펠 매니시 조합' },
+      { name: '모어서울 엘리너 에스프레소', outer: '에스프레소브라운', top: '아이보리', bottom: '다크 데님', score: 92, note: '울 카멜 롱코트 클래식 겨울 레이어링' }
     ]
   };
   let v55StylingRules = DEFAULT_STYLING_RULES;
@@ -10288,6 +10354,39 @@ body.mode-cover .topbar-subbar {
     return 'wave';
   }
 
+
+  // === v82: Auto-switch base alabaster mannequin directly from selected garments (pants vs skirt vs coat vs dress) ===
+  function v82AutoSelectMannequinFromSlots() {
+    if (typeof v53State === 'undefined' || !v53State.slots || typeof v58State === 'undefined') return null;
+    const oTxt = ((v53State.slots.outer && v53State.slots.outer.name) || '') + ' ' + ((v53State.slots.outer && v53State.slots.outer.design) || '');
+    const tTxt = ((v53State.slots.top && v53State.slots.top.name) || '') + ' ' + ((v53State.slots.top && v53State.slots.top.design) || '');
+    const bTxt = ((v53State.slots.bottom && v53State.slots.bottom.name) || '') + ' ' + ((v53State.slots.bottom && v53State.slots.bottom.design) || '');
+    const all = (oTxt + ' ' + tTxt + ' ' + bTxt).toLowerCase();
+    const bl = bTxt.toLowerCase();
+    const ol = oTxt.toLowerCase();
+    const tl = tTxt.toLowerCase();
+
+    if (/원피스|드레스|wrap|dress/.test(all)) return 'wrapDress';
+    if (/핫팬츠|쇼츠|반바지|short/.test(bl)) return 'tankShorts';
+    if (/카고|맨투맨|cargo|sweat/.test(all)) return 'sweatCargo';
+
+    const isPantsBottom = /바지|슬랙스|데님|팬츠|청바지|트라우저|와이드|스트레이트|조거|진|jean|pants|slacks|denim|trouser/.test(bl);
+    if (isPantsBottom) {
+      if (/코트|롱코트|트렌치|coat|trench/.test(ol)) return 'longcoatSlacks';
+      if (/재킷|자켓|크롭|레더|블루종|jacket|crop/.test(ol)) return 'cropJacketDenim';
+      if (/셔츠|블라우스|shirt/.test(tl)) return 'shirtDenim';
+      return 'teeWide';
+    }
+    if (/롱\s*스커트|맥시|플레어\s*스커트|maxi/.test(bl)) return 'maxiSkirt';
+    if (/미니\s*스커트|mini/.test(bl)) return 'cardiganMini';
+    if (/스커트|치마|skirt/.test(bl)) {
+      if (/니트|라운드|가디건|knit|cardigan/.test(tl + ' ' + ol)) return 'knitSkirt';
+      return 'belted';
+    }
+    if (/코트|롱코트|트렌치|coat/.test(ol)) return 'longcoatSlacks';
+    return null;
+  }
+
   function v58MountStudio(host, forcedView) {
     if (!host) return;
     v55FetchStylingRules();
@@ -10368,6 +10467,17 @@ body.mode-cover .topbar-subbar {
     if (view === 'studio') {
       // Exact 13585.jpg 3-column mannequin studio with 5 silhouette presets
       const isM = state.gender === 'male';
+      if (view === 'studio') {
+        const autoPid = v82AutoSelectMannequinFromSlots();
+        if (autoPid && typeof V60_PRESETS !== 'undefined' && V60_PRESETS[autoPid]) {
+          const prevPid = v58State.preset;
+          v58State.preset = autoPid;
+          // Auto-turn color tint ON when switching onto a monochrome mannequin from user-selected colors
+          if (!V60_PRESETS[autoPid].isHeatmapBase && (prevPid !== autoPid)) {
+            v58State.tintActive = true;
+          }
+        }
+      }
       const activePreset = V60_PRESETS[v58State.preset] || V60_PRESETS.belted;
       const useFitMap = (!isM && v58State.stageMode === 'fitmap');
       const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
@@ -12901,6 +13011,117 @@ function v58GoToStep6() {
   try {
     if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
   } catch (e) { console.warn('v76 post-init studio mount:', e); }
+
+  // === v81: MOIR SEOUL (모어서울) 프리미엄 코트 (cate_no=352) 실측 레퍼런스 & 1-tap 마네킹 적용 ===
+  const V81_MOIR_LOOKS = [
+    {
+      id: 'moir-rosalyn',
+      product: '로잘린 캐시미어100 코트 · 하프 코트',
+      cat: '숄 칼라 벨티드',
+      meta: '카멜베이지 · 블랙 · 차콜(하프) / 캐시미어100 또는 울90·캐시10 · 와이드 숄 칼라 · 벨트 여밈',
+      tip: '크림 터틀넥 + 에스프레소 슬랙스 + 로퍼/앵클부츠 + 가죽 숄더백',
+      preset: 'longcoatSlacks',
+      shoe: 'loafers',
+      accs: ['bag', 'scarf'],
+      outer:  { name: '로잘린 코트 (카멜베이지)', hex: '#B89778' },
+      top:    { name: '크림 아이보리 니트',       hex: '#F0EAE0' },
+      bottom: { name: '에스프레소 슬랙스',        hex: '#4A362B' }
+    },
+    {
+      id: 'moir-maeve',
+      product: '메이브 캐시미어 울 코트',
+      cat: '발마칸 오버핏',
+      meta: '브라운 · 블랙 · 차콜 / 울90·캐시미어10 더블 페이스 · 벌룬 돌먼 슬리브 · 히든 버튼 · 백 슬릿',
+      tip: '오트베이지 이너 + 차콜 슬랙스 + 앵클부츠 + 시계·선글라스',
+      preset: 'longcoatSlacks',
+      shoe: 'boots',
+      accs: ['bag', 'sunglasses'],
+      outer:  { name: '메이브 코트 (브라운)',     hex: '#5D4438' },
+      top:    { name: '오트베이지 니트',          hex: '#DED4C5' },
+      bottom: { name: '차콜 슬랙스',              hex: '#3A3C40' }
+    },
+    {
+      id: 'moir-john',
+      product: '존 캐시미어 울 코트',
+      cat: '더블 테일러드',
+      meta: '차콜 · 브라운(캐시100) · 블랙 / 울90·캐시미어10 · 피크드 라펠 더블 브레스티드 · 오리지널/숏(-7cm)',
+      tip: '라이트 그레이 터틀넥 + 블랙 슬랙스 + 블랙 로퍼/부츠 + 실버 시계',
+      preset: 'longcoatSlacks',
+      shoe: 'boots',
+      accs: ['sunglasses'],
+      outer:  { name: '존 더블 코트 (차콜)',      hex: '#3F4146' },
+      top:    { name: '라이트 그레이 터틀넥',     hex: '#C4C6CA' },
+      bottom: { name: '블랙 와이드 슬랙스',       hex: '#222428' }
+    },
+    {
+      id: 'moir-perrin',
+      product: '페린 알파카울 코트 · 엘리너 울 카멜 코트',
+      cat: '데일리 · 텍스처',
+      meta: '보카시 차콜 · 오트베이지(페린) / 에스프레소브라운 · 블랙(엘리너) · 마르소 후드 · 알마 케이프 라인업',
+      tip: '오트베이지 머플러 + 다크 데님 + 앵클부츠 + 미니멀 가죽 숄더백',
+      preset: 'longcoatSlacks',
+      shoe: 'boots',
+      accs: ['scarf', 'bag'],
+      outer:  { name: '엘리너 코트 (에스프레소)', hex: '#47332A' },
+      top:    { name: '오트베이지 니트',          hex: '#E4DACB' },
+      bottom: { name: '다크 데님 팬츠',           hex: '#3E5168' }
+    }
+  ];
+
+  function v81RenderMoirSection() {
+    const host = document.getElementById('v81-moir-host');
+    if (!host) return;
+    host.innerHTML = `
+      <div class="v81-moir-card">
+        <div class="v81-moir-head">
+          <div class="v81-moir-title">
+            <b>MOIR SEOUL · 프리미엄 코트 스타일 레퍼런스</b>
+            <span>m.moirseoul.com 프리미엄 코트(cate_no=352) 실측 실루엣·소재·컬러 분석 기반</span>
+          </div>
+          <span class="v81-moir-badge">실제 카테고리 기반 · 4종 코디 공식</span>
+        </div>
+        <div class="v81-moir-summary">
+          <span class="v81-moir-tag">실루엣: 발마칸 오버핏 · 더블 테일러드 · 숄 칼라 벨티드 · 하프 · 케이프 · 후드</span>
+          <span class="v81-moir-tag">소재: 캐시미어 100 · 울90/캐시10 · 울 카멜 · 알파카울 · 수리알파카</span>
+          <span class="v81-moir-tag">컬러: 블랙 · 에스프레소브라운 · 브라운 · 차콜/보카시 · 카멜베이지 · 오트베이지</span>
+        </div>
+        <div class="v81-moir-grid">
+          ${V81_MOIR_LOOKS.map(look => `
+            <article class="v81-moir-item">
+              <div class="v81-moir-item-top">
+                <b>${look.product}</b>
+                <span class="v81-moir-cat">${look.cat}</span>
+              </div>
+              <div class="v81-moir-meta">${look.meta}</div>
+              <div class="v81-moir-swatches">
+                <span class="v81-moir-sw"><i style="background:${look.outer.hex};"></i>${look.outer.name}</span>
+                <span class="v81-moir-sw"><i style="background:${look.top.hex};"></i>${look.top.name}</span>
+                <span class="v81-moir-sw"><i style="background:${look.bottom.hex};"></i>${look.bottom.name}</span>
+              </div>
+              <div class="v81-moir-meta" style="color:#3E3A34;"><b>추천 매칭:</b> ${look.tip}</div>
+              <button type="button" class="v81-moir-apply" data-v81-apply="${look.id}">이 배색으로 마네킹에 입히기 →</button>
+            </article>
+          `).join('')}
+        </div>
+      </div>`;
+
+    host.querySelectorAll('[data-v81-apply]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const look = V81_MOIR_LOOKS.find(x => x.id === btn.dataset.v81Apply);
+        if (!look) return;
+        if (typeof v58State !== 'undefined') {
+          if (look.shoe) v58State.shoe = look.shoe;
+          if (Array.isArray(look.accs)) v58State.accs = look.accs.slice();
+        }
+        if (typeof v74ApplyCustomColors === 'function') {
+          v74ApplyCustomColors(look.outer, look.top, look.bottom, look.preset, true, null);
+        } else if (typeof v58GoToStep6 === 'function') {
+          v58GoToStep6();
+        }
+      });
+    });
+  }
+  try { v81RenderMoirSection(); } catch (_) {}
 </script>
   <script src="./jarvis-sync.js" defer></script>
 </body>
