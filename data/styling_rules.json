@@ -1,0 +1,772 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-26T01:51:08Z",
+  "team": "fashion_styling_curator",
+  "teamLabel": "패션 스타일링 큐레이터",
+  "policy": "public_rss_and_verified_official_channels_only",
+  "totalCollected": 40,
+  "magazineFeedsOk": 9,
+  "magazineFeedsTotal": 15,
+  "stylingArticles": [
+    {
+      "title": "2027 눈여겨봐야 할 컬러, 아쿠아 스플래시",
+      "source": "W Korea",
+      "region": "kr",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.wkorea.com/2026/12/26/2027-%eb%88%88%ec%97%ac%ea%b2%a8%eb%b4%90%ec%95%bc-%ed%95%a0-%ec%bb%ac%eb%9f%ac-%ec%95%84%ec%bf%a0%ec%95%84-%ec%8a%a4%ed%94%8c%eb%9e%98%ec%8b%9c/",
+      "publishedAt": "Sat, 26 Dec 2026 01:00:00 +0000",
+      "categories": [
+        "color_pairing"
+      ]
+    },
+    {
+      "title": "새해 출근룩, 심플한데 옷 잘 입는 것처럼 보이고 싶다면?",
+      "source": "W Korea",
+      "region": "kr",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.wkorea.com/2026/12/25/%ec%83%88%ed%95%b4-%ec%b6%9c%ea%b7%bc%eb%a3%a9-%ec%8b%ac%ed%94%8c%ed%95%9c%eb%8d%b0-%ec%98%b7-%ec%9e%98-%ec%9e%85%eb%8a%94-%ea%b2%83%ec%b2%98%eb%9f%bc-%eb%b3%b4%ec%9d%b4%ea%b3%a0-%ec%8b%b6%eb%8b%a4/",
+      "publishedAt": "Fri, 25 Dec 2026 09:00:00 +0000",
+      "categories": [
+        "tpo_office",
+        "accessories"
+      ]
+    },
+    {
+      "title": "가성비 좋은 연말 파티 룩 아이템은 바로 ‘이거’요",
+      "source": "W Korea",
+      "region": "kr",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.wkorea.com/2026/12/25/%ea%b0%80%ec%84%b1%eb%b9%84-%ec%a2%8b%ec%9d%80-%ec%97%b0%eb%a7%90-%ed%8c%8c%ed%8b%b0-%eb%a3%a9-%ec%95%84%ec%9d%b4%ed%85%9c%ec%9d%80-%eb%b0%94%eb%a1%9c-%ec%9d%b4%ea%b1%b0%ec%9a%94/",
+      "publishedAt": "Fri, 25 Dec 2026 08:19:25 +0000",
+      "categories": [
+        "tpo_office",
+        "color_pairing",
+        "winter_outer"
+      ]
+    },
+    {
+      "title": "이번 겨울, 세련된 사람들이 고른 고귀한 컬러",
+      "source": "W Korea",
+      "region": "kr",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.wkorea.com/2026/12/25/%ec%9d%b4%eb%b2%88-%ea%b2%a8%ec%9a%b8-%ec%84%b8%eb%a0%a8%eb%90%9c-%ec%82%ac%eb%9e%8c%eb%93%a4%ec%9d%b4-%ea%b3%a0%eb%a5%b8-%ea%b3%a0%ea%b7%80%ed%95%9c-%ec%bb%ac%eb%9f%ac/",
+      "publishedAt": "Fri, 25 Dec 2026 06:00:00 +0000",
+      "categories": [
+        "color_pairing"
+      ]
+    },
+    {
+      "title": "연말 약속마다 꺼내 입기 좋은 리틀 블랙 드레스 8",
+      "source": "W Korea",
+      "region": "kr",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.wkorea.com/2026/12/25/%ec%97%b0%eb%a7%90-%ec%95%bd%ec%86%8d%eb%a7%88%eb%8b%a4-%ea%ba%bc%eb%82%b4-%ec%9e%85%ea%b8%b0-%ec%a2%8b%ec%9d%80-%eb%a6%ac%ed%8b%80-%eb%b8%94%eb%9e%99-%eb%93%9c%eb%a0%88%ec%8a%a4-8/",
+      "publishedAt": "Fri, 25 Dec 2026 05:30:00 +0000",
+      "categories": [
+        "tpo_office"
+      ]
+    },
+    {
+      "title": "지금 옷 잘 입는 여자들은 청바지 대신 뭘 입을까요?",
+      "source": "W Korea",
+      "region": "kr",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.wkorea.com/2026/12/25/%ec%a7%80%ea%b8%88-%ec%98%b7-%ec%9e%98-%ec%9e%85%eb%8a%94-%ec%97%ac%ec%9e%90%eb%93%a4%ec%9d%80-%ec%b2%ad%eb%b0%94%ec%a7%80-%eb%8c%80%ec%8b%a0-%eb%ad%98-%ec%9e%85%ec%9d%84%ea%b9%8c%ec%9a%94/",
+      "publishedAt": "Fri, 25 Dec 2026 03:00:00 +0000",
+      "categories": [
+        "winter_outer"
+      ]
+    },
+    {
+      "title": "나를 위한 올해 마지막 선물은 14K 반지로 정했습니다",
+      "source": "ELLE KOREA",
+      "region": "kr",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.elle.co.kr/article/1915552",
+      "publishedAt": "Sat, 26 Dec 2026 00:45:10 GMT",
+      "categories": [
+        "accessories"
+      ]
+    },
+    {
+      "title": "한파에도 코트를 포기할 수 없다면? 겨울 니트 스타일링 5",
+      "source": "Harper's Bazaar Korea",
+      "region": "kr",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.harpersbazaar.co.kr/article/1915553",
+      "publishedAt": "Fri, 25 Dec 2026 11:50:07 GMT",
+      "categories": [
+        "layering",
+        "winter_outer"
+      ]
+    },
+    {
+      "title": "[저스트 메이크업] 시즌2 컬러샤먼과 팔레트몬스터가 완성한 이효리 파격적 화보 공개",
+      "source": "Cosmopolitan Korea",
+      "region": "kr",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.cosmopolitan.co.kr/article/1915481",
+      "publishedAt": "Sat, 26 Dec 2026 01:00:00 GMT",
+      "categories": [
+        "color_pairing"
+      ]
+    },
+    {
+      "title": "갈색 코트, 이렇게 입어야 ‘으른 여자’ 분위기가 납니다",
+      "source": "Cosmopolitan Korea",
+      "region": "kr",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.cosmopolitan.co.kr/article/1915210",
+      "publishedAt": "Sat, 26 Dec 2026 00:00:07 GMT",
+      "categories": [
+        "color_pairing",
+        "winter_outer"
+      ]
+    },
+    {
+      "title": "한파 코디가 막막할 때 챙길 겨울 악세사리 5가지",
+      "source": "Cosmopolitan Korea",
+      "region": "kr",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.cosmopolitan.co.kr/article/1915204",
+      "publishedAt": "Sat, 26 Dec 2026 00:00:05 GMT",
+      "categories": [
+        "winter_outer",
+        "accessories"
+      ]
+    },
+    {
+      "title": "[저스트 메이크업] 시즌2 최종 우승자, 컬러샤먼이 그려낸 이효리 커버 공개",
+      "source": "Cosmopolitan Korea",
+      "region": "kr",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.cosmopolitan.co.kr/article/1915473",
+      "publishedAt": "Fri, 25 Dec 2026 13:00:00 GMT",
+      "categories": [
+        "color_pairing"
+      ]
+    },
+    {
+      "title": "Here’s Your First Look at ‘Bridgerton’ Season 5",
+      "source": "Vogue",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.vogue.com/article/first-look-bridgerton-season-5",
+      "publishedAt": "Fri, 25 Dec 2026 19:56:32 +0000",
+      "categories": [
+        "silhouette"
+      ]
+    },
+    {
+      "title": "Every Outfit Kate Middleton Has Worn on Christmas Day",
+      "source": "Vogue",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.vogue.com/slideshow/kate-middleton-christmas-day-looks",
+      "publishedAt": "Fri, 25 Dec 2026 11:13:43 +0000",
+      "categories": [
+        "color_pairing",
+        "winter_outer"
+      ]
+    },
+    {
+      "title": "How the Costumes of ‘Coward’ Transformed Military Supplies Into Dresses",
+      "source": "Vogue",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.vogue.com/article/how-coward-turned-the-materials-of-war-into-ingenious-costumes",
+      "publishedAt": "Fri, 25 Dec 2026 11:00:00 +0000",
+      "categories": [
+        "accessories"
+      ]
+    },
+    {
+      "title": "The Best Gucci Handbags (and Their Histories) to Shop Right Now, From the Jackie to the Borsetto",
+      "source": "Vogue",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.vogue.com/article/gucci-handbags",
+      "publishedAt": "Fri, 25 Dec 2026 11:00:00 +0000",
+      "categories": [
+        "accessories"
+      ]
+    },
+    {
+      "title": "From the Archives: Vogue’s Most Festive and Fashionable Holiday Covers",
+      "source": "Vogue",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.vogue.com/slideshow/from-the-archives-vogues-most-festive-holiday-covers",
+      "publishedAt": "Fri, 25 Dec 2026 11:00:00 +0000",
+      "categories": [
+        "tpo_office",
+        "winter_outer"
+      ]
+    },
+    {
+      "title": "The Story Behind Lily Collins’s Showstopping Final Look on ’Emily in Paris’",
+      "source": "Vogue",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.vogue.com/article/the-story-final-look-on-emily-in-paris",
+      "publishedAt": "Thu, 24 Dec 2026 18:15:45 +0000",
+      "categories": [
+        "silhouette"
+      ]
+    },
+    {
+      "title": "40 Nostalgic Photos of the Royal Family at Christmas",
+      "source": "Vogue",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.vogue.com/slideshow/nostalgic-photos-of-royals-at-christmas",
+      "publishedAt": "Thu, 24 Dec 2026 18:13:54 +0000",
+      "categories": [
+        "winter_outer",
+        "silhouette"
+      ]
+    },
+    {
+      "title": "Gourmand Nails Are Bringing a Delicious New Palette to Manicures",
+      "source": "Vogue",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.vogue.com/article/gourmand-manicures",
+      "publishedAt": "Thu, 24 Dec 2026 14:00:00 +0000",
+      "categories": [
+        "winter_outer",
+        "accessories"
+      ]
+    },
+    {
+      "title": "On the Podcast: Club Kid, Jane Austen Adaptations, Dudamania, and More Cultural Highlights of 2026",
+      "source": "Vogue",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.vogue.com/article/on-the-podcast-the-best-in-2026-culture-club-kid-jane-austen-adaptations-dudamania-and-more",
+      "publishedAt": "Thu, 24 Dec 2026 11:30:00 +0000",
+      "categories": [
+        "silhouette"
+      ]
+    },
+    {
+      "title": "Shop Our Favorite Celebrity Looks of the Week",
+      "source": "Vogue",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.vogue.com/article/best-celebrity-outfits",
+      "publishedAt": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "categories": [
+        "silhouette"
+      ]
+    },
+    {
+      "title": "All of Princess Diana’s Best Christmas Day Looks",
+      "source": "Vogue",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.vogue.com/slideshow/princess-diana-christmas-day-looks",
+      "publishedAt": "Thu, 24 Dec 2026 10:01:37 +0000",
+      "categories": [
+        "silhouette"
+      ]
+    },
+    {
+      "title": "Kendall Jenner Wore a Blue Velvet Schiaparelli Jacket to the Kardashian-Jenner Christmas Eve Party",
+      "source": "Elle",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.elle.com/culture/celebrities/a74687303/kendall-jenner-schiaparelli-jacket-kardashian-jenner-christmas-eve-party-2026-photos/",
+      "publishedAt": "Fri, 25 Dec 2026 17:10:49 +0000",
+      "categories": [
+        "tpo_office",
+        "winter_outer"
+      ]
+    },
+    {
+      "title": "Kylie Jenner’s ‘Snow’-Dusted Plunge Dress Wasn’t Her Only Christmas Eve Look",
+      "source": "Elle",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.elle.com/culture/celebrities/a74687336/kylie-jenner-dress-kardashian-jenner-christmas-eve-party-2026-photos/",
+      "publishedAt": "Fri, 25 Dec 2026 17:07:33 +0000",
+      "categories": [
+        "silhouette"
+      ]
+    },
+    {
+      "title": "Princess Charlotte Wore a Burgundy Coat and Bow to the 2026 Royal Family Christmas Service",
+      "source": "Elle",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.elle.com/culture/celebrities/a74655885/princess-charlotte-outfit-photos-royal-family-christmas-service-2026/",
+      "publishedAt": "Fri, 25 Dec 2026 16:22:33 +0000",
+      "categories": [
+        "color_pairing",
+        "winter_outer",
+        "accessories"
+      ]
+    },
+    {
+      "title": "These Snow Perfumes Smell Like Fresh Air, Cashmere, and the First Flurry of Winter",
+      "source": "Elle",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.elle.com/beauty/makeup-skin-care/a74773218/best-snow-perfumes/",
+      "publishedAt": "Fri, 25 Dec 2026 15:00:00 +0000",
+      "categories": [
+        "winter_outer"
+      ]
+    },
+    {
+      "title": "These Suede Pieces Will Instantly Upgrade Your Winter Wardrobe",
+      "source": "Elle",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.elle.com/fashion/shopping/a74761577/suede-fashion-trend-winter-2026-2027/",
+      "publishedAt": "Fri, 25 Dec 2026 14:00:00 +0000",
+      "categories": [
+        "winter_outer",
+        "accessories"
+      ]
+    },
+    {
+      "title": "We’re in the Midst of a Jewelry Beadwork Renaissance",
+      "source": "Elle",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.elle.com/fashion/jewelry/a74783627/beadwork-jewelry-trend-2026/",
+      "publishedAt": "Thu, 24 Dec 2026 16:00:00 +0000",
+      "categories": [
+        "silhouette",
+        "accessories"
+      ]
+    },
+    {
+      "title": "Glazed Neutral Nails Are the Subtle Manicure Upgrade That Goes With Everything",
+      "source": "Elle",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.elle.com/beauty/makeup-skin-care/a74771827/glazed-neutral-nails/",
+      "publishedAt": "Thu, 24 Dec 2026 15:00:00 +0000",
+      "categories": [
+        "silhouette"
+      ]
+    },
+    {
+      "title": "The 8 Biggest Accessory Trends Defining 2027",
+      "source": "Elle",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.elle.com/fashion/shopping/a74753323/2027-accessories-trends/",
+      "publishedAt": "Wed, 23 Dec 2026 15:00:00 +0000",
+      "categories": [
+        "accessories"
+      ]
+    },
+    {
+      "title": "The 13 Fashion Moments That Defined 2026",
+      "source": "Elle",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.elle.com/fashion/a74722648/best-fashion-moments-2026/",
+      "publishedAt": "Wed, 23 Dec 2026 14:00:00 +0000",
+      "categories": [
+        "silhouette"
+      ]
+    },
+    {
+      "title": "Reformation’s Winter Sale Is Now 50 Percent Off—Shop 15 Editor-Approved Picks",
+      "source": "Elle",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.elle.com/fashion/shopping/g74772532/reformation-winter-sale-december-2026/",
+      "publishedAt": "Wed, 23 Dec 2026 02:13:30 +0000",
+      "categories": [
+        "winter_outer",
+        "accessories"
+      ]
+    },
+    {
+      "title": "What Makes a Good New Year’s Eve Look?",
+      "source": "Harper's Bazaar",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.harpersbazaar.com/fashion/a74782605/nye-2026-outfit-ideas-runway/",
+      "publishedAt": "Thu, 24 Dec 2026 20:30:48 +0000",
+      "categories": [
+        "tpo_office",
+        "silhouette"
+      ]
+    },
+    {
+      "title": "How to Style Your Puffer Jacket This Winter",
+      "source": "Harper's Bazaar",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.harpersbazaar.com/fashion/trends/a74633287/how-to-style-puffer-jackets/",
+      "publishedAt": "Thu, 24 Dec 2026 13:00:00 +0000",
+      "categories": [
+        "winter_outer"
+      ]
+    },
+    {
+      "title": "The 15 Best Naked-Dressing Moments of 2026",
+      "source": "Harper's Bazaar",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.harpersbazaar.com/celebrity/red-carpet-dresses/a74772772/best-naked-dresses-2026/",
+      "publishedAt": "Wed, 23 Dec 2026 20:44:49 +0000",
+      "categories": [
+        "tpo_office"
+      ]
+    },
+    {
+      "title": "Victoria Beckham’s Wraparound “Gym Bun” Doubles As an Elegant Party-Season Look: How to Recreate It",
+      "source": "Harper's Bazaar",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.harpersbazaar.com/beauty/hair/a74784397/victoria-beckham-wraparound-bun/",
+      "publishedAt": "Wed, 23 Dec 2026 19:47:21 +0000",
+      "categories": [
+        "tpo_office",
+        "silhouette"
+      ]
+    },
+    {
+      "title": "The It Items That Defined Fashion in 2026",
+      "source": "Harper's Bazaar",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.harpersbazaar.com/fashion/trends/a74710340/fashion-it-items-2026/",
+      "publishedAt": "Wed, 23 Dec 2026 19:44:26 +0000",
+      "categories": [
+        "winter_outer",
+        "accessories"
+      ]
+    },
+    {
+      "title": "Emily Ratajkowski Documents Her Winter Weekend in an Italian Castle",
+      "source": "Harper's Bazaar",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.harpersbazaar.com/celebrity/latest/a74783670/emily-ratajkowski-italian-winter-vacation-susanna-chow-coat-chocolate-turtleneck-dress-photos/",
+      "publishedAt": "Wed, 23 Dec 2026 19:09:30 +0000",
+      "categories": [
+        "winter_outer"
+      ]
+    },
+    {
+      "title": "Duchess Meghan Can’t Stop Wearing This Toffee-Colored Drape Coat",
+      "source": "Harper's Bazaar",
+      "region": "global",
+      "sourceKind": "magazine_rss",
+      "url": "https://www.harpersbazaar.com/celebrity/latest/a74781723/meghan-markle-toffee-tove-coat-as-ever-video-shop-similar-styles/",
+      "publishedAt": "Wed, 23 Dec 2026 15:19:35 +0000",
+      "categories": [
+        "color_pairing",
+        "winter_outer",
+        "accessories"
+      ]
+    }
+  ],
+  "verifiedFormulas": [
+    {
+      "id": "base_neutral_accent_color",
+      "category": "color_pairing",
+      "title": "뉴트럴 베이스 + 포인트 컬러 1개 (70:20:10 법칙)",
+      "formula": "블랙·그레이·네이비·베이지 중 메인(70%) + 서브 뉴트럴(20%) + 포인트 컬러(10%, 머플러·백·니트)",
+      "bestFor": [
+        "winter_outer",
+        "tpo_office"
+      ],
+      "origin": "baseline_rule",
+      "sourceUrl": null
+    },
+    {
+      "id": "base_three_layer_winter",
+      "category": "layering",
+      "title": "한파 3단 레이어링 (이너 + 미들 + 아우터)",
+      "formula": "얇은 기능성/코튼 티·터틀넥 + 파인게이지 니트/카디건/조끼 + 구조적인 롱코트·재킷",
+      "bestFor": [
+        "winter_outer",
+        "layering"
+      ],
+      "origin": "baseline_rule",
+      "sourceUrl": null
+    },
+    {
+      "id": "base_volume_balance",
+      "category": "silhouette",
+      "title": "상·하의 볼륨 대비 밸런스",
+      "formula": "오버사이즈 아우터·니트에는 슬림/스트레이트 하의, 크롭 상의에는 와이드·A라인 하의로 비율 정돈",
+      "bestFor": [
+        "silhouette",
+        "tpo_office"
+      ],
+      "origin": "baseline_rule",
+      "sourceUrl": null
+    },
+    {
+      "id": "base_texture_mix",
+      "category": "layering",
+      "title": "동일 톤 소재 믹스 (톤온톤 입체감)",
+      "formula": "올블랙·브라운 톤온톤일수록 울 코트 + 캐시미어/니트 + 레더 백·스웨이드 슈즈로 질감 대비",
+      "bestFor": [
+        "color_pairing",
+        "accessories"
+      ],
+      "origin": "baseline_rule",
+      "sourceUrl": null
+    },
+    {
+      "id": "base_office_polish",
+      "category": "tpo_office",
+      "title": "심플 출근룩 완성 공식",
+      "formula": "테일러드 재킷/코트 + 단색 이너(셔츠·니트) + 정돈된 팬츠/미디 스커트 + 미니멀 벨트·토트백",
+      "bestFor": [
+        "tpo_office",
+        "accessories"
+      ],
+      "origin": "baseline_rule",
+      "sourceUrl": null
+    },
+    {
+      "id": "art_01",
+      "category": "color_pairing",
+      "title": "2027 눈여겨봐야 할 컬러, 아쿠아 스플래시",
+      "formula": "[W Korea] 기사 기반 참조 — color_pairing",
+      "bestFor": [
+        "color_pairing"
+      ],
+      "origin": "extracted_from_article",
+      "source": "W Korea",
+      "sourceUrl": "https://www.wkorea.com/2026/12/26/2027-%eb%88%88%ec%97%ac%ea%b2%a8%eb%b4%90%ec%95%bc-%ed%95%a0-%ec%bb%ac%eb%9f%ac-%ec%95%84%ec%bf%a0%ec%95%84-%ec%8a%a4%ed%94%8c%eb%9e%98%ec%8b%9c/"
+    },
+    {
+      "id": "art_02",
+      "category": "tpo_office",
+      "title": "새해 출근룩, 심플한데 옷 잘 입는 것처럼 보이고 싶다면?",
+      "formula": "[W Korea] 기사 기반 참조 — tpo_office, accessories",
+      "bestFor": [
+        "tpo_office",
+        "accessories"
+      ],
+      "origin": "extracted_from_article",
+      "source": "W Korea",
+      "sourceUrl": "https://www.wkorea.com/2026/12/25/%ec%83%88%ed%95%b4-%ec%b6%9c%ea%b7%bc%eb%a3%a9-%ec%8b%ac%ed%94%8c%ed%95%9c%eb%8d%b0-%ec%98%b7-%ec%9e%98-%ec%9e%85%eb%8a%94-%ea%b2%83%ec%b2%98%eb%9f%bc-%eb%b3%b4%ec%9d%b4%ea%b3%a0-%ec%8b%b6%eb%8b%a4/"
+    },
+    {
+      "id": "art_04",
+      "category": "color_pairing",
+      "title": "이번 겨울, 세련된 사람들이 고른 고귀한 컬러",
+      "formula": "[W Korea] 기사 기반 참조 — color_pairing",
+      "bestFor": [
+        "color_pairing"
+      ],
+      "origin": "extracted_from_article",
+      "source": "W Korea",
+      "sourceUrl": "https://www.wkorea.com/2026/12/25/%ec%9d%b4%eb%b2%88-%ea%b2%a8%ec%9a%b8-%ec%84%b8%eb%a0%a8%eb%90%9c-%ec%82%ac%eb%9e%8c%eb%93%a4%ec%9d%b4-%ea%b3%a0%eb%a5%b8-%ea%b3%a0%ea%b7%80%ed%95%9c-%ec%bb%ac%eb%9f%ac/"
+    },
+    {
+      "id": "art_08",
+      "category": "layering",
+      "title": "한파에도 코트를 포기할 수 없다면? 겨울 니트 스타일링 5",
+      "formula": "[Harper's Bazaar Korea] 기사 기반 참조 — layering, winter_outer",
+      "bestFor": [
+        "layering",
+        "winter_outer"
+      ],
+      "origin": "extracted_from_article",
+      "source": "Harper's Bazaar Korea",
+      "sourceUrl": "https://www.harpersbazaar.co.kr/article/1915553"
+    },
+    {
+      "id": "art_09",
+      "category": "color_pairing",
+      "title": "[저스트 메이크업] 시즌2 컬러샤먼과 팔레트몬스터가 완성한 이효리 파격적 화보 공개",
+      "formula": "[Cosmopolitan Korea] 기사 기반 참조 — color_pairing",
+      "bestFor": [
+        "color_pairing"
+      ],
+      "origin": "extracted_from_article",
+      "source": "Cosmopolitan Korea",
+      "sourceUrl": "https://www.cosmopolitan.co.kr/article/1915481"
+    },
+    {
+      "id": "art_10",
+      "category": "color_pairing",
+      "title": "갈색 코트, 이렇게 입어야 ‘으른 여자’ 분위기가 납니다",
+      "formula": "[Cosmopolitan Korea] 기사 기반 참조 — color_pairing, winter_outer",
+      "bestFor": [
+        "color_pairing",
+        "winter_outer"
+      ],
+      "origin": "extracted_from_article",
+      "source": "Cosmopolitan Korea",
+      "sourceUrl": "https://www.cosmopolitan.co.kr/article/1915210"
+    },
+    {
+      "id": "art_11",
+      "category": "winter_outer",
+      "title": "한파 코디가 막막할 때 챙길 겨울 악세사리 5가지",
+      "formula": "[Cosmopolitan Korea] 기사 기반 참조 — winter_outer, accessories",
+      "bestFor": [
+        "winter_outer",
+        "accessories"
+      ],
+      "origin": "extracted_from_article",
+      "source": "Cosmopolitan Korea",
+      "sourceUrl": "https://www.cosmopolitan.co.kr/article/1915204"
+    },
+    {
+      "id": "art_12",
+      "category": "color_pairing",
+      "title": "[저스트 메이크업] 시즌2 최종 우승자, 컬러샤먼이 그려낸 이효리 커버 공개",
+      "formula": "[Cosmopolitan Korea] 기사 기반 참조 — color_pairing",
+      "bestFor": [
+        "color_pairing"
+      ],
+      "origin": "extracted_from_article",
+      "source": "Cosmopolitan Korea",
+      "sourceUrl": "https://www.cosmopolitan.co.kr/article/1915473"
+    }
+  ],
+  "magazineFeedStatus": [
+    {
+      "region": "kr",
+      "name": "Vogue Korea",
+      "url": "https://www.vogue.co.kr/feed/",
+      "status": 200,
+      "ok": false,
+      "itemCount": 0,
+      "error": "xml:unbound prefix: line 130, column 121"
+    },
+    {
+      "region": "kr",
+      "name": "W Korea",
+      "url": "https://www.wkorea.com/feed/",
+      "status": 200,
+      "ok": true,
+      "itemCount": 10,
+      "error": null
+    },
+    {
+      "region": "kr",
+      "name": "Marie Claire Korea",
+      "url": "https://www.marieclairekorea.com/feed/",
+      "status": null,
+      "ok": false,
+      "itemCount": 0,
+      "error": "IncompleteRead(196554 bytes read)"
+    },
+    {
+      "region": "kr",
+      "name": "GQ Korea",
+      "url": "https://www.gqkorea.co.kr/feed/",
+      "status": null,
+      "ok": false,
+      "itemCount": 0,
+      "error": "IncompleteRead(196221 bytes read)"
+    },
+    {
+      "region": "kr",
+      "name": "Allure Korea",
+      "url": "https://www.allurekorea.com/feed/",
+      "status": null,
+      "ok": false,
+      "itemCount": 0,
+      "error": "IncompleteRead(114308 bytes read)"
+    },
+    {
+      "region": "kr",
+      "name": "ELLE KOREA",
+      "url": "https://www.elle.co.kr/rss",
+      "status": 200,
+      "ok": true,
+      "itemCount": 8,
+      "error": null
+    },
+    {
+      "region": "kr",
+      "name": "Harper's Bazaar Korea",
+      "url": "https://www.harpersbazaar.co.kr/rss",
+      "status": 200,
+      "ok": true,
+      "itemCount": 9,
+      "error": null
+    },
+    {
+      "region": "kr",
+      "name": "Cosmopolitan Korea",
+      "url": "https://www.cosmopolitan.co.kr/rss",
+      "status": 200,
+      "ok": true,
+      "itemCount": 9,
+      "error": null
+    },
+    {
+      "region": "kr",
+      "name": "Esquire Korea",
+      "url": "https://www.esquirekorea.co.kr/rss",
+      "status": 200,
+      "ok": true,
+      "itemCount": 5,
+      "error": null
+    },
+    {
+      "region": "global",
+      "name": "Vogue",
+      "url": "https://www.vogue.com/feed/rss",
+      "status": 200,
+      "ok": true,
+      "itemCount": 30,
+      "error": null
+    },
+    {
+      "region": "global",
+      "name": "Elle",
+      "url": "https://www.elle.com/rss/all.xml",
+      "status": 200,
+      "ok": true,
+      "itemCount": 50,
+      "error": null
+    },
+    {
+      "region": "global",
+      "name": "Harper's Bazaar",
+      "url": "https://www.harpersbazaar.com/rss/all.xml",
+      "status": 200,
+      "ok": true,
+      "itemCount": 50,
+      "error": null
+    },
+    {
+      "region": "global",
+      "name": "Who What Wear",
+      "url": "https://www.whowhatwear.com/rss",
+      "status": 200,
+      "ok": false,
+      "itemCount": 0,
+      "error": "xml:unclosed CDATA section: line 892, column 10367"
+    },
+    {
+      "region": "global",
+      "name": "Byrdie",
+      "url": "https://www.byrdie.com/rss",
+      "status": 402,
+      "ok": false,
+      "itemCount": 0,
+      "error": "HTTP 402"
+    },
+    {
+      "region": "global",
+      "name": "Allure",
+      "url": "https://www.allure.com/feed/rss",
+      "status": 200,
+      "ok": true,
+      "itemCount": 30,
+      "error": null
+    }
+  ]
+}

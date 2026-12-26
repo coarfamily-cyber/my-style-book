@@ -1,4 +1,4 @@
-const CACHE_NAME = 'my-style-book-v54';
+const CACHE_NAME = 'my-style-book-v56';
 const APP_SHELL = [
   './',
   './index.html',
@@ -68,7 +68,7 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
-  if (req.url.includes('hair_trends.json') || req.url.includes('style_trends.json')) {
+  if (req.url.includes('hair_trends.json') || req.url.includes('style_trends.json') || req.url.includes('styling_rules.json')) {
     event.respondWith(fetch(req).then((res) => { if (res && res.ok) { const clone = res.clone(); caches.open(CACHE_NAME).then((c) => c.put(req, clone)); } return res; }).catch(() => caches.match(req).then((m) => m || new Response('{"items":[]}', { headers: { 'Content-Type': 'application/json' } }))));
     return;
   }

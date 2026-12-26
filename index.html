@@ -4125,23 +4125,6 @@ body.mode-cover .topbar-subbar {
   }
 
 
-/* Full mannequin fit preview (step 6; step 9 uses v52 fit map) */
-.fit-full-card{margin-top:16px;background:#fff;border:1px solid var(--border,#e5e0d5);border-radius:20px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
-.fit-full-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
-.fit-full-title{font-size:18px;font-weight:800}.fit-full-sub{font-size:12.5px;color:#777;margin-top:3px}
-.fit-full-grid{display:grid;grid-template-columns:minmax(260px,460px) 1fr;gap:18px;align-items:start}
-.fit-full-stage{position:relative;border-radius:18px;overflow:hidden;background:#e9dfd0}
-.fit-full-stage img{display:block;width:100%;height:auto;object-fit:contain}
-.fit-full-pin{position:absolute;width:27px;height:27px;border-radius:50%;background:#222;color:#fff;border:2px solid #fff;display:grid;place-items:center;font-size:12px;font-weight:800;transform:translate(-50%,-50%);box-shadow:0 3px 10px rgba(0,0,0,.35)}
-.fit-full-sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:10px 0 14px}
-.fit-full-sizes button{border:1px solid #ddd;background:#fff;border-radius:10px;padding:11px;cursor:pointer;font-weight:800}
-.fit-full-sizes button.on{background:#222;color:#fff;border-color:#222}
-.fit-full-row{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #eee}
-.fit-full-num{width:23px;height:23px;border-radius:50%;background:#222;color:#fff;display:grid;place-items:center;font-size:12px;font-weight:800;flex:none}
-.fit-full-row b{font-size:14px}.fit-full-row span{display:block;color:#777;font-size:12.5px;margin-top:2px}
-.fit-full-tag{margin-left:auto;font-weight:800;font-size:13px;white-space:nowrap}
-@media(max-width:760px){.fit-full-grid{grid-template-columns:1fr}.fit-full-card{padding:12px}}
-
   /* v53 Interactive Left Outfit Picker + Photo Overlay */
   .v53-slot-btn{width:100%;text-align:left;border:1px solid #e2dcd2;background:#fff;border-radius:13px;padding:9px 10px;margin:8px 0;display:flex;align-items:center;gap:10px;cursor:pointer;transition:all .15s ease}
   .v53-slot-btn:hover{border-color:#9e9689;background:#faf8f4}
@@ -4215,6 +4198,79 @@ body.mode-cover .topbar-subbar {
   .v54-dtag.on{background:#1b1a17;color:#fff;border-color:#1b1a17}
   .v54-dtag-inline{display:inline-block;font-size:10px;font-weight:700;color:#4a443c;background:#eee8de;border-radius:999px;padding:1px 6px;margin-top:2px}
   .v54-honest-note{margin:10px 0 0;padding-top:9px;border-top:1px dashed #ddd5c8;font-size:11px;line-height:1.45;color:#736c62}
+
+
+  /* v55 Editorial Flatlay Styling Recommender (Mannequin-free default) */
+  .v55-wrap{display:flex;flex-direction:column;gap:14px}
+  .v55-head{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;flex-wrap:wrap}
+  .v55-title{font-size:22px;font-weight:800;letter-spacing:-0.02em;color:#1b1a17;margin:0}
+  .v55-sub{font-size:12.5px;color:#6f6960;margin:2px 0 0}
+  .v55-head-actions{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+  .v55-btn-dark{border:0;background:#1b1a17;color:#fff;border-radius:999px;padding:8px 14px;font-size:12px;font-weight:700;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.14)}
+  .v55-btn-dark:hover{background:#2d2a25}
+  .v55-btn-light{border:1px solid #d6cec1;background:#fff;color:#1b1a17;border-radius:999px;padding:7px 13px;font-size:12px;font-weight:700;cursor:pointer}
+  .v55-btn-light:hover{background:#f5f1ea;border-color:#1b1a17}
+  .v55-top3{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+  .v55-rec-tab{border:1px solid #e3dbd0;background:#fff;border-radius:14px;padding:10px 11px;text-align:left;cursor:pointer;transition:all .15s ease;display:flex;flex-direction:column;gap:5px}
+  .v55-rec-tab:hover{border-color:#9e9587}
+  .v55-rec-tab.on{border-color:#1b1a17;background:#faf8f3;box-shadow:0 0 0 1px #1b1a17 inset,0 6px 18px rgba(0,0,0,.06)}
+  .v55-rec-top{display:flex;justify-content:space-between;align-items:center;gap:4px}
+  .v55-rec-top b{font-size:12.5px;color:#1b1a17;font-weight:800}
+  .v55-score-pill{font-size:10.5px;font-weight:800;background:#1b1a17;color:#fff;border-radius:999px;padding:2px 7px}
+  .v55-rec-tab:not(.on) .v55-score-pill{background:#ede8df;color:#4a443c}
+  .v55-dot-row{display:flex;align-items:center;gap:4px}
+  .v55-dot{width:13px;height:13px;border-radius:50%;border:1px solid rgba(0,0,0,.14)}
+  .v55-rec-lbl{font-size:11px;color:#6c655b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .v55-board{background:#F8F6F1;border:1px solid #e4ddd0;border-radius:22px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.05)}
+  .v55-board-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#7c756b;font-weight:700}
+  .v55-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+  .v55-slot{background:#fff;border:1px solid #e6dfd4;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .14s ease,border-color .14s ease}
+  .v55-slot:hover{border-color:#9e9587;transform:translateY(-1px)}
+  .v55-media{aspect-ratio:4/5;background:#f3efe7;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .v55-media img{width:100%;height:100%;object-fit:cover;display:block}
+  .v55-swatch-fill{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:12px;text-align:center}
+  .v55-swatch-chip{font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.86);color:#1b1a17;letter-spacing:.03em;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+  .v55-add-overlay{position:absolute;right:8px;bottom:8px;border:1px solid rgba(0,0,0,.12);background:rgba(255,255,255,.92);color:#1b1a17;font-size:10.5px;font-weight:700;border-radius:999px;padding:4px 9px;cursor:pointer;backdrop-filter:blur(4px)}
+  .v55-add-overlay:hover{background:#1b1a17;color:#fff}
+  .v55-slot-info{padding:9px 10px 10px;display:flex;flex-direction:column;gap:2px}
+  .v55-slot-role{font-size:10px;font-weight:800;color:#8a8275;letter-spacing:.04em;text-transform:uppercase}
+  .v55-slot-name{font-size:12.5px;font-weight:800;color:#1b1a17;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .v55-slot-sub{font-size:11px;color:#6f6960;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .v55-score-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+  .v55-sc-box{background:#fff;border:1px solid #e6dfd4;border-radius:11px;padding:8px 9px;text-align:center}
+  .v55-sc-box span{display:block;font-size:10.5px;color:#746d63;font-weight:700}
+  .v55-sc-box b{display:block;font-size:14px;color:#1b1a17;margin-top:2px;font-weight:800}
+  .v55-ref-card{background:#fff;border:1px solid #e4ddd0;border-radius:16px;padding:13px 15px;display:flex;flex-direction:column;gap:6px}
+  .v55-ref-h{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:800;color:#1b1a17}
+  .v55-ref-badge{font-size:10px;font-weight:700;background:#f0ece3;color:#524b41;border-radius:999px;padding:2px 8px}
+  .v55-ref-list{margin:0;padding-left:16px;font-size:12.5px;color:#3a352e;line-height:1.55}
+  .v55-calc-details{background:#fff;border:1px solid #e4ddd0;border-radius:16px;padding:12px 15px}
+  .v55-calc-details>summary{cursor:pointer;font-size:13.5px;font-weight:800;color:#1b1a17;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  .v55-calc-details>summary::-webkit-details-marker{display:none}
+  .v55-calc-body{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:760px){
+    .v55-grid{grid-template-columns:repeat(2,1fr)}
+    .v55-score-grid{grid-template-columns:repeat(2,1fr)}
+    .v55-calc-body{grid-template-columns:1fr}
+    .v55-top3{grid-template-columns:1fr}
+  }
+
+
+  /* v56 Exact 13585.jpg 3-column Studio + Flatlay Toggle */
+  .v56-stage-box{position:relative;background:#ebe6dc;border:1px solid #dfd7c9;border-radius:20px;padding:12px;box-shadow:0 12px 34px rgba(0,0,0,.09);overflow:hidden}
+  .v56-stage-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+  .v56-stage-cap{font-size:11.5px;color:#5c564c;font-weight:700}
+  .v56-fit-pill{border:1px solid rgba(0,0,0,.14);background:rgba(255,255,255,.92);color:#1b1a17;border-radius:999px;padding:5px 11px;font-size:11.5px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:all .14s ease}
+  .v56-fit-pill.on{background:#1b1a17;color:#fff;border-color:#1b1a17}
+  .v56-gauge-wrap{margin:10px 0 8px}
+  .v56-gauge-bar{position:relative;height:7px;border-radius:999px;background:linear-gradient(90deg,#E06C5A 0%,#3D9A7E 38%,#3D9A7E 64%,#5E8FC9 100%)}
+  .v56-gauge-dot{position:absolute;top:50%;width:13px;height:13px;border-radius:50%;background:#1b1a17;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.28);transform:translate(-50%,-50%);transition:left .2s ease}
+  .v56-gauge-lbls{display:grid;grid-template-columns:repeat(4,1fr);margin-top:5px;font-size:11px;color:#787166;text-align:center;font-weight:700}
+  .v56-gauge-lbls .cur{color:#1b1a17;font-weight:800}
+  @media(max-width:900px){
+    .v56-stage-box{order:-1}
+  }
+
 </style>
 </head>
 <body>
@@ -4235,7 +4291,7 @@ body.mode-cover .topbar-subbar {
       <button type="button" class="mode-tab" data-mode="cover" id="tab-mode-cover">커버</button>
       <button type="button" class="mode-tab" data-mode="home" id="tab-mode-home">플레이북 홈</button>
       <button type="button" class="mode-tab" data-mode="wizard" id="tab-mode-wizard">기초 등록 (1~9)</button>
-      <button type="button" class="mode-tab" id="tab-mode-preview">스타일 미리보기</button>
+      <button type="button" class="mode-tab" id="tab-mode-preview">오늘 스타일링</button>
     </div>
     <button type="button" class="quick-link" id="btn-skip-today" style="display:none;">오늘 코디 (6단계) →</button>
   </div>
@@ -4550,7 +4606,6 @@ body.mode-cover .topbar-subbar {
         <button type="button" class="btn btn-sm cs-jump-btn" id="btn-s6-open-cs">색상·스타일 미리보기 (9단계) →</button>
       </div>
     </div>
-    <div class="fit-full-host" data-fit-host="6"></div>
   </section>
 
   <!-- STEP 7: 화장 스타일 추천 -->
@@ -8013,133 +8068,579 @@ body.mode-cover .topbar-subbar {
     }
   }
 
+  // v55 External styling rules feed (from jarvis-luna, optional & offline-safe)
+  let v55StylingRules = null;
+  let v55RulesLoaded = false;
+  function v55FetchStylingRules() {
+    if (v55RulesLoaded) return;
+    v55RulesLoaded = true;
+    try {
+      fetch('./data/styling_rules.json', { cache: 'no-store' })
+        .then(r => r.ok ? r.json() : null)
+        .then(json => {
+          if (json && typeof json === 'object') {
+            v55StylingRules = json;
+            if (document.getElementById('cs-studio-host')) renderColorStyleStudio();
+          }
+        })
+        .catch(() => {});
+    } catch (_) {}
+  }
+
+  const V55_SLOT_DEFS = [
+    { key: 'outer',   role: '아우터',     fallbackName: '벨트 재킷',     fallbackHex: '#8B8568' },
+    { key: 'top',     role: '상의',       fallbackName: '터틀넥',       fallbackHex: '#2E3A4E' },
+    { key: 'bottom',  role: '하의',       fallbackName: '펜슬 스커트',   fallbackHex: '#8B543A' },
+    { key: 'bag',     role: '가방',       fallbackName: '미니 토트백',   fallbackHex: '#4A3B34' },
+    { key: 'shoes',   role: '신발',       fallbackName: '로퍼',         fallbackHex: '#1C1C1E' },
+    { key: 'jewelry', role: '시계·쥬얼리', fallbackName: '실버 워치',     fallbackHex: '#BFC2C7' }
+  ];
+
+  const v55State = {
+    recIdx: 0,
+    shuffleSeed: 0,
+    extraSlots: {
+      bag:     { name: '미니 토트백', hex: '#4A3B34', photoKey: null },
+      shoes:   { name: '로퍼',       hex: '#1C1C1E', photoKey: null },
+      jewelry: { name: '실버 워치',   hex: '#BFC2C7', photoKey: null }
+    }
+  };
+
+  function v55EnsureExtras() {
+    if (state.v55Extras) {
+      ['bag', 'shoes', 'jewelry'].forEach(k => {
+        if (state.v55Extras[k]) v55State.extraSlots[k] = { ...v55State.extraSlots[k], ...state.v55Extras[k] };
+      });
+    }
+  }
+
+  function v55HexRgb(hex) {
+    const h = (hex || '#888888').replace('#', '');
+    if (h.length < 6) return [136, 136, 136];
+    return [parseInt(h.slice(0,2),16)||0, parseInt(h.slice(2,4),16)||0, parseInt(h.slice(4,6),16)||0];
+  }
+
+  function v55IsWarmHex(hex) {
+    const [r, g, b] = v55HexRgb(hex);
+    return (r - b) > 18;
+  }
+
+  function v55ScoreCombo(cOut, cTop, cBot, dOut, dTop, dBot) {
+    // 1. Color harmony (0..30)
+    const lums = [v54HexLum(cOut), v54HexLum(cTop), v54HexLum(cBot)];
+    const spread = Math.max(...lums) - Math.min(...lums);
+    const colorScore = (spread >= 40 && spread <= 155) ? 28 : (spread < 40 ? 25 : 23);
+
+    // 2. Silhouette / proportion balance (0..28)
+    let ratioScore = 22;
+    if (dOut === '크롭·레더 재킷' && dBot === '와이드 슬랙스') ratioScore = 28;
+    else if (dOut === '롱코트·트렌치' && (dTop === '터틀넥' || dBot === '펜슬·미디 스커트' || dBot === '스트레이트 팬츠')) ratioScore = 27;
+    else if (dOut === '오버핏·하프코트' && (dBot === '스트레이트 팬츠' || dBot === '데님·청바지')) ratioScore = 26;
+    else if (dOut === '정핏 블레이저' && dTop === '셔츠·블라우스') ratioScore = 26;
+    else if (dOut === '니트 베스트' && dTop === '셔츠·블라우스') ratioScore = 26;
+
+    // 3. Personal undertone match (0..24)
+    const utRaw = String(state.undertone || state.tone || 'neutral').toLowerCase();
+    const isCool = utRaw.includes('cool') || utRaw.includes('쿨');
+    const isWarm = utRaw.includes('warm') || utRaw.includes('웜');
+    let warmCnt = [cOut, cTop, cBot].filter(v55IsWarmHex).length;
+    let toneScore = 20;
+    if (isCool) toneScore = warmCnt <= 1 ? 23 : 17;
+    else if (isWarm) toneScore = warmCnt >= 2 ? 23 : 18;
+    else toneScore = (warmCnt >= 1 && warmCnt <= 2) ? 23 : 20;
+
+    // 4. Weather / TPO (0..18)
+    const wText = (state.todayWeather && state.todayWeather.summary) ? state.todayWeather.summary : '';
+    let tpoScore = 15;
+    if (wText.includes('비') || wText.includes('눈')) tpoScore = (dBot !== '와이드 슬랙스') ? 17 : 13;
+    else if (wText.includes('추') || wText.includes('쌀쌀')) tpoScore = (dOut !== '니트 베스트') ? 17 : 13;
+    else tpoScore = 16;
+
+    const total = Math.min(99, colorScore + ratioScore + toneScore + tpoScore);
+    return { total, colorScore, ratioScore, toneScore, tpoScore, spread };
+  }
+
+  function v55BuildTop3() {
+    v53EnsureInit();
+    v55EnsureExtras();
+    const saved = v53GetSavedItems();
+    const bySlot = {
+      outer: saved.filter(i => i.slot === 'outer'),
+      top: saved.filter(i => i.slot === 'top'),
+      bottom: saved.filter(i => i.slot === 'bottom')
+    };
+
+    const poolOuter = [
+      { ...v53State.slots.outer, source: 'current' },
+      ...bySlot.outer.map(i => ({ name: i.name, hex: i.hex, photoKey: i.photoKey, design: v53State.slots.outer.design || V54_DESIGNS.outer[0] })),
+      ...V53_PRESETS.outer.map((p, idx) => ({ name: p.name, hex: p.hex, photoKey: null, design: V54_DESIGNS.outer[idx % V54_DESIGNS.outer.length] }))
+    ];
+    const poolTop = [
+      { ...v53State.slots.top, source: 'current' },
+      ...bySlot.top.map(i => ({ name: i.name, hex: i.hex, photoKey: i.photoKey, design: v53State.slots.top.design || V54_DESIGNS.top[0] })),
+      ...V53_PRESETS.top.map((p, idx) => ({ name: p.name, hex: p.hex, photoKey: null, design: V54_DESIGNS.top[idx % V54_DESIGNS.top.length] }))
+    ];
+    const poolBot = [
+      { ...v53State.slots.bottom, source: 'current' },
+      ...bySlot.bottom.map(i => ({ name: i.name, hex: i.hex, photoKey: i.photoKey, design: v53State.slots.bottom.design || V54_DESIGNS.bottom[0] })),
+      ...V53_PRESETS.bottom.map((p, idx) => ({ name: p.name, hex: p.hex, photoKey: null, design: V54_DESIGNS.bottom[idx % V54_DESIGNS.bottom.length] }))
+    ];
+
+    const combos = [];
+    const seen = new Set();
+    const oCap = Math.min(poolOuter.length, 6);
+    const tCap = Math.min(poolTop.length, 6);
+    const bCap = Math.min(poolBot.length, 6);
+    for (let oi = 0; oi < oCap; oi++) {
+      for (let ti = 0; ti < tCap; ti++) {
+        for (let bi = 0; bi < bCap; bi++) {
+          const o = poolOuter[oi], t = poolTop[ti], b = poolBot[bi];
+          const sig = `${o.hex}|${t.hex}|${b.hex}`;
+          if (seen.has(sig)) continue;
+          seen.add(sig);
+          const sc = v55ScoreCombo(o.hex, t.hex, b.hex, o.design, t.design, b.design);
+          const photoBonus = (o.photoKey ? 1 : 0) + (t.photoKey ? 1 : 0) + (b.photoKey ? 1 : 0);
+          combos.push({ outer: o, top: t, bottom: b, score: sc, rankKey: sc.total + photoBonus * 0.4 });
+        }
+      }
+    }
+    combos.sort((a, b) => b.rankKey - a.rankKey);
+    const offset = (v55State.shuffleSeed * 3) % Math.max(1, Math.min(combos.length, 18));
+    const picks = [];
+    for (let i = 0; i < 3; i++) {
+      picks.push(combos[(offset + i) % combos.length]);
+    }
+    return picks;
+  }
+
+  function v55ExportLookbookPng(combo, recSize, advicePlain) {
+    const W = 900, H = 1200;
+    const cv = document.createElement('canvas');
+    cv.width = W; cv.height = H;
+    const ctx = cv.getContext('2d');
+
+    // Cream editorial background
+    ctx.fillStyle = '#F8F6F1';
+    ctx.fillRect(0, 0, W, H);
+
+    // Header
+    ctx.fillStyle = '#1B1A17';
+    ctx.font = 'bold 34px Georgia, serif';
+    ctx.fillText('My style book.', 52, 74);
+    ctx.font = 'bold 16px system-ui, sans-serif';
+    ctx.fillStyle = '#736C62';
+    ctx.fillText(`EDITORIAL FLATLAY · 추천 ${v55State.recIdx + 1} (${combo.score.total}점) · 추천 사이즈 ${recSize}`, 52, 106);
+
+    const drawSlot = (slotKey, x, y, w, h, data, role) => {
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(x, y, w, h);
+      ctx.strokeStyle = '#E4DDD0';
+      ctx.lineWidth = 2;
+      ctx.strokeRect(x, y, w, h);
+
+      const url = data.photoKey ? v53ImgCache[data.photoKey] : null;
+      const imgH = h - 72;
+      ctx.fillStyle = data.hex || '#EAE6DE';
+      ctx.fillRect(x + 12, y + 12, w - 24, imgH);
+      if (url) {
+        const im = new Image();
+        im.src = url;
+        if (im.complete && im.naturalWidth > 0) {
+          const r = Math.max((w - 24) / im.naturalWidth, imgH / im.naturalHeight);
+          const dw = im.naturalWidth * r, dh = im.naturalHeight * r;
+          ctx.save();
+          ctx.beginPath();
+          ctx.rect(x + 12, y + 12, w - 24, imgH);
+          ctx.clip();
+          ctx.drawImage(im, x + 12 + (w - 24 - dw) / 2, y + 12 + (imgH - dh) / 2, dw, dh);
+          ctx.restore();
+        }
+      }
+      ctx.fillStyle = '#8A8275';
+      ctx.font = 'bold 13px system-ui, sans-serif';
+      ctx.fillText(role, x + 14, y + imgH + 34);
+      ctx.fillStyle = '#1B1A17';
+      ctx.font = 'bold 17px system-ui, sans-serif';
+      ctx.fillText((data.name || '').slice(0, 14), x + 14, y + imgH + 56);
+    };
+
+    const items = [
+      ['outer',   'OUTER · 아우터',   combo.outer],
+      ['top',     'TOP · 상의',       combo.top],
+      ['bottom',  'BOTTOM · 하의',    combo.bottom],
+      ['bag',     'BAG · 가방',       v55State.extraSlots.bag],
+      ['shoes',   'SHOES · 신발',     v55State.extraSlots.shoes],
+      ['jewelry', 'JEWELRY · 쥬얼리', v55State.extraSlots.jewelry]
+    ];
+    const gx = 52, gy = 136, cw = 252, ch = 310, gap = 20;
+    items.forEach(([k, r, d], i) => {
+      const col = i % 3, row = Math.floor(i / 3);
+      drawSlot(k, gx + col * (cw + gap), gy + row * (ch + gap), cw, ch, d, r);
+    });
+
+    // 3colors combination pill strip
+    const cList = [combo.outer.hex, combo.top.hex, combo.bottom.hex];
+    const py = 795;
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(52, py, 796, 134);
+    ctx.strokeStyle = '#E4DDD0';
+    ctx.strokeRect(52, py, 796, 134);
+    ctx.fillStyle = '#1B1A17';
+    ctx.font = 'bold 20px Georgia, serif';
+    ctx.fillText('3colors combination', 74, py + 38);
+    cList.forEach((hx, i) => {
+      const bx = 74 + i * 258;
+      ctx.fillStyle = hx;
+      ctx.beginPath();
+      if (ctx.roundRect) ctx.roundRect(bx, py + 54, 236, 58, 29);
+      else ctx.rect(bx, py + 54, 236, 58);
+      ctx.fill();
+      const lum = v54HexLum(hx);
+      ctx.fillStyle = lum > 155 ? '#1B1A17' : '#FFFFFF';
+      ctx.font = 'bold 16px system-ui, sans-serif';
+      ctx.fillText(`${hx.toUpperCase()}  ${typeof colorName === 'function' ? colorName(hx) : ''}`, bx + 20, py + 89);
+    });
+
+    // Styling advice card
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(52, 956, 796, 170);
+    ctx.strokeStyle = '#E4DDD0';
+    ctx.strokeRect(52, 956, 796, 170);
+    ctx.fillStyle = '#1B1A17';
+    ctx.font = 'bold 18px system-ui, sans-serif';
+    ctx.fillText('오늘의 스타일링 코멘트', 74, 992);
+    ctx.fillStyle = '#3A352E';
+    ctx.font = '15px system-ui, sans-serif';
+    const maxW = 750;
+    const words = advicePlain.split(/\s+/);
+    let line = '', ly = 1024;
+    words.forEach(w => {
+      const test = line + w + ' ';
+      if (ctx.measureText(test).width > maxW && line) {
+        ctx.fillText(line.trim(), 74, ly);
+        line = w + ' ';
+        ly += 24;
+      } else line = test;
+    });
+    if (line.trim() && ly < 1110) ctx.fillText(line.trim(), 74, ly);
+
+    const a = document.createElement('a');
+    a.download = 'my-style-book-flatlay-v55.png';
+    a.href = cv.toDataURL('image/png');
+    a.click();
+  }
+
   function renderColorStyleStudio() {
     const host = document.getElementById('cs-studio-host');
     if (!host) return;
+    v55FetchStylingRules();
     v53EnsureInit();
-    const cur = V52_FIT_D[csState.size] ? csState.size : 'M';
-    csState.size = cur;
-    const mode = (csState.mode === 'fitmap') ? 'fitmap' : 'color';
-    csState.mode = mode;
-    const me = v54GetBody();
-    const rec = v54RecommendSize(me);
-    const cols = {
-      outer: v53State.slots.outer.hex,
-      top: v53State.slots.top.hex,
-      bottom: v53State.slots.bottom.hex
-    };
-    const isM = state.gender === 'male';
-    const pinCoords = mode === 'fitmap'
-      ? [{ n: 1, x: 55, y: 29 }, { n: 2, x: 64, y: 22 }, { n: 3, x: 66, y: 47 }, { n: 4, x: 42, y: 40 }]
-      : [{ n: 1, x: isM ? 54 : 53, y: isM ? 41 : 40 }, { n: 2, x: isM ? 67 : 66, y: isM ? 28 : 29 }, { n: 3, x: isM ? 27 : 29, y: isM ? 49 : 48 }, { n: 4, x: isM ? 46 : 45, y: isM ? 68 : 63 }];
+    v55EnsureExtras();
 
-    // Clamp body scale safely to 0.90 ~ 1.12
-    const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
-    const sx = v53State.useBodyScale ? clamp(1 + ((me.chest - 82) / 140) + ((me.shoulder - 38) / 90), 0.90, 1.12) : 1;
-    const sy = v53State.useBodyScale ? clamp(1 + ((me.height - 165) / 180), 0.90, 1.12) : 1;
-    const scaleStyle = `transform:scale(${sx.toFixed(3)},${sy.toFixed(3)});`;
+    // Default view = 'studio' (exact 13585.jpg 3-col mannequin dyeing)
+    if (!v55State.view) v55State.view = 'studio';
+    const view = v55State.view;
 
-    let stageHTML = '';
-    if (mode === 'fitmap') {
-      stageHTML = `<main class="v52-stage">
-        <div class="v54-body-wrap" style="${scaleStyle}">
-          <img src="${STUDIO_MEDIA.fitMap}" alt="벨트 재킷 고퀄리티 마네킹 핏 지도">
-          ${csState.heatmap ? `<div class="v54-hm-layer" id="v54-hm-layer"></div>` : ''}
-          ${pinCoords.map(p => `<div class="v52-mark v54-pin-dot" data-fit-pin="${p.n}" style="left:${p.x}%;top:${p.y}%;">${p.n}</div>`).join('')}
-        </div>
-        <div class="v52-legend">3D 핏 지도</div>
-        <div class="v54-legend-row" style="padding:8px 10px 10px;background:#f5f0e7;">
-          <span><i style="background:${V54_STATUS_COL.tight};"></i>타이트</span>
-          <span><i style="background:${V54_STATUS_COL.good};"></i>잘 맞아요</span>
-          <span><i style="background:${V54_STATUS_COL.loose};"></i>여유 있어요</span>
-        </div>
-      </main>`;
-    } else {
-      stageHTML = `<main class="cs-stage" style="background:#f3f0ea;border-radius:20px;padding:12px;border:1px solid #e5ded3;">
-        <div class="cs-svg-wrap v54-body-wrap" style="${scaleStyle}">
-          ${csBuildStudioPhoto(cols)}
-          ${csState.heatmap ? `<div class="v54-hm-layer" id="v54-hm-layer"></div>` : ''}
-          ${pinCoords.map(p => `<button type="button" class="cs-pin v54-pin-dot${csState.activePin===p.n?' active':''}" data-fit-pin="${p.n}" data-cs-pin="${p.n}" style="left:${p.x}%;top:${p.y}%;" aria-label="핀 ${p.n}">${p.n}</button>`).join('')}
-        </div>
-        <div class="v54-legend-row">
-          <span><i style="background:${V54_STATUS_COL.tight};"></i>타이트</span>
-          <span><i style="background:${V54_STATUS_COL.good};"></i>잘 맞아요</span>
-          <span><i style="background:${V54_STATUS_COL.loose};"></i>여유 있어요</span>
-        </div>
-        <div class="cs-stage-bar">
-          <span>색상 착색 · ${isM ? '남성' : '여성'}${v53State.useBodyScale ? ' · 체형 반영' : ''}</span>
-          <span>${cols.outer.toUpperCase()} · ${cols.top.toUpperCase()} · ${cols.bottom.toUpperCase()}</span>
-        </div>
-      </main>`;
+    // Async preload any missing IndexedDB thumbnails once
+    const neededKeys = [
+      v53State.slots.outer.photoKey, v53State.slots.top.photoKey, v53State.slots.bottom.photoKey,
+      v55State.extraSlots.bag.photoKey, v55State.extraSlots.shoes.photoKey, v55State.extraSlots.jewelry.photoKey
+    ].filter(k => k && !v53ImgCache[k]);
+    if (neededKeys.length) {
+      Promise.all(neededKeys.map(k => v53LoadPhoto(k))).then(() => renderColorStyleStudio());
     }
 
-    const comboHTML = (typeof render3ColorsCardHTML === 'function')
-      ? `<div class="v53-combo-strip">${render3ColorsCardHTML([cols.outer, cols.top, cols.bottom], { compact: true })}</div>`
-      : '';
+    const top3 = v55BuildTop3();
+    const recIdx = Math.min(2, Math.max(0, v55State.recIdx));
+    const activeCombo = (view === 'flatlay' ? top3[recIdx] : {
+      outer: v53State.slots.outer,
+      top: v53State.slots.top,
+      bottom: v53State.slots.bottom,
+      score: v55ScoreCombo(
+        v53State.slots.outer.hex, v53State.slots.top.hex, v53State.slots.bottom.hex,
+        v53State.slots.outer.design || V54_DESIGNS.outer[0],
+        v53State.slots.top.design || V54_DESIGNS.top[0],
+        v53State.slots.bottom.design || V54_DESIGNS.bottom[0]
+      )
+    });
 
-    host.innerHTML = `<div class="v52-bar">
+    const cols = { outer: activeCombo.outer.hex, top: activeCombo.top.hex, bottom: activeCombo.bottom.hex };
+    state.outfitColors = [cols.outer, cols.top, cols.bottom];
+    const trioEl = document.getElementById('s9-color-trio');
+    if (trioEl && typeof render3ColorsCardHTML === 'function') {
+      trioEl.innerHTML = render3ColorsCardHTML([cols.outer, cols.top, cols.bottom], { compact: true });
+      trioEl.querySelectorAll('[data-copyhex]').forEach(b => b.addEventListener('click', () => copyHexToast(b.dataset.copyhex)));
+    }
+
+    const me = v54GetBody();
+    const rec = v54RecommendSize(me);
+    const szList = ['S', 'M', 'L', 'XL'];
+    const cur = V52_FIT_D[csState.size] ? csState.size : rec.best;
+    csState.size = cur;
+    const g = V52_FIT_D[cur];
+    const rc = +(g.chest - me.chest).toFixed(1);
+    const rs = +(g.shoulder - me.shoulder).toFixed(1);
+    const rl = +(g.sleeve - me.sleeve).toFixed(1);
+    const eChest = v54Eval(rc, 8, 16);
+    const eSh = v54Eval(rs, 0, 3);
+    const eSl = v54Eval(rl, 0, 3);
+    const dotPct = szList.indexOf(cur) * 25 + 12.5;
+
+    const nOut = typeof colorName === 'function' ? colorName(cols.outer) : cols.outer;
+    const nTop = typeof colorName === 'function' ? colorName(cols.top) : cols.top;
+    const nBot = typeof colorName === 'function' ? colorName(cols.bottom) : cols.bottom;
+    const spread = activeCombo.score.spread;
+    const contrastLabel = spread < 48 ? '톤온톤(부드러운 동계열)' : (spread > 130 ? '고대비 모던(선명한 포인트)' : '내추럴 밸런스');
+    const utRaw = String(state.undertone || state.tone || 'neutral').toLowerCase();
+    const isCool = utRaw.includes('cool') || utRaw.includes('쿨');
+    const isWarm = utRaw.includes('warm') || utRaw.includes('웜');
+    const toneName = isCool ? '쿨톤' : (isWarm ? '웜톤' : '뉴트럴톤');
+    const metalRec = isCool ? '실버 · 화이트골드' : (isWarm ? '골드 · 브론즈' : '샴페인골드 · 로즈골드');
+    const designMsg = v54DesignAdvice(
+      activeCombo.outer.design || V54_DESIGNS.outer[0],
+      activeCombo.top.design || V54_DESIGNS.top[0],
+      activeCombo.bottom.design || V54_DESIGNS.bottom[0]
+    );
+    const wInfo = (state.todayWeather && state.todayWeather.summary) ? `오늘 날씨(${state.todayWeather.summary})와 ` : '';
+    const sInfo = (state.todaySchedule) ? `일정(${state.todaySchedule})을 반영해 ` : '';
+    const advicePlain = `${(activeCombo.outer.design||'아우터')} · ${(activeCombo.top.design||'상의')} · ${(activeCombo.bottom.design||'하의')} 조합 (${nOut} / ${nTop} / ${nBot}, ${contrastLabel}). 추천 사이즈 ${rec.best} (가슴 여유 ${rc}cm). ${toneName} 피부톤에 ${metalRec} 주얼리를 추천해요.`;
+
+    const refRules = (v55StylingRules && Array.isArray(v55StylingRules.rules) && v55StylingRules.rules.length)
+      ? v55StylingRules.rules.slice(0, 3) : null;
+
+    const comboHTML = (typeof render3ColorsCardHTML === 'function')
+      ? `<div class="v53-combo-strip">${render3ColorsCardHTML([cols.outer, cols.top, cols.bottom], { compact: false })}</div>` : '';
+
+    const sharedHeader = `<div class="v52-bar">
       <div class="v52-title-wrap">
-        <h2 class="v52-title">${mode === 'fitmap' ? '핏 확인' : '색상 입히기'}</h2>
-        <p class="v52-sub">${mode === 'fitmap' ? '내 신체 치수에 따라 핀 색상과 여유가 실시간 계산돼요' : '왼쪽에서 옷을 고르면 대표 #HEX 색상이 마네킹에 자연스럽게 착색돼요'}</p>
+        <h2 class="v52-title">${view === 'flatlay' ? '플랫레이 보드' : '오늘 스타일링'}</h2>
+        <p class="v52-sub">${view === 'flatlay' ? '내 옷 사진의 #HEX · 디자인 태그 · 퍼스널톤으로 TOP 3 코디를 추천해요.' : '왼쪽에서 실제 옷 사진을 고르면 대표 #HEX 색상만 알라바스터 마네킹에 자연스럽게 착색돼요.'}</p>
       </div>
       <div class="v52-mode-right">
-        <div class="v52-mode-toggle" role="tablist" aria-label="미리보기 모드">
-          <button type="button" class="v52-mode-btn${mode==='color'?' on':''}" data-cs-mode="color">색상 입히기</button>
-          <button type="button" class="v52-mode-btn${mode==='fitmap'?' on':''}" data-cs-mode="fitmap">핏 지도</button>
+        <div class="v52-mode-toggle" role="tablist" aria-label="보기 모드">
+          <button type="button" class="v52-mode-btn${view==='studio'?' on':''}" data-v56-view="studio">3단 마네킹</button>
+          <button type="button" class="v52-mode-btn${view==='flatlay'?' on':''}" data-v56-view="flatlay">플랫레이 보드</button>
         </div>
-        <button type="button" class="v54-body-btn${v53State.useBodyScale ? ' on' : ''}" id="v54-toggle-body">내 체형 반영</button>
-        <button type="button" class="cs-hm-btn${csState.heatmap ? ' active' : ''}" id="cs-toggle-hm">히트맵</button>
-        <b class="v52-cur" id="v52-cur">${cur} 사이즈</b>
+        ${view === 'studio' ? `<button type="button" class="v54-body-btn${v53State.useBodyScale ? ' on' : ''}" id="v54-toggle-body">내 체형 반영</button>` : `<button type="button" class="v55-btn-light" id="v55-btn-shuffle">다른 조합 추천</button>`}
+        <button type="button" class="v55-btn-dark" id="v55-btn-export">900×1200 저장</button>
       </div>
-    </div>
-    <div class="v52-grid">
-      ${v53BuildLeftRailHTML(cur, rec)}
-      ${stageHTML}
-      ${v53BuildRightFitHTML(cur)}
-    </div>
-    <div id="v54-advice-wrap"></div>
-    ${comboHTML}`;
+    </div>`;
 
-    v53BindLeftRail(host, () => v53UpdateFitCalc(host));
-    host.querySelectorAll('[data-cs-mode]').forEach(b => b.addEventListener('click', () => {
-      csState.mode = b.dataset.csMode;
+    const adviceHTML = `<div class="v54-advice-card" style="margin-top:0;">
+      <div class="v54-advice-h">
+        <b>오늘의 스타일 추천 코멘트</b>
+        <div class="v54-advice-tags">
+          <span class="v54-advice-tag">추천 ${rec.best}</span>
+          <span class="v54-advice-tag">${toneName}</span>
+          <span class="v54-advice-tag">${contrastLabel.split('(')[0]}</span>
+          <span class="v54-advice-tag">${activeCombo.score.total}점</span>
+        </div>
+      </div>
+      <p class="v54-advice-body">
+        ${designMsg}<br>
+        ${wInfo}${sInfo}<strong>${nOut}</strong> · <strong>${nTop}</strong> · <strong>${nBot}</strong> 조합은 <strong>${contrastLabel}</strong> 무드예요. <strong>${toneName}</strong> 피부톤에는 <strong>${metalRec}</strong> 주얼리를 매치하면 좋아요.<br>
+        현재 <strong>${cur} 사이즈</strong> 기준 가슴 여유 <strong>${rc >= 0 ? '+' : ''}${rc}cm</strong> · 어깨 <strong>${rs >= 0 ? '+' : ''}${rs}cm</strong> · 소매 <strong>${rl >= 0 ? '+' : ''}${rl}cm</strong>예요.
+      </p>
+    </div>`;
+
+    const refHTML = refRules ? `<div class="v55-ref-card">
+      <div class="v55-ref-h"><span>오늘의 스타일링 레퍼런스</span><span class="v55-ref-badge">styling_rules.json</span></div>
+      <ul class="v55-ref-list">${refRules.map(x => `<li>${typeof x === 'string' ? x : (x.tip || x.title || '')}</li>`).join('')}</ul>
+    </div>` : '';
+
+    let mainBodyHTML = '';
+    if (view === 'studio') {
+      const isM = state.gender === 'male';
+      const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+      const sx = v53State.useBodyScale ? clamp(1 + ((me.chest - 82) / 140) + ((me.shoulder - 38) / 90), 0.90, 1.12) : 1;
+      const sy = v53State.useBodyScale ? clamp(1 + ((me.height - 165) / 180), 0.90, 1.12) : 1;
+      const pinCoords = [
+        { n: 1, x: isM ? 54 : 53, y: isM ? 41 : 40, col: eChest.col },
+        { n: 2, x: isM ? 67 : 66, y: isM ? 28 : 29, col: eSh.col },
+        { n: 3, x: isM ? 27 : 29, y: isM ? 49 : 48, col: eSl.col },
+        { n: 4, x: isM ? 46 : 45, y: isM ? 68 : 63, col: V54_STATUS_COL.good }
+      ];
+      const hmGradient = `
+        radial-gradient(ellipse 24% 18% at 50% 41%, ${eChest.col}CC, transparent 74%),
+        radial-gradient(ellipse 14% 11% at 34% 29%, ${eSh.col}C4, transparent 72%),
+        radial-gradient(ellipse 14% 11% at 66% 29%, ${eSh.col}C4, transparent 72%),
+        radial-gradient(ellipse 10% 19% at 28% 50%, ${eSl.col}C0, transparent 72%),
+        radial-gradient(ellipse 10% 19% at 72% 50%, ${eSl.col}C0, transparent 72%),
+        radial-gradient(ellipse 26% 10% at 50% 59%, ${V54_STATUS_COL.good}99, transparent 74%)`;
+
+      const rightCardHTML = `<aside class="v52-card">
+        <div class="v52-card-h"><b>마네킹에 맞는 정도</b><span id="v52-cur2">${cur}</span></div>
+        <div class="v56-gauge-wrap">
+          <div class="v56-gauge-bar"><span class="v56-gauge-dot" style="left:${dotPct}%;"></span></div>
+          <div class="v56-gauge-lbls">${szList.map(s => `<span class="${s===cur?'cur':''}">${s}${s===rec.best?' · 추천':''}</span>`).join('')}</div>
+        </div>
+        <div id="v52-rows"></div>
+        <table class="v52-tbl">
+          <thead><tr><th>사이즈표 cm</th><th>옷</th><th>나</th><th>여유</th></tr></thead>
+          <tbody id="v52-tbl"></tbody>
+        </table>
+        <div class="v52-note" id="v52-note"></div>
+      </aside>`;
+
+      mainBodyHTML = `<div class="v52-grid">
+        ${v53BuildLeftRailHTML(cur, rec)}
+        <main class="v56-stage-box">
+          <div class="v56-stage-top">
+            <span class="v56-stage-cap">${isM ? '남성' : '여성'} 알라바스터 마네킹 · ${cur} 사이즈 · 색상 착색</span>
+            <button type="button" class="v56-fit-pill${csState.heatmap ? ' on' : ''}" id="cs-toggle-hm">◈ 3D 핏 지도 ${csState.heatmap ? 'ON' : 'OFF'}</button>
+          </div>
+          <div class="cs-svg-wrap v54-body-wrap" style="transform:scale(${sx.toFixed(3)},${sy.toFixed(3)});">
+            ${csBuildStudioPhoto(cols)}
+            ${csState.heatmap ? `<div class="v54-hm-layer" id="v54-hm-layer" style="background:${hmGradient};"></div>` : ''}
+            ${pinCoords.map(p => `<button type="button" class="cs-pin v54-pin-dot" data-fit-pin="${p.n}" style="left:${p.x}%;top:${p.y}%;background:${p.col};" aria-label="핀 ${p.n}">${p.n}</button>`).join('')}
+          </div>
+          <div class="v54-legend-row">
+            <span><i style="background:${V54_STATUS_COL.tight};"></i>타이트</span>
+            <span><i style="background:${V54_STATUS_COL.good};"></i>잘 맞아요</span>
+            <span><i style="background:${V54_STATUS_COL.loose};"></i>여유 있어요</span>
+          </div>
+        </main>
+        ${rightCardHTML}
+      </div>`;
+    } else {
+      // 'flatlay' secondary board
+      const boardSlots = [
+        { key: 'outer',   role: '아우터',     data: activeCombo.outer },
+        { key: 'top',     role: '상의',       data: activeCombo.top },
+        { key: 'bottom',  role: '하의',       data: activeCombo.bottom },
+        { key: 'bag',     role: '가방',       data: v55State.extraSlots.bag },
+        { key: 'shoes',   role: '신발',       data: v55State.extraSlots.shoes },
+        { key: 'jewelry', role: '시계·쥬얼리', data: v55State.extraSlots.jewelry }
+      ];
+      mainBodyHTML = `<div class="v55-top3">
+        ${top3.map((c, idx) => `<button type="button" class="v55-rec-tab${idx===recIdx?' on':''}" data-v55-rec="${idx}">
+          <div class="v55-rec-top">
+            <b>추천 ${idx + 1}</b>
+            <span class="v55-score-pill">${c.score.total}점</span>
+          </div>
+          <div class="v55-dot-row">
+            <span class="v55-dot" style="background:${c.outer.hex};"></span>
+            <span class="v55-dot" style="background:${c.top.hex};"></span>
+            <span class="v55-dot" style="background:${c.bottom.hex};"></span>
+          </div>
+          <span class="v55-rec-lbl">${typeof colorName === 'function' ? colorName(c.outer.hex) : ''} · ${c.outer.design || '아우터'}</span>
+        </button>`).join('')}
+      </div>
+      <section class="v55-board">
+        <div class="v55-board-meta">
+          <span>MY STYLE BOOK · FLATLAY BOARD</span>
+          <span>${toneName} · 추천 사이즈 ${rec.best}</span>
+        </div>
+        <div class="v55-grid">
+          ${boardSlots.map(s => {
+            const url = s.data.photoKey ? v53ImgCache[s.data.photoKey] : null;
+            const cn = typeof colorName === 'function' ? colorName(s.data.hex) : s.data.hex;
+            return `<article class="v55-slot">
+              <div class="v55-media">
+                ${url
+                  ? `<img src="${url}" alt="${s.data.name}">`
+                  : `<div class="v55-swatch-fill" style="background:${s.data.hex};">
+                      <span class="v55-swatch-chip">${cn} · ${s.data.hex.toUpperCase()}</span>
+                    </div>`}
+                <label class="v55-add-overlay">${url ? '변경' : '+ 사진 추가'}<input type="file" accept="image/*" style="display:none;" data-v55-upload="${s.key}"></label>
+              </div>
+              <div class="v55-slot-info">
+                <span class="v55-slot-role">${s.role}</span>
+                <b class="v55-slot-name">${s.data.name}</b>
+                <span class="v55-slot-sub">${cn}${s.data.design ? ' · ' + s.data.design : ''}</span>
+              </div>
+            </article>`;
+          }).join('')}
+        </div>
+        <div class="v55-score-grid">
+          <div class="v55-sc-box"><span>컬러 조화</span><b>${activeCombo.score.colorScore} / 30</b></div>
+          <div class="v55-sc-box"><span>비율 밸런스</span><b>${activeCombo.score.ratioScore} / 28</b></div>
+          <div class="v55-sc-box"><span>톤 매칭</span><b>${activeCombo.score.toneScore} / 24</b></div>
+          <div class="v55-sc-box"><span>날씨 · TPO</span><b>${activeCombo.score.tpoScore} / 18</b></div>
+        </div>
+      </section>`;
+    }
+
+    host.innerHTML = `<div class="v55-wrap">
+      ${sharedHeader}
+      ${mainBodyHTML}
+      ${comboHTML}
+      ${adviceHTML}
+      ${refHTML}
+    </div>`;
+
+    // Shared listeners
+    host.querySelectorAll('[data-v56-view]').forEach(b => b.addEventListener('click', () => {
+      v55State.view = b.dataset.v56View;
       renderColorStyleStudio();
     }));
-    host.querySelector('#v54-toggle-body')?.addEventListener('click', () => {
-      v53State.useBodyScale = !v53State.useBodyScale;
-      renderColorStyleStudio();
+    host.querySelector('#v55-btn-export')?.addEventListener('click', () => {
+      v55ExportLookbookPng(activeCombo, rec.best, advicePlain);
     });
-    host.querySelector('#cs-toggle-hm')?.addEventListener('click', () => {
-      csState.heatmap = !csState.heatmap;
-      renderColorStyleStudio();
-    });
-    host.querySelectorAll('[data-cs-pin]').forEach(b => b.addEventListener('click', () => {
-      csState.activePin = Number(b.dataset.csPin);
-      renderColorStyleStudio();
-    }));
     host.querySelectorAll('.v53-combo-strip [data-copyhex]').forEach(b => b.addEventListener('click', () => {
       if (typeof copyHexToast === 'function') copyHexToast(b.dataset.copyhex);
     }));
 
-    v53UpdateFitCalc(host);
+    if (view === 'studio') {
+      v53BindLeftRail(host, () => renderColorStyleStudio());
+      host.querySelector('#v54-toggle-body')?.addEventListener('click', () => {
+        v53State.useBodyScale = !v53State.useBodyScale;
+        renderColorStyleStudio();
+      });
+      host.querySelector('#cs-toggle-hm')?.addEventListener('click', () => {
+        csState.heatmap = !csState.heatmap;
+        renderColorStyleStudio();
+      });
+      v53UpdateFitCalc(host);
+    } else {
+      host.querySelectorAll('[data-v55-rec]').forEach(b => b.addEventListener('click', () => {
+        v55State.recIdx = Number(b.dataset.v55Rec);
+        const chosen = top3[v55State.recIdx];
+        if (chosen) {
+          v53State.slots.outer = { ...v53State.slots.outer, ...chosen.outer };
+          v53State.slots.top = { ...v53State.slots.top, ...chosen.top };
+          v53State.slots.bottom = { ...v53State.slots.bottom, ...chosen.bottom };
+          v53SyncColorsAndSave();
+        }
+        renderColorStyleStudio();
+      }));
+      host.querySelector('#v55-btn-shuffle')?.addEventListener('click', () => {
+        v55State.shuffleSeed += 1;
+        v55State.recIdx = 0;
+        renderColorStyleStudio();
+      });
+      host.querySelectorAll('[data-v55-upload]').forEach(inp => inp.addEventListener('change', (ev) => {
+        const file = ev.target.files && ev.target.files[0];
+        if (!file) return;
+        const slot = inp.dataset.v55Upload;
+        const reader = new FileReader();
+        reader.onload = async (e) => {
+          const rawUrl = e.target.result;
+          const hex = await v53ExtractDominantHex(rawUrl);
+          const pk = 'v56_' + slot + '_' + Date.now();
+          v53ImgCache[pk] = rawUrl;
+          if (typeof MSBPhotoDB !== 'undefined' && MSBPhotoDB.put) await MSBPhotoDB.put(pk, rawUrl);
+          const baseName = (file.name || '내 아이템').replace(/\.[^.]+$/, '').slice(0, 14) || '내 아이템';
+          if (['outer', 'top', 'bottom'].includes(slot)) {
+            if (!Array.isArray(state.v53Closet)) state.v53Closet = [];
+            state.v53Closet.unshift({ id: pk, name: baseName, hex, photoKey: pk, slot });
+            v53State.slots[slot] = { ...v53State.slots[slot], name: baseName, hex, photoKey: pk };
+            v55State.recIdx = 0;
+            v53SyncColorsAndSave();
+          } else {
+            v55State.extraSlots[slot] = { name: baseName, hex, photoKey: pk };
+            state.v55Extras = { ...v55State.extraSlots };
+            if (typeof saveState === 'function') saveState();
+          }
+          renderColorStyleStudio();
+        };
+        reader.readAsDataURL(file);
+      }));
+    }
   }
 
 
-document.addEventListener('input', (ev) => {
-    const id = ev.target && ev.target.id;
-    if (id === 'bm-chest' || id === 'bm-shoulder' || id === 'bm-sleeve') {
-      if (!state.bm) state.bm = {};
-      const val = Number(ev.target.value);
-      if (val > 0) {
-        if (id === 'bm-chest') state.bm.chest = val;
-        if (id === 'bm-shoulder') state.bm.shoulder = val;
-        if (id === 'bm-sleeve') state.bm.sleeve = val;
-        if (typeof saveState === 'function') saveState();
-      }
-    }
-  });
-
-  document.getElementById('btn-s5-jump-fit')?.addEventListener('click', () => {
+document.getElementById('btn-s5-jump-fit')?.addEventListener('click', () => {
     const tab = document.getElementById('tab-mode-preview');
     if (tab) tab.click();
     if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
@@ -9979,38 +10480,5 @@ document.addEventListener('input', (ev) => {
     if (typeof hasAnyDressedGarment === 'function' && hasAnyDressedGarment()) updateCompositeSnapshot();
   });</script>
   <script src="./jarvis-sync.js" defer></script>
-
-<script>
-(function(){
-  var STD={S:{chest:92,shoulder:40,sleeve:59,length:64},M:{chest:98,shoulder:42,sleeve:61,length:67},L:{chest:104,shoulder:44,sleeve:63,length:70},XL:{chest:112,shoulder:47,sleeve:65,length:73}};
-  var cur=localStorage.getItem('stylebook-fit-size')||'M'; if(!STD[cur])cur='M';
-  function body(){
-    var bm={height:165,chest:84,waist:66};
-    try{var st=JSON.parse(localStorage.getItem('my_style_book_v17')||'{}'); if(st&&st.bm)bm=Object.assign(bm,st.bm);}catch(e){}
-    return {chest:+bm.chest||84,shoulder:+bm.shoulder||Math.round((+bm.chest||84)*0.45+2),sleeve:+bm.sleeve||Math.round((+bm.height||165)*0.355),length:Math.round((+bm.height||165)*0.39)};
-  }
-  function tag(diff,lo,hi){return diff<lo?'타이트':diff<=hi?'잘 맞아요':'여유 있어요';}
-  function render(){
-    var g=STD[cur],b=body();
-    var rows=[
-      [1,'가슴',g.chest-b.chest,tag(g.chest-b.chest,6,16)],
-      [2,'어깨',g.shoulder-b.shoulder,tag(g.shoulder-b.shoulder,1,4)],
-      [3,'소매',g.sleeve-b.sleeve,tag(g.sleeve-b.sleeve,0,3)],
-      [4,'기장',g.length-b.length,tag(g.length-b.length,1,6)]
-    ];
-    document.querySelectorAll('.fit-full-host').forEach(function(host){
-      host.innerHTML='<div class="fit-full-card"><div class="fit-full-head"><div><div class="fit-full-title">전체 마네킹 핏 확인</div><div class="fit-full-sub">옷을 고른 뒤 사이즈별 핏을 확인해요</div></div><b>'+cur+' 사이즈</b></div>'
-      +'<div class="fit-full-grid"><div class="fit-full-stage"><img src="./assets/fit-map-belted.jpg" alt="머리부터 발끝까지 전체 마네킹">'
-      +'<div class="fit-full-pin" style="left:55%;top:29%">1</div><div class="fit-full-pin" style="left:64%;top:22%">2</div><div class="fit-full-pin" style="left:66%;top:47%">3</div><div class="fit-full-pin" style="left:42%;top:40%">4</div></div>'
-      +'<div><b>사이즈 선택</b><div class="fit-full-sizes">'+Object.keys(STD).map(function(sz){return '<button type="button" data-fit-size="'+sz+'" class="'+(sz===cur?'on':'')+'">'+sz+'</button>';}).join('')+'</div>'
-      +rows.map(function(r){return '<div class="fit-full-row"><div class="fit-full-num">'+r[0]+'</div><div><b>'+r[1]+'</b><span>여유 '+(r[2]>=0?'+':'')+r[2]+'cm</span></div><div class="fit-full-tag">'+r[3]+'</div></div>';}).join('')
-      +'<div style="color:#777;font-size:12.5px;line-height:1.55;margin-top:12px">5단계에 등록한 내 치수 기준으로 계산해요. 9단계에서도 같은 전체 마네킹 핏을 확인할 수 있어요.</div></div></div></div>';
-      host.querySelectorAll('[data-fit-size]').forEach(function(btn){btn.addEventListener('click',function(){cur=btn.getAttribute('data-fit-size');localStorage.setItem('stylebook-fit-size',cur);render();});});
-    });
-  }
-  render();
-  document.addEventListener('click',function(){setTimeout(render,350);});
-})();
-</script>
 </body>
 </html>
