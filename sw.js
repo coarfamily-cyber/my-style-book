@@ -1,4 +1,4 @@
-const CACHE_NAME = 'my-stylist-v103';
+const CACHE_NAME = 'my-stylist-v104';
 const CORE = [
   './',
   './index.html',
@@ -33,6 +33,22 @@ const CORE = [
   './assets/look-whitefur-longdress.jpg',
   './assets/look-coatfit-blackpuffer.jpg',
   './assets/look-pinkpompom-shorts.jpg',
+  './assets/look-taupe-ecofur.jpg',
+  './assets/look-navy-woolcoat.jpg',
+  './assets/look-darkbrown-mustang.jpg',
+  './assets/look-taupe-shortpuffer.jpg',
+  './assets/look-silver-cropfur.jpg',
+  './assets/look-grey-halfcoat-mini.jpg',
+  './assets/look-ivory-fur-jogger.jpg',
+  './assets/look-cream-belted-puffer.jpg',
+  './assets/look-beige-mustang-cord.jpg',
+  './assets/look-beige-cropfur-boots.jpg',
+  './assets/look-black-belted-longcoat.jpg',
+  './assets/look-hairy-black-cardigan.jpg',
+  './assets/look-ivory-offshoulder-skort.jpg',
+  './assets/look-shearling-peachtee.jpg',
+  './assets/look-lavender-polo-coat.jpg',
+  './assets/look-cocoa-shearling-coat.jpg',
   './assets/flatlay-burgundy-denim.jpg',
   './assets/flatlay-black-argyle.jpg',
   './assets/beauty-prod-base.jpg',
