@@ -313,6 +313,49 @@ a{color:inherit}
 }
 
 
+
+/* === v96: 2-tier Shade Prescription -> Product Recommendation === */
+.mk-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:9px !important}
+.mk-item{
+  background:#fff !important;border:1px solid #e6e1d8 !important;border-radius:14px !important;
+  padding:10px 11px !important;display:flex !important;flex-direction:column !important;
+  align-items:stretch !important;gap:8px !important;
+}
+.mk-tier1{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.mk-rx-left{min-width:0}
+.mk-rx-cat{display:block;font-size:9px;font-weight:800;color:#847c70;letter-spacing:.04em;margin-bottom:2px}
+.mk-rx-shade{
+  display:block;font-size:12.5px;font-weight:800;color:#1b1a17;
+  letter-spacing:-.015em;line-height:1.25;
+}
+.mk-tier2{
+  display:flex;align-items:center;gap:9px;
+  padding-top:8px;border-top:1px solid #f0ece4;
+}
+.mk-prod-thumb{
+  width:46px !important;height:46px !important;border-radius:9px !important;
+  background:#f4f1ea;overflow:hidden;flex-shrink:0;border:1px solid #ebe6dc;
+}
+.mk-prod-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.mk-prod-body{min-width:0;flex:1}
+.mk-prod-name{
+  display:block;font-size:11px;font-weight:700;color:#2b2824;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.mk-prod-meta{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:3px}
+.mk-tag.coar{background:#efe6d6;color:#6b4f24;border:1px solid #ddcba8}
+.mk-tag.rec{background:#ece7de;color:#4c463f}
+.mk-prod-link{
+  display:inline-flex;align-items:center;gap:2px;margin-left:auto;
+  font-size:9.5px;font-weight:700;color:#5a5247;text-decoration:none;
+  border-bottom:1px solid #cbc2b4;padding-bottom:0;line-height:1.15;flex-shrink:0;
+}
+.mk-prod-link:hover{color:#1b1a17;border-bottom-color:#1b1a17}
+.mk-rx-sub{font-size:9.5px;color:#8a8175;font-weight:600;margin-top:1px;display:block}
+@media (max-width:480px){
+  .mk-grid{grid-template-columns:1fr !important}
+}
+
 /* === v94: 10-look diverse winter library + category filter strip === */
 .look-cat-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
 .look-cat-chip{
@@ -572,15 +615,112 @@ a{color:inherit}
       acc: '진주 미니백 · 미니 진주 스터드',
       lip: { name: '클래식 베리 립', hex: '#882E3F' },
       note: '블랙 트위드와 버건디 미디 스커트의 대비가 우아해 하객·연말 모임·데이트 룩으로 완성도가 높아요.'
+    },
+    {
+      id: 'miniCheckBoots',
+      cat: 'mini',
+      title: '체크 미니스커트 · 롱부츠',
+      img: './assets/look-mini-check-boots.jpg',
+      tones: ['쿨톤', '웜/뉴트럴'],
+      hairs: ['긴 웨이브', '중단발'],
+      weathers: ['chilly', 'freeze'],
+      tpos: ['데이트', '데일리', '하객·모임'],
+      outer:  { name: '블랙 하프코트',       hex: '#1C1C1E', cname: 'Black' },
+      top:    { name: '아이보리 터틀넥',     hex: '#F0ECE3', cname: 'Ivory' },
+      bottom: { name: '차콜 체크 미니스커트', hex: '#4A4B4E', cname: 'Check Charcoal' },
+      shoes: '블랙 롱부츠',
+      metal: '실버',
+      acc: '블랙 숄더백 · 실버 미니 후프',
+      lip: { name: '소프트 로즈 립', hex: '#B36C72' },
+      note: '블랙 하프코트와 체크 미니스커트, 롱부츠의 클래식한 겨울 비율로 다리가 길어 보이고 따뜻함도 챙겼어요.'
+    },
+    {
+      id: 'blazerHotpants',
+      cat: 'mini',
+      title: '레더 핫팬츠 · 블레이저 · 롱부츠',
+      img: './assets/look-blazer-hotpants-boots.jpg',
+      tones: ['쿨톤', '겨울 딥'],
+      hairs: ['단발 보브', '포니테일'],
+      weathers: ['chilly', 'freeze'],
+      tpos: ['데이트', '카페', '하객·모임'],
+      outer:  { name: '차콜 오버핏 블레이저', hex: '#36383C', cname: 'Charcoal' },
+      top:    { name: '블랙 터틀넥',          hex: '#1C1C1E', cname: 'Black' },
+      bottom: { name: '블랙 레더 핫팬츠',     hex: '#18181A', cname: 'Leather Black' },
+      shoes: '블랙 롱부츠',
+      metal: '실버',
+      acc: '쉬어 타이즈 · 실버 링 · 미니 후프',
+      lip: { name: '모브 와인 립', hex: '#884E5A' },
+      note: '오버핏 차콜 블레이저와 레더 핫팬츠를 쉬어 타이즈·롱부츠로 이어 시크하고 도회적인 겨울 데이트 룩을 완성해요.'
+    },
+    {
+      id: 'shearlingMinidress',
+      cat: 'mini',
+      title: '크림 시어링 · 미니 원피스 · 부츠',
+      img: './assets/look-shearling-minidress-boots.jpg',
+      tones: ['쿨톤', '웜/뉴트럴', '봄 웜'],
+      hairs: ['포니테일', '긴 웨이브'],
+      weathers: ['freeze', 'chilly'],
+      tpos: ['데이트', '하객·모임', '카페'],
+      outer:  { name: '크림 시어링 크롭 재킷', hex: '#E8E1D3', cname: 'Cream Shearling' },
+      top:    { name: '블랙 니트 미니 원피스', hex: '#1D1D1F', cname: 'Knit Black' },
+      bottom: { name: '블랙 스웨이드 롱부츠',  hex: '#161618', cname: 'Suede Black' },
+      shoes: '블랙 스웨이드 롱부츠',
+      metal: '실버',
+      acc: '실버 체인 미니백 · 진주 스터드',
+      lip: { name: '로즈 베리 립', hex: '#A55764' },
+      note: '포근한 크림 시어링 재킷에 블랙 미니 원피스와 스웨이드 롱부츠로 대비를 주어 겨울 모임에서 돋보이는 룩이에요.'
+    },
+    {
+      id: 'cardiganPleatsMini',
+      cat: 'mini',
+      title: '오트밀 가디건 · 플리츠 미니',
+      img: './assets/look-cardigan-pleatsmini-boots.jpg',
+      tones: ['웜/뉴트럴', '봄 웜'],
+      hairs: ['중단발', '단발 보브', '긴 웨이브'],
+      weathers: ['chilly', 'mild'],
+      tpos: ['데일리', '카페', '데이트'],
+      outer:  { name: '오트밀 청키 가디건',     hex: '#CFC5B4', cname: 'Oatmeal Knit' },
+      top:    { name: '화이트 셔츠',            hex: '#F7F6F3', cname: 'White' },
+      bottom: { name: '블랙 플리츠 미니스커트', hex: '#1C1C1E', cname: 'Black Pleats' },
+      shoes: '브라운 첼시/워커 부츠',
+      metal: '골드',
+      acc: '차콜 리브 타이즈 · 골드 미니백',
+      lip: { name: '코랄 로즈 틴트', hex: '#C67563' },
+      note: '오트밀 청키 가디건과 화이트 셔츠, 플리츠 미니에 리브 타이즈와 워커 부츠를 더해 발랄하고 따뜻한 주말 룩이에요.'
     }
   ];
 
   const DEFAULT_POUCH = [
-    { id: 'p1', cat: '베이스', name: '세미매트 쿠션 21N', hex: '#E8CFC0', tone: '웜/뉴트럴' },
-    { id: 'p2', cat: '아이',   name: '소프트 토프 팔레트', hex: '#A48C7D', tone: '웜/뉴트럴' },
-    { id: 'p3', cat: '치크',   name: '로즈 베이지 블러셔', hex: '#D7A39A', tone: '봄 웜' },
-    { id: 'p4', cat: '립',     name: 'MLBB 로즈 틴트',     hex: '#B36C6E', tone: '웜/뉴트럴' }
+    { id: 'p1', cat: '베이스', name: '세미매트 쿠션 21N', shade_code: '21N · 세미매트', hex: '#E8CFC0', tone: '웜/뉴트럴', source_tier: 'pouch', image_url: null, product_url: null },
+    { id: 'p2', cat: '아이',   name: '소프트 토프 팔레트', shade_code: '토프 브라운 · 소프트 매트', hex: '#A48C7D', tone: '웜/뉴트럴', source_tier: 'pouch', image_url: null, product_url: null },
+    { id: 'p3', cat: '치크',   name: '로즈 베이지 블러셔', shade_code: '로즈 베이지 · 쉬어 매트', hex: '#D7A39A', tone: '봄 웜', source_tier: 'pouch', image_url: null, product_url: null },
+    { id: 'p4', cat: '립',     name: 'MLBB 로즈 틴트',     shade_code: 'MLBB 로즈 · 벨벳', hex: '#B36C6E', tone: '웜/뉴트럴', source_tier: 'pouch', image_url: null, product_url: null }
   ];
+
+  // Offline seed catalog mirroring styling_rules.json `registeredCosmetics`
+  // (image_url: null falls back gracefully to bundled K-beauty product photos)
+  const DEFAULT_REGISTERED_COSMETICS = [
+    { id: 'rc_b_w', slot: '베이스', name: '글로우 세럼 쿠션 21W',    shade_code: '21W · 내추럴 글로우', hex: '#E9CEB8', tone: '봄 웜',     source_tier: 'coar_family', image_url: null, product_url: null },
+    { id: 'rc_b_n', slot: '베이스', name: '새틴 핏 쿠션 21N',        shade_code: '21N · 세미매트',      hex: '#E8CFC0', tone: '웜/뉴트럴', source_tier: 'coar_family', image_url: null, product_url: null },
+    { id: 'rc_b_c', slot: '베이스', name: '포슬린 쿠션 21C',        shade_code: '21C · 세미매트',      hex: '#ECD8D2', tone: '쿨톤',      source_tier: 'coar_family', image_url: null, product_url: null },
+    { id: 'rc_b_d', slot: '베이스', name: '벨벳 커버 쿠션 21C',     shade_code: '21C · 소프트 매트',   hex: '#E8D5CF', tone: '겨울 딥',   source_tier: 'coar_family', image_url: null, product_url: null },
+
+    { id: 'rc_e_w', slot: '아이',   name: '진저 코랄 4구 팔레트',   shade_code: '진저 코랄 · 쉬머 매트', hex: '#B8947D', tone: '봄 웜',     source_tier: 'coar_family', image_url: null, product_url: null },
+    { id: 'rc_e_n', slot: '아이',   name: '소프트 토프 4구 팔레트', shade_code: '소프트 토프 · 소프트 매트', hex: '#A48C7D', tone: '웜/뉴트럴', source_tier: 'coar_family', image_url: null, product_url: null },
+    { id: 'rc_e_c', slot: '아이',   name: '쿨 모브 애쉬 팔레트',    shade_code: '쿨 모브 · 소프트 매트', hex: '#9E8892', tone: '쿨톤',      source_tier: 'coar_family', image_url: null, product_url: null },
+    { id: 'rc_e_d', slot: '아이',   name: '그레이쉬 토프 팔레트',   shade_code: '애쉬 토프 · 매트',      hex: '#847A80', tone: '겨울 딥',   source_tier: 'coar_family', image_url: null, product_url: null },
+
+    { id: 'rc_c_w', slot: '치크',   name: '살구 코랄 블러셔',       shade_code: '피치 살구 · 소프트 글로우', hex: '#E1A48D', tone: '봄 웜',     source_tier: 'coar_family', image_url: null, product_url: null },
+    { id: 'rc_c_n', slot: '치크',   name: '로즈 베이지 블러셔',     shade_code: '로즈 베이지 · 쉬어 매트',   hex: '#D7A39A', tone: '웜/뉴트럴', source_tier: 'coar_family', image_url: null, product_url: null },
+    { id: 'rc_c_c', slot: '치크',   name: '페일 핑크 블러셔',       shade_code: '페일 핑크 · 블러 매트',     hex: '#DFB6C0', tone: '쿨톤',      source_tier: 'coar_family', image_url: null, product_url: null },
+    { id: 'rc_c_d', slot: '치크',   name: '플럼 로즈 블러셔',       shade_code: '뮤트 플럼 · 쉬어 매트',     hex: '#C48E9B', tone: '겨울 딥',   source_tier: 'coar_family', image_url: null, product_url: null },
+
+    { id: 'rc_l_w', slot: '립',     name: '피치 코랄 틴트',         shade_code: '피치 코랄 · 글로우',        hex: '#C87866', tone: '봄 웜',     source_tier: 'coar_family', image_url: null, product_url: null },
+    { id: 'rc_l_n', slot: '립',     name: 'MLBB 로즈 틴트',         shade_code: 'MLBB 로즈 · 벨벳',          hex: '#B36C6E', tone: '웜/뉴트럴', source_tier: 'coar_family', image_url: null, product_url: null },
+    { id: 'rc_l_c', slot: '립',     name: '로즈 모브 틴트',         shade_code: '쿨 모브 · 벨벳',            hex: '#A76A79', tone: '쿨톤',      source_tier: 'coar_family', image_url: null, product_url: null },
+    { id: 'rc_l_d', slot: '립',     name: '버건디 플럼 립스틱',     shade_code: '딥 버건디 · 세미매트',      hex: '#7A303E', tone: '겨울 딥',   source_tier: 'coar_family', image_url: null, product_url: null }
+  ];
+  let registeredCosmetics = DEFAULT_REGISTERED_COSMETICS.slice();
   const DEFAULT_JEWELRY = [
     { id: 'j1', cat: '귀걸이', name: '미니 후프',      metal: '실버' },
     { id: 'j2', cat: '목걸이', name: '슬림 체인',      metal: '골드' },
@@ -814,19 +954,112 @@ a{color:inherit}
     const hasCloset = S.closet.length > 0;
     const cd = cooldownSet();
 
-    // Pouch matching for makeup prescription
-    const pickPouch = (cat, fbName, fbHex) => {
-      const owns = (S.pouch || []).filter(p => p.cat === cat);
-      const hit = owns.find(p => p.tone === S.tone) || owns[0];
-      return hit ? { name: hit.name, hex: hit.hex, own: true } : { name: fbName, hex: fbHex, own: false };
-    };
+    // v96 2-tier Shade Prescription -> Product Recommendation engine
     const isCool = (S.tone === '쿨톤' || S.tone === '겨울 딥');
-    const mkSet = [
-      { cat: '베이스', ...pickPouch('베이스', isCool ? '세미매트 21C' : '글로우 세럼 21W', '#E8CFC0') },
-      { cat: '아이',   ...pickPouch('아이', isCool ? '모브 애쉬 섀도우' : '소프트 토프 팔레트', isCool ? '#9E8892' : '#A48C7D') },
-      { cat: '치크',   ...pickPouch('치크', isCool ? '페일 핑크 블러셔' : '로즈 베이지 블러셔', isCool ? '#DFB6C0' : '#D7A39A') },
-      { cat: '립',     ...pickPouch('립', lk.lip.name, lk.lip.hex) }
-    ];
+    const isDeep = (S.tone === '겨울 딥');
+    const isSpring = (S.tone === '봄 웜');
+    const isFormalTpo = (S.tpo === '출근·미팅' || S.tpo === '하객·모임');
+    const isDateTpo = (S.tpo === '데이트');
+    const safeUrl = u => (typeof u === 'string' && /^https?:\/\//i.test(u.trim())) ? u.trim() : null;
+
+    // Outfit luminance/temperature hint from active 3-tier HEX
+    const outerRgb = colorMeta(lk.outer.hex);
+    const darkOuter = ((outerRgb.r * 299 + outerRgb.g * 587 + outerRgb.b * 114) / 1000) < 110;
+    const baseFinish = isFormalTpo ? '세미매트' : (isDateTpo ? '내추럴 글로우' : '소프트 세미매트');
+    const eyeFinish  = isDateTpo ? '쉬머 매트' : '소프트 매트';
+    const cheekFinish = isFormalTpo ? '쉬어 매트' : (isDateTpo ? '글로우' : '블러 매트');
+    const lipFinish  = isFormalTpo ? (darkOuter ? '세미매트' : '벨벳') : (isDateTpo ? '벨벳' : '시어 글로우');
+
+    const prescriptions = {
+      '베이스': {
+        shade: `${isCool ? '21C' : (isSpring ? '21W' : '21N')} · ${baseFinish}`,
+        hex: isCool ? (isDeep ? '#E8D5CF' : '#ECD8D2') : (isSpring ? '#E9CEB8' : '#E8CFC0'),
+        fbName: isCool ? '세미매트 21C' : (isSpring ? '글로우 세럼 21W' : '세미매트 21N'),
+        reason: `${S.tone} · ${S.tpo}`
+      },
+      '아이': {
+        shade: `${isCool ? (isDeep ? '애쉬 토프' : '쿨 모브') : (isSpring ? '진저 코랄' : '소프트 토프')} · ${eyeFinish}`,
+        hex: isCool ? (isDeep ? '#847A80' : '#9E8892') : (isSpring ? '#B8947D' : '#A48C7D'),
+        fbName: isCool ? '쿨 모브 애쉬 팔레트' : '소프트 토프 팔레트',
+        reason: `${lk.outer.cname} 톤 매칭`
+      },
+      '치크': {
+        shade: `${isCool ? (isDeep ? '뮤트 플럼' : '페일 핑크') : (isSpring ? '피치 살구' : '로즈 베이지')} · ${cheekFinish}`,
+        hex: isCool ? (isDeep ? '#C48E9B' : '#DFB6C0') : (isSpring ? '#E1A48D' : '#D7A39A'),
+        fbName: isCool ? '페일 핑크 블러셔' : '로즈 베이지 블러셔',
+        reason: `${S.tone} 혈색 밸런스`
+      },
+      '립': {
+        shade: `${(lk.lip.name || 'MLBB 로즈').replace(/\s*(틴트|립스틱|글로스|밤)$/g, '')} · ${lipFinish}`,
+        hex: lk.lip.hex,
+        fbName: lk.lip.name,
+        reason: `${lk.top.cname}·${lk.bottom.cname} 포인트`
+      }
+    };
+
+    // Priority: 1) owned pouch item (tone match > any) -> 2) Coar Family catalog -> 3) other catalog -> 4) prescription fallback
+    const pickBeautyItem = (cat) => {
+      const rx = prescriptions[cat];
+      const owns = (S.pouch || []).filter(p => p.cat === cat);
+      const ownHit = owns.find(p => p.tone === S.tone) || owns[0];
+      const catPool = (registeredCosmetics || []).filter(r => r.slot === cat);
+      const coarHit = catPool.find(r => r.source_tier === 'coar_family' && r.tone === S.tone)
+                   || catPool.find(r => r.source_tier === 'coar_family');
+      const otherHit = catPool.find(r => r.tone === S.tone) || catPool[0];
+
+      if (ownHit) {
+        return {
+          cat,
+          rxShade: ownHit.shade_code || rx.shade,
+          rxReason: rx.reason,
+          prodName: ownHit.name,
+          hex: ownHit.hex || rx.hex,
+          badgeLabel: '파우치 보유',
+          badgeClass: 'own',
+          imageUrl: ownHit.image_url || BEAUTY_PROD_IMG[cat] || '',
+          productUrl: safeUrl(ownHit.product_url)
+        };
+      }
+      if (coarHit) {
+        return {
+          cat,
+          rxShade: rx.shade,
+          rxReason: rx.reason,
+          prodName: coarHit.name,
+          hex: coarHit.hex || rx.hex,
+          badgeLabel: 'Coar Family',
+          badgeClass: 'coar',
+          imageUrl: coarHit.image_url || BEAUTY_PROD_IMG[cat] || '',
+          productUrl: safeUrl(coarHit.product_url)
+        };
+      }
+      if (otherHit) {
+        return {
+          cat,
+          rxShade: rx.shade,
+          rxReason: rx.reason,
+          prodName: otherHit.name,
+          hex: otherHit.hex || rx.hex,
+          badgeLabel: '추천 제품',
+          badgeClass: 'rec',
+          imageUrl: otherHit.image_url || BEAUTY_PROD_IMG[cat] || '',
+          productUrl: safeUrl(otherHit.product_url)
+        };
+      }
+      return {
+        cat,
+        rxShade: rx.shade,
+        rxReason: rx.reason,
+        prodName: rx.fbName,
+        hex: rx.hex,
+        badgeLabel: '추천 제품',
+        badgeClass: 'rec',
+        imageUrl: BEAUTY_PROD_IMG[cat] || '',
+        productUrl: null
+      };
+    };
+
+    const mkSet = ['베이스', '아이', '치크', '립'].map(pickBeautyItem);
 
     const ownedJew = (S.jewelry || []).filter(j => j.metal === lk.metal).slice(0, 2);
     const pills = [
@@ -874,7 +1107,7 @@ a{color:inherit}
             <button type="button" class="look-nav-btn" id="lk-next">다음 룩 →</button>
           </div>
           <div class="look-cat-row" aria-label="오늘 다른 스타일 필터">
-            ${[['all','전체(10)'],['puffer','패딩'],['coat','코트'],['jacket','무스탕·자켓'],['tweed','트위드·모임']].map(([k,l]) => `<button type="button" class="look-cat-chip${lookCatFilter===k?' on':''}" data-lcat="${k}">${l}</button>`).join('')}
+            ${[['all','전체(14)'],['puffer','패딩'],['coat','코트'],['jacket','무스탕·자켓'],['tweed','트위드·모임'],['mini','미니·핫팬츠']].map(([k,l]) => `<button type="button" class="look-cat-chip${lookCatFilter===k?' on':''}" data-lcat="${k}">${l}</button>`).join('')}
           </div>
           <div class="thumb-strip">
             ${LOOKS.map((x, i) => ({ x, i })).filter(({ x }) => lookCatFilter === 'all' || x.cat === lookCatFilter).map(({ x, i }) => `<button type="button" class="thumb-btn${i===curIdx?' on':''}" data-lk="${i}" title="${x.title}"><img src="${x.img}" alt="${x.title}" /></button>`).join('')}
@@ -909,17 +1142,30 @@ a{color:inherit}
             ${diff >= 8 ? `<div class="rx-diurnal">일교차 ${diff}°C (${wx.tmin}°~${wx.tmax}°C) · 낮엔 단독, 아침·저녁엔 아우터+머플러 레이어링 추천</div>` : ''}
             <div class="rx-comment">${lk.note} ${S.body.height < 160 ? '아담한 비율엔 크롭·하이웨이스트 실루엣이 유리해요.' : S.body.height > 168 ? '큰 키에는 롱코트·와이드 라인이 잘 살아나요.' : ''}</div>
             <div class="mk-grid">
-              ${mkSet.map(m => `<div class="mk-item">
-                <div class="mk-prod-thumb"><img src="${BEAUTY_PROD_IMG[m.cat] || ''}" alt="${m.cat} ${m.name}" /></div>
-                <div class="mk-info">
-                  <small>${m.cat}</small>
-                  <b>${m.name}</b>
-                  <div class="mk-meta-row">
-                    <span class="mk-hex-chip"><i style="background:${m.hex};"></i>${m.hex.toUpperCase()}</span>
-                    <span class="mk-tag${m.own?' own':''}" style="margin-top:0;">${m.own ? '파우치 보유' : '추천 컬러'}</span>
+              ${mkSet.map(m => {
+                const fbSrc = BEAUTY_PROD_IMG[m.cat] || '';
+                const imgSrc = m.imageUrl || fbSrc;
+                return `<div class="mk-item">
+                  <div class="mk-tier1">
+                    <div class="mk-rx-left">
+                      <span class="mk-rx-cat">${m.cat}</span>
+                      <b class="mk-rx-shade">${m.rxShade}</b>
+                      <span class="mk-rx-sub">${m.rxReason}</span>
+                    </div>
+                    <span class="mk-hex-chip"><i style="background:${m.hex};"></i>${String(m.hex).toUpperCase()}</span>
                   </div>
-                </div>
-              </div>`).join('')}
+                  <div class="mk-tier2">
+                    <div class="mk-prod-thumb"><img src="${imgSrc}" data-fb="${fbSrc}" alt="${m.cat} ${m.prodName}" onerror="if(this.dataset.fb && this.src!==this.dataset.fb){this.src=this.dataset.fb;}" /></div>
+                    <div class="mk-prod-body">
+                      <span class="mk-prod-name">${m.prodName}</span>
+                      <div class="mk-prod-meta">
+                        <span class="mk-tag ${m.badgeClass}" style="margin-top:0;">${m.badgeLabel}</span>
+                        ${m.productUrl ? `<a class="mk-prod-link" href="${m.productUrl}" target="_blank" rel="noopener noreferrer">공식몰 ↗</a>` : ''}
+                      </div>
+                    </div>
+                  </div>
+                </div>`;
+              }).join('')}
             </div>
             <div class="jw-row">
               <span class="jw-pill dark">슈즈 · ${lk.shoes}</span>
@@ -1057,7 +1303,8 @@ a{color:inherit}
       contentHTML = `
         <div class="form-row">
           <select class="inp" id="p-cat"><option>베이스</option><option>아이</option><option>치크</option><option>립</option></select>
-          <input class="inp" id="p-name" placeholder="제품명 (예: 로즈 틴트)" style="flex:1 1 160px;" />
+          <input class="inp" id="p-name" placeholder="제품명 (예: 로즈 틴트)" style="flex:1 1 140px;" />
+          <input class="inp" id="p-shade" placeholder="호수·피니시 (예: 21N · 세미매트)" style="flex:1 1 130px;" />
           <input class="inp" id="p-hex" type="color" value="#B36C6E" style="width:40px;height:32px;padding:2px;" />
           <select class="inp" id="p-tone">${TONES.map(t => `<option>${t}</option>`).join('')}</select>
           <button type="button" class="act-btn primary" id="p-add">+ 추가</button>
@@ -1067,7 +1314,7 @@ a{color:inherit}
             <span class="w-badge">${CHECK_SVG}</span>
             <div class="w-thumb" style="background:#f4f1ea;position:relative;"><img src="${BEAUTY_PROD_IMG[p.cat] || ''}" alt="${p.name}" /><span style="position:absolute;bottom:6px;left:6px;width:16px;height:16px;border-radius:999px;background:${p.hex};border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.22);"></span></div>
             <div class="w-title">${p.name}</div>
-            <div class="w-meta">${p.cat} · ${p.hex.toUpperCase()} · ${p.tone}</div>
+            <div class="w-meta">${p.cat}${p.shade_code ? ' · ' + p.shade_code : ''} · ${p.hex.toUpperCase()} · ${p.tone}</div>
             <button type="button" class="w-del" data-del-p="${p.id}" aria-label="삭제">×</button>
           </div>`).join('')}
         </div>
@@ -1138,7 +1385,8 @@ a{color:inherit}
     host.querySelector('#p-add')?.addEventListener('click', () => {
       const name = (host.querySelector('#p-name').value || '').trim();
       if (!name) return;
-      S.pouch.unshift({ id: 'p_' + Date.now(), cat: host.querySelector('#p-cat').value, name, hex: host.querySelector('#p-hex').value, tone: host.querySelector('#p-tone').value });
+      const shadeCode = (host.querySelector('#p-shade')?.value || '').trim();
+      S.pouch.unshift({ id: 'p_' + Date.now(), cat: host.querySelector('#p-cat').value, name, shade_code: shadeCode || null, hex: host.querySelector('#p-hex').value, tone: host.querySelector('#p-tone').value, source_tier: 'pouch', image_url: null, product_url: null });
       save(); renderCloset(); renderToday(); toast('파우치에 추가했어요.');
     });
     host.querySelectorAll('[data-del-p]').forEach(b => b.addEventListener('click', () => {
