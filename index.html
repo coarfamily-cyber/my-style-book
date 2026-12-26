@@ -6040,6 +6040,166 @@ body.mode-cover .topbar-subbar {
     .v88-pill-cname{font-size:12px;}
   }
 
+
+  /* === v90: Personal Stylist 5-factor synthesis + Open-Meteo weather hub === */
+  .v90-panel{
+    background:#fff;
+    border:1px solid #e6e2da;
+    border-radius:16px;
+    padding:16px;
+    margin:10px 0 12px;
+    box-shadow:0 2px 12px rgba(27,26,23,.05);
+  }
+  .v90-head{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:10px;
+  }
+  .v90-title-wrap{
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+  .v90-badge-dark{
+    background:#1b1a17;
+    color:#fff;
+    font-size:10px;
+    font-weight:800;
+    padding:3px 8px;
+    border-radius:999px;
+    letter-spacing:.02em;
+  }
+  .v90-head h2{
+    margin:0;
+    font-size:16px;
+    font-weight:800;
+    color:#1b1a17;
+    letter-spacing:-0.02em;
+  }
+  .v90-weather-controls{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    flex-wrap:wrap;
+  }
+  .v90-select{
+    border:1px solid #ddd6ca;
+    background:#faf9f6;
+    color:#1b1a17;
+    border-radius:8px;
+    padding:4px 8px;
+    font-size:11px;
+    font-weight:700;
+    cursor:pointer;
+  }
+  .v90-live-btn{
+    border:1px solid #1b1a17;
+    background:#fff;
+    color:#1b1a17;
+    border-radius:8px;
+    padding:4px 10px;
+    font-size:11px;
+    font-weight:700;
+    cursor:pointer;
+  }
+  .v90-live-btn:hover{background:#f5f3ef;}
+  .v90-preset-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:5px;
+    margin-bottom:10px;
+  }
+  .v90-w-pill{
+    border:1px solid #dfd9cf;
+    background:#faf9f6;
+    color:#58524a;
+    border-radius:999px;
+    padding:4px 10px;
+    font-size:10.5px;
+    font-weight:700;
+    cursor:pointer;
+    transition:all .14s ease;
+  }
+  .v90-w-pill.on{
+    background:#1b1a17;
+    border-color:#1b1a17;
+    color:#fff;
+  }
+  .v90-summary-row{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(110px, 1fr));
+    gap:7px;
+    margin-bottom:11px;
+  }
+  .v90-factor{
+    background:#faf9f6;
+    border:1px solid #ece7de;
+    border-radius:10px;
+    padding:7px 9px;
+  }
+  .v90-factor small{
+    display:block;
+    font-size:9.5px;
+    font-weight:700;
+    color:#857d71;
+    margin-bottom:2px;
+  }
+  .v90-factor b{
+    display:block;
+    font-size:11px;
+    font-weight:800;
+    color:#1b1a17;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .v90-rx-box{
+    background:#f6f3ed;
+    border-radius:12px;
+    padding:12px 14px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    flex-wrap:wrap;
+  }
+  .v90-rx-text{
+    flex:1 1 280px;
+    font-size:12px;
+    line-height:1.5;
+    color:#2b2824;
+  }
+  .v90-rx-text strong{color:#1b1a17;}
+  .v90-rx-sub{
+    display:block;
+    margin-top:3px;
+    font-size:10.5px;
+    color:#6b645a;
+  }
+  .v90-apply-btn{
+    border:none;
+    background:#1b1a17;
+    color:#fff;
+    border-radius:10px;
+    padding:10px 16px;
+    font-size:12px;
+    font-weight:800;
+    cursor:pointer;
+    white-space:nowrap;
+    flex-shrink:0;
+    transition:opacity .15s ease;
+  }
+  .v90-apply-btn:hover{opacity:.88;}
+  .v90-status-note{
+    font-size:9.5px;
+    color:#8a8275;
+    margin-top:7px;
+    text-align:right;
+  }
+
 </style>
 </head>
 <body>
@@ -6364,6 +6524,7 @@ body.mode-cover .topbar-subbar {
     </div>
 
     <div id="v77-s9-daily-host"></div>
+    <div id="v90-stylist-host"></div>
     <div id="s6-studio-host" style="margin-bottom:12px;"></div>
     <div id="v86-rec-host"></div>
     <div id="v86-closet-host"></div>
@@ -7197,7 +7358,7 @@ body.mode-cover .topbar-subbar {
     }
     save();
     try {
-      if (state.step === 6) { if (typeof renderStep6 === 'function') renderStep6(); if (typeof renderStep7 === 'function') renderStep7(); if (typeof renderStep9 === 'function') renderStep9(); if (typeof v86RenderRecsHub === 'function') v86RenderRecsHub(); if (typeof v86RenderClosetHub === 'function') v86RenderClosetHub(); if (typeof v86RenderRecsHub === 'function') v86RenderRecsHub(); }
+      if (state.step === 6) { if (typeof renderStep6 === 'function') renderStep6(); if (typeof renderStep7 === 'function') renderStep7(); if (typeof renderStep9 === 'function') renderStep9(); if (typeof v86RenderRecsHub === 'function') v86RenderRecsHub(); if (typeof v86RenderClosetHub === 'function') v86RenderClosetHub(); if (typeof v86RenderRecsHub === 'function') v86RenderRecsHub(); if (typeof v90RenderStylistHub === 'function') v90RenderStylistHub(); }
     } catch (e) { console.warn('go step hook:', e); }
     document.getElementById('tab-mode-wizard')?.classList.toggle('active', appMode === 'wizard' && state.step !== 9);
     document.getElementById('tab-mode-preview')?.classList.toggle('active', appMode === 'wizard' && state.step === 6);
@@ -13586,7 +13747,253 @@ function v58GoToStep6() {
     }));
   }
 
-  try { v86RenderClosetHub(); v86RenderRecsHub(); } catch(_) {}
+  
+  // === v90: 5-Factor Personal Stylist Synthesis + Live Open-Meteo Weather (no persisted GPS) ===
+  const V90_CITIES = [
+    { id: 'sejong',  name: '세종(조치원)', lat: 36.60, lon: 127.30 },
+    { id: 'cheonan', name: '천안',         lat: 36.81, lon: 127.11 },
+    { id: 'daejeon', name: '대전',         lat: 36.35, lon: 127.38 },
+    { id: 'seoul',   name: '서울',         lat: 37.57, lon: 126.98 },
+    { id: 'busan',   name: '부산',         lat: 35.18, lon: 129.07 },
+    { id: 'jeju',    name: '제주',         lat: 33.50, lon: 126.53 }
+  ];
+  const V90_W_PRESETS = [
+    { id: 'freeze', label: '영하 한파',     temp: -4, feels: -8, wind: 4.5, precip: 15, code: 3,  tag: '한파' },
+    { id: 'chilly', label: '쌀쌀(1~9°C)',   temp: 5,  feels: 3,  wind: 2.8, precip: 20, code: 2,  tag: '쌀쌀' },
+    { id: 'mild',   label: '선선(10~18°C)', temp: 14, feels: 13, wind: 2.0, precip: 10, code: 1,  tag: '선선' },
+    { id: 'warm',   label: '따뜻(19°C+)',   temp: 22, feels: 22, wind: 1.5, precip: 5,  code: 0,  tag: '따뜻' },
+    { id: 'rain',   label: '비/눈',         temp: 3,  feels: 0,  wind: 4.2, precip: 80, code: 61, tag: '비/눈' }
+  ];
+  let v90CityId = 'sejong';
+  let v90WeatherMode = 'chilly'; // preset id or 'live'
+  let v90LiveWx = null; // memory-only, NEVER saved to localStorage
+  let v90LiveStatus = '내장 날씨 프리셋';
+
+  function v90GetActiveWeather() {
+    if (v90WeatherMode === 'live' && v90LiveWx) return v90LiveWx;
+    const p = V90_W_PRESETS.find(x => x.id === v90WeatherMode) || V90_W_PRESETS[1];
+    return { ...p, source: 'preset' };
+  }
+  function v90ClassifyWeather(wx) {
+    if ((wx.code >= 51 && wx.code <= 86) || wx.precip >= 60) return 'rain';
+    if (wx.temp <= 0 || wx.feels <= -2) return 'freeze';
+    if (wx.temp <= 9) return 'chilly';
+    if (wx.temp <= 18) return 'mild';
+    return 'warm';
+  }
+  function v90GetToneProfile() {
+    const raw = ((typeof state !== 'undefined' && state.tone && state.tone.undertone) ? state.tone.undertone : (typeof state !== 'undefined' && state.undertone ? state.undertone : '뉴트럴')) + '';
+    const shade = (typeof state !== 'undefined' && state.tone && state.tone.shade) ? state.tone.shade : '';
+    const s = raw.toLowerCase();
+    if (s.includes('웜') || s.includes('warm') || s.includes('봄') || s.includes('가을')) {
+      return {
+        label: raw || '웜톤',
+        shade,
+        group: 'warm',
+        kw: ['카멜', '베이지', '아이보리', '크림', '올리브', '브라운', '에스프레소'],
+        lip: '코랄 · MLBB 로즈'
+      };
+    }
+    if (s.includes('쿨') || s.includes('cool') || s.includes('여름') || s.includes('겨울')) {
+      return {
+        label: raw || '쿨톤',
+        shade,
+        group: 'cool',
+        kw: ['차콜', '네이비', '블랙', '버건디', '그레이', '화이트', '데님'],
+        lip: '모브 로즈 · 클래식 레드'
+      };
+    }
+    return {
+      label: raw || '뉴트럴',
+      shade,
+      group: 'neutral',
+      kw: ['블랙', '크림', '아이보리', '차콜', '베이지', '네이비'],
+      lip: '소프트 로즈 · 뉴트럴 MLBB'
+    };
+  }
+  function v90GetHairTip(hairName) {
+    const h = String(hairName || '단발 보브');
+    if (h.includes('단발') || h.includes('보브') || h.includes('숏')) {
+      return '단발·보브 라인이라 숄칼라·터틀넥·머플러로 목선을 정리하면 비율이 살아나요';
+    }
+    if (h.includes('포니테일') || h.includes('업') || h.includes('번')) {
+      return '묶음 헤어라 오버핏 코트·하이넥 이너에 선글라스나 시계 포인트를 더하면 세련돼요';
+    }
+    if (h.includes('웨이브') || h.includes('레이어드')) {
+      return '웨이브 볼륨이 살아있어 깔끔한 테일러드 라펠·크롭 재킷과 미니멀 가방이 잘 어울려요';
+    }
+    return '차분한 긴 머리 실루엣이라 세로선이 긴 롱코트·슬랙스 조합이 단정하게 떨어져요';
+  }
+  function v90RecommendShoeAndAcc(wCat) {
+    if (wCat === 'freeze') return { shoe: 'boots', accs: ['scarf', 'bag'], label: '앵클부츠 · 머플러 · 가방' };
+    if (wCat === 'rain')   return { shoe: 'boots', accs: ['bag', 'hat'],   label: '앵클부츠 · 모자 · 가방' };
+    if (wCat === 'chilly') return { shoe: 'boots', accs: ['scarf', 'bag'], label: '앵클부츠 · 머플러 · 가방' };
+    if (wCat === 'mild')   return { shoe: 'loafers', accs: ['bag', 'sunglasses'], label: '로퍼 · 가방 · 선글라스' };
+    return { shoe: 'sneakers', accs: ['sunglasses', 'hat'], label: '운동화 · 모자 · 선글라스' };
+  }
+  function v90GetTopPrescription() {
+    const wx = v90GetActiveWeather();
+    const wCat = v90ClassifyWeather(wx);
+    const tone = v90GetToneProfile();
+    const hair = (typeof state !== 'undefined' && state.hair) ? state.hair : '단발 보브';
+    const recs = (typeof v86BuildMatchRecs === 'function') ? v86BuildMatchRecs() : [];
+    const scored = recs.map(r => {
+      const text = (r.name + ' ' + r.note).toLowerCase();
+      let toneBonus = 0;
+      tone.kw.forEach(k => { if (text.includes(k)) toneBonus += 4; });
+      let wxBonus = 0;
+      if (wCat === 'freeze' || wCat === 'chilly' || wCat === 'rain') {
+        if (text.includes('코트') || text.includes('에스프레소') || text.includes('울') || text.includes('캐시미어')) wxBonus += 10;
+      } else if (wCat === 'mild') {
+        if (text.includes('뉴트럴') || text.includes('고대비') || text.includes('모노크롬')) wxBonus += 8;
+      } else {
+        if (text.includes('파스텔') || text.includes('고대비') || text.includes('클린')) wxBonus += 10;
+      }
+      const total = r.matched * 30 + (100 - Math.min(100, r.avgDist)) * 0.4 + r.baseScore * 0.25 + toneBonus + wxBonus;
+      return { ...r, totalScore: Math.round(total), toneBonus, wxBonus };
+    });
+    scored.sort((a, b) => b.totalScore - a.totalScore);
+    const best = scored[0] || null;
+    const sa = v90RecommendShoeAndAcc(wCat);
+    const layerTip = {
+      freeze: '영하권 한파로 울·캐시미어 롱코트와 터틀넥, 머플러 레이어링을 추천해요',
+      rain:   '비·눈 예보가 있어 방수감 있는 아우터와 앵클부츠, 모자 조합이 안정적이에요',
+      chilly: '쌀쌀한 기온이라 코트·니트 이너에 가벼운 머플러를 더하면 하루 종일 포근해요',
+      mild:   '선선해 활동하기 좋아요. 재킷·가디건 중심의 가벼운 톤온톤 레이어링이 알맞아요',
+      warm:   '포근한 날씨라 밝은 뉴트럴·화이트 이너와 로퍼/운동화로 산뜻하게 마무리하세요'
+    }[wCat];
+    const hairTip = v90GetHairTip(hair);
+    return { wx, wCat, tone, hair, best, sa, layerTip, hairTip };
+  }
+  async function v90FetchLiveWeather(lat, lon, label) {
+    v90LiveStatus = `${label} 실시간 날씨 불러오는 중...`;
+    v90RenderStylistHub();
+    try {
+      const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat.toFixed(3)}&longitude=${lon.toFixed(3)}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,precipitation_probability&timezone=auto`;
+      const res = await fetch(url, { cache: 'no-store' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const data = await res.json();
+      const cur = data && data.current ? data.current : null;
+      if (!cur) throw new Error('no current');
+      v90LiveWx = {
+        id: 'live',
+        label: label,
+        temp: Math.round(cur.temperature_2m),
+        feels: Math.round(cur.apparent_temperature ?? cur.temperature_2m),
+        wind: Number(cur.wind_speed_10m ?? 0).toFixed(1),
+        precip: Math.round(cur.precipitation_probability ?? 0),
+        code: Number(cur.weather_code ?? 0),
+        source: 'live'
+      };
+      v90WeatherMode = 'live';
+      v90LiveStatus = `Open-Meteo 실시간 (${label})`;
+    } catch (_) {
+      v90LiveStatus = `오프라인/차단 환경 · 내장 프리셋 사용 중`;
+    }
+    v90RenderStylistHub();
+  }
+  function v90RenderStylistHub() {
+    const host = document.getElementById('v90-stylist-host');
+    if (!host) return;
+    const rx = v90GetTopPrescription();
+    const wxText = `${rx.wx.label} · ${rx.wx.temp}°C (체감 ${rx.wx.feels}°C)`;
+    const bestLabel = rx.best ? `${rx.best.name} (${rx.best.matched}/3 매칭)` : '기본 추천';
+    const toneDisplay = rx.tone.shade ? `${rx.tone.label} · ${rx.tone.shade}` : rx.tone.label;
+    host.innerHTML = `<section class="v90-panel" aria-label="오늘의 퍼스널 스타일리스트">
+      <div class="v90-head">
+        <div class="v90-title-wrap">
+          <span class="v90-badge-dark">AI STYLIST</span>
+          <h2>오늘의 퍼스널 스타일리스트</h2>
+        </div>
+        <div class="v90-weather-controls">
+          <select class="v90-select" id="v90-city-sel" aria-label="지역 선택">
+            ${V90_CITIES.map(c => `<option value="${c.id}"${c.id === v90CityId ? ' selected' : ''}>${c.name}</option>`).join('')}
+          </select>
+          <button type="button" class="v90-live-btn" id="v90-fetch-live">실시간 날씨</button>
+          <button type="button" class="v90-live-btn" id="v90-fetch-gps">내 위치</button>
+        </div>
+      </div>
+      <div class="v90-preset-row">
+        ${V90_W_PRESETS.map(p => `<button type="button" class="v90-w-pill${v90WeatherMode === p.id ? ' on' : ''}" data-v90-wp="${p.id}">${p.label}</button>`).join('')}
+      </div>
+      <div class="v90-summary-row">
+        <div class="v90-factor"><small>날씨</small><b>${wxText}</b></div>
+        <div class="v90-factor"><small>피부톤</small><b>${toneDisplay}</b></div>
+        <div class="v90-factor"><small>헤어</small><b>${rx.hair}</b></div>
+        <div class="v90-factor"><small>옷장 최적 매칭</small><b>${bestLabel}</b></div>
+        <div class="v90-factor"><small>슈즈 · 악세사리</small><b>${rx.sa.label}</b></div>
+      </div>
+      <div class="v90-rx-box">
+        <div class="v90-rx-text">
+          <strong>${rx.layerTip}.</strong> ${rx.hairTip}.
+          <span class="v90-rx-sub">추천 컬러 공식: <b>${bestLabel}</b> · 추천 립: <b>${rx.tone.lip}</b></span>
+        </div>
+        <button type="button" class="v90-apply-btn" id="v90-apply-look">오늘의 추천 룩 적용 →</button>
+      </div>
+      <div class="v90-status-note">${v90LiveStatus} · GPS 좌표는 저장하지 않아요</div>
+    </section>`;
+
+    host.querySelector('#v90-city-sel')?.addEventListener('change', (ev) => {
+      v90CityId = ev.target.value;
+      const city = V90_CITIES.find(c => c.id === v90CityId) || V90_CITIES[0];
+      v90FetchLiveWeather(city.lat, city.lon, city.name);
+    });
+    host.querySelector('#v90-fetch-live')?.addEventListener('click', () => {
+      const city = V90_CITIES.find(c => c.id === v90CityId) || V90_CITIES[0];
+      v90FetchLiveWeather(city.lat, city.lon, city.name);
+    });
+    host.querySelector('#v90-fetch-gps')?.addEventListener('click', () => {
+      if (!navigator.geolocation) {
+        v90LiveStatus = '위치 기능 미지원 · 지역을 선택해 주세요';
+        v90RenderStylistHub();
+        return;
+      }
+      navigator.geolocation.getCurrentPosition(
+        pos => v90FetchLiveWeather(pos.coords.latitude, pos.coords.longitude, '현재 위치'),
+        () => { v90LiveStatus = '위치 권한 거부 · 지역 선택 또는 프리셋을 이용해 주세요'; v90RenderStylistHub(); },
+        { timeout: 6000, maximumAge: 300000 }
+      );
+    });
+    host.querySelectorAll('[data-v90-wp]').forEach(btn => btn.addEventListener('click', () => {
+      v90WeatherMode = btn.dataset.v90Wp;
+      v90LiveStatus = '내장 날씨 프리셋';
+      v90RenderStylistHub();
+    }));
+    host.querySelector('#v90-apply-look')?.addEventListener('click', () => {
+      const slotKR = { outer: '아우터', top: '상의', bottom: '하의' };
+      if (rx.best && rx.best.picks) {
+        if (typeof v58State !== 'undefined') v58State.tintActive = true;
+        ['outer','top','bottom'].forEach(sk => {
+          const p = rx.best.picks[sk];
+          if (typeof v53State !== 'undefined' && v53State.slots[sk]) {
+            if (p.item) {
+              v53State.slots[sk].name = p.item.name;
+              v53State.slots[sk].hex = p.item.hex;
+              v53State.slots[sk].photoKey = p.item.photoKey || null;
+              if (p.item.design) v53State.slots[sk].design = p.item.design;
+            } else if (p.target) {
+              v53State.slots[sk].name = `${p.target.label} ${slotKR[sk]}`;
+              v53State.slots[sk].hex = p.target.hex;
+              v53State.slots[sk].photoKey = null;
+            }
+          }
+        });
+      }
+      if (typeof v58State !== 'undefined' && rx.sa.shoe) v58State.shoe = rx.sa.shoe;
+      if (Array.isArray(rx.sa.accs)) {
+        try { localStorage.setItem('msb_v73_accs', JSON.stringify(rx.sa.accs)); } catch (_) {}
+      }
+      if (typeof v82AutoSelectMannequinFromSlots === 'function') v82AutoSelectMannequinFromSlots();
+      if (typeof csState !== 'undefined') csState.mode = 'color';
+      if (typeof v53SyncColorsAndSave === 'function') v53SyncColorsAndSave();
+      if (typeof renderColorStyleStudio === 'function') renderColorStyleStudio();
+      if (typeof v86RenderClosetHub === 'function') v86RenderClosetHub();
+      if (typeof v86RenderRecsHub === 'function') v86RenderRecsHub();
+      if (typeof toast === 'function') toast('오늘의 추천 룩을 적용했어요.');
+    });
+  }
+
+  try { v90RenderStylistHub(); v86RenderClosetHub(); v86RenderRecsHub(); } catch(_) {}
 
 })();
 </script>
