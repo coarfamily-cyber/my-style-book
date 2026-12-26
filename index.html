@@ -4271,6 +4271,29 @@ body.mode-cover .topbar-subbar {
     .v56-stage-box{order:-1}
   }
 
+
+  /* v57 Simplified Step 4 Base Picker & Step 2 Hair Trends Extension */
+  .v57-base-card{background:#fff;border:1px solid #e5dfd4;border-radius:18px;padding:16px;margin-top:12px;display:flex;flex-direction:column;gap:12px;box-shadow:0 6px 20px rgba(0,0,0,.04)}
+  .v57-base-grp{display:flex;flex-direction:column;gap:6px}
+  .v57-base-lbl{font-size:11.5px;font-weight:800;color:#625c53;letter-spacing:.02em}
+  .v57-chip-row{display:flex;flex-wrap:wrap;gap:6px}
+  .v57-chip{border:1px solid #ddd6ca;background:#fff;color:#2b2722;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:700;cursor:pointer;transition:all .14s ease}
+  .v57-chip:hover{border-color:#9e9587;background:#faf8f3}
+  .v57-chip.on{background:#1b1a17;color:#fff;border-color:#1b1a17}
+  .v57-result-card{background:linear-gradient(135deg,#fffcf7 0%,#f5f0e7 100%);border:1px solid #e2dacd;border-radius:14px;padding:13px 15px;display:flex;flex-direction:column;gap:5px}
+  .v57-result-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+  .v57-result-top b{font-size:15.5px;font-weight:800;color:#1b1a17}
+  .v57-metal-badge{font-size:11px;font-weight:800;color:#3D3730;background:#e8e1d5;border-radius:999px;padding:3px 9px}
+  .v57-result-sub{font-size:12.5px;color:#3b352d;line-height:1.5;margin:0}
+  .v57-result-note{font-size:11px;color:#787166;margin:4px 0 0;padding-top:7px;border-top:1px dashed #dbd2c4;line-height:1.4}
+  .v57-ht-card{background:#fff;border:1px solid #e5dfd4;border-radius:16px;padding:13px 15px;margin-top:14px;display:flex;flex-direction:column;gap:9px}
+  .v57-ht-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+  .v57-ht-head b{font-size:13px;font-weight:800;color:#1b1a17}
+  .v57-ht-badge{font-size:10px;font-weight:700;background:#f0ece3;color:#524b41;border-radius:999px;padding:2px 8px}
+  .v57-ht-list{display:flex;flex-direction:column;gap:6px}
+  .v57-ht-item{background:#faf8f3;border:1px solid #ebe5da;border-radius:10px;padding:8px 10px;font-size:12px;color:#2b2722;display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .v57-ht-item span{color:#6f685f;font-size:11px;white-space:nowrap}
+
 </style>
 </head>
 <body>
@@ -4489,6 +4512,7 @@ body.mode-cover .topbar-subbar {
     </details>
     <div class="hair-grid" id="s2h-grid"></div>
     <div id="s2h-trend-note" style="font-size:11px;color:#6e6d68;margin-top:10px;text-align:center;"></div>
+    <div id="s2h-trends-ext"></div>
   </section>
 
   <!-- STEP 3: 얼굴 사진 촬영 -->
@@ -5518,7 +5542,7 @@ body.mode-cover .topbar-subbar {
           <div class="bf-hero-k">BASE FINDER</div>
           <h2 class="bf-hero-t">나에게 맞는<br/>베이스 찾기</h2>
           <div class="bf-hero-s">${t.shade} ${t.undertone} · ${_brx.coverage} · ${_brx.finish} · ${_m.short}</div>
-          <button type="button" class="btn btn-primary btn-sm" id="bf-hero-jump">COLOR FINDER 바로 보기</button>
+          <button type="button" class="btn btn-primary btn-sm" id="bf-hero-jump">호수·톤 바로 선택</button>
         </div>
         <div class="bf-hero-img-wrap">
           <img src="${memFacePreviewUrl || BEAUTY_MEDIA.hero || './assets/beauty-finder-hero.webp'}" alt="${memFacePreviewUrl ? '내 얼굴 사진 (미저장)' : '베이스 브러시 실사'}" style="${memFacePreviewUrl ? 'object-position:center 28%;' : ''}" />
@@ -5612,55 +5636,98 @@ body.mode-cover .topbar-subbar {
     // COLOR FINDER 3 x 5 interactive shade matrix
     const cfWrap = document.getElementById('s3-color-finder');
     if (cfWrap) {
-      const colHeaders = SHADE_COLS.map(c =>
-        `<div class="cf-col-head ${c.cls}"><div class="cf-col-en">${c.en}</div><div class="cf-col-ko">${c.ko}</div></div>`
-      ).join('');
-      const rowHtml = SHADE_ROWS.map(row => {
-        const cells = SHADE_COLS.map(col => {
-          const key = `${row.num}-${col.key}`;
-          const item = SHADE_MATRIX[key];
-          if (!item) return `<div class="cf-cell-empty" aria-hidden="true"></div>`;
-          const isAct = key === activeKey;
-          return `<button type="button" class="cf-cell${isAct ? ' active' : ''}" data-cf-key="${key}" aria-pressed="${isAct ? 'true' : 'false'}" title="${row.num}호 ${col.label} ${item.code}">
-            <div class="cf-tri-wrap">${triSwatchSvg(item.hex)}<span class="cf-code">${item.code}</span></div>
-            <div class="cf-meta-row">${item.best ? '<span class="cf-best">BEST</span>' : ''}${isAct ? '<span class="cf-rec-tag">추천</span>' : ''}</div>
-          </button>`;
-        }).join('');
-        return `<div class="cf-row-head" style="background:${row.bg};">${row.num}</div>${cells}`;
-      }).join('');
-      cfWrap.innerHTML = `<div class="cf-card">
-        <div class="cf-top">
-          <div class="cf-title">COLOR FINDER</div>
-          <div class="cf-sub">셀을 눌러 기준 호수 변경 · 현재 ${displayCode || t.shade}</div>
+      const shades = ['17호', '19호', '21호', '22호', '23호', '25호'];
+      const tones = [
+        { key: '쿨톤',     label: 'COOL (쿨·실버)',       code: 'C', metal: '실버 · 화이트골드', tip: '핑크·블루 베이스가 맑게 어우러져 차분하고 깨끗한 인상을 줘요.' },
+        { key: '뉴트럴톤', label: 'NEUTRAL (뉴트럴·둘 다)', code: 'N', metal: '실버 · 골드 모두', tip: '노란기와 붉은기의 균형이 좋아 다양한 메이크업과 의상에 잘 맞아요.' },
+        { key: '웜톤',     label: 'WARM (웜·골드)',       code: 'W', metal: '골드 · 브론즈',     tip: '옐로·골드 베이스가 피부에 자연스럽게 녹아들며 건강한 생기를 더해 줘요.' }
+      ];
+      const covs = ['라이트', '미디엄', '풀'];
+      const fins = ['매트', '새틴', '루미너스'];
+
+      const curShade = shades.includes(t.shade) ? t.shade : '21호';
+      const utNorm = String(t.undertone || '뉴트럴톤');
+      const curToneObj = tones.find(x => utNorm.includes(x.key.replace('톤', ''))) || tones[1];
+      const curRx = (typeof getBaseRx === 'function') ? getBaseRx() : { coverage: '미디엄', finish: '새틴' };
+      const curCov = covs.includes(curRx.coverage) ? curRx.coverage : '미디엄';
+      const curFin = fins.includes(curRx.finish) ? curRx.finish : '새틴';
+      const numVal = curShade.replace(/[^0-9]/g, '') || '21';
+      const shadeCodeMap = {
+        '17-C':'LC1', '17-N':'LN1', '17-W':'LW1',
+        '19-C':'LC5', '19-N':'LN3', '19-W':'LW3',
+        '21-C':'LC7', '21-N':'LN5', '21-W':'LW5',
+        '22-C':'LC9', '22-N':'LN7', '22-W':'LW7',
+        '23-C':'LC10','23-N':'LN10','23-W':'LW10',
+        '25-C':'LC12','25-N':'LN12','25-W':'LW12'
+      };
+      const code = shadeCodeMap[`${numVal}-${curToneObj.code}`] || `L${curToneObj.code}5`;
+
+      cfWrap.innerHTML = `<div class="v57-base-card">
+        <div class="v57-base-grp">
+          <span class="v57-base-lbl">피부 밝기 호수</span>
+          <div class="v57-chip-row">
+            ${shades.map(s => `<button type="button" class="v57-chip${s===curShade?' on':''}" data-v57-shade="${s}">${s}</button>`).join('')}
+          </div>
         </div>
-        <div class="cf-grid">
-          <div class="cf-corner"></div>${colHeaders}
-          ${rowHtml}
+        <div class="v57-base-grp">
+          <span class="v57-base-lbl">언더톤</span>
+          <div class="v57-chip-row">
+            ${tones.map(tn => `<button type="button" class="v57-chip${tn.key===curToneObj.key?' on':''}" data-v57-tone="${tn.key}">${tn.label}</button>`).join('')}
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+          <div class="v57-base-grp">
+            <span class="v57-base-lbl">커버리지</span>
+            <div class="v57-chip-row">
+              ${covs.map(c => `<button type="button" class="v57-chip${c===curCov?' on':''}" data-v57-cov="${c}">${c}</button>`).join('')}
+            </div>
+          </div>
+          <div class="v57-base-grp">
+            <span class="v57-base-lbl">피니쉬</span>
+            <div class="v57-chip-row">
+              ${fins.map(fn => `<button type="button" class="v57-chip${fn===curFin?' on':''}" data-v57-fin="${fn}">${fn}</button>`).join('')}
+            </div>
+          </div>
+        </div>
+        <div class="v57-result-card">
+          <div class="v57-result-top">
+            <b>추천 호수: ${curShade} ${curToneObj.key.replace('톤','')} (${code})</b>
+            <span class="v57-metal-badge">${curToneObj.metal}</span>
+          </div>
+          <p class="v57-result-sub">${curCov} 커버 · ${curFin} 피니쉬 기준 — ${curToneObj.tip}</p>
+          <p class="v57-result-note">상단 모델 사진은 호수별 별도 모델이 아닌 대표 스튜디오 이미지 1장입니다. 직접 내 얼굴 사진을 등록하면 상단에서 바로 비교할 수 있어요.</p>
         </div>
       </div>`;
-      cfWrap.querySelectorAll('[data-cf-key]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const key = btn.dataset.cfKey;
-          const [rowNum, colKey] = key.split('-');
-          const item = SHADE_MATRIX[key];
-          const colMeta = SHADE_COLS.find(c => c.key === colKey);
-          if (!item || !colMeta) return;
-          state.tone = {
-            shade: `${rowNum}호`,
-            undertone: colMeta.label,
-            hex: item.hex,
-            code: item.code
-          };
-          lipPreviewTone = null;
-          save();
-          renderStep3();
-          if (typeof renderStep5 === 'function') renderStep5();
-          if (typeof renderStep7 === 'function') renderStep7();
-          if (typeof renderStep8 === 'function') renderStep8();
-          if (typeof renderStep9 === 'function') renderStep9();
-          if (typeof renderStylebookDrawer === 'function') renderStylebookDrawer();
-        });
-      });
+
+      cfWrap.querySelectorAll('[data-v57-shade]').forEach(b => b.addEventListener('click', () => {
+        if (!state.tone) state.tone = {};
+        state.tone.shade = b.dataset.v57Shade;
+        if (typeof saveState === 'function') saveState();
+        if (typeof renderStep4 === 'function') renderStep4();
+        else if (typeof renderStep3 === 'function') renderStep3();
+      }));
+      cfWrap.querySelectorAll('[data-v57-tone]').forEach(b => b.addEventListener('click', () => {
+        if (!state.tone) state.tone = {};
+        state.tone.undertone = b.dataset.v57Tone;
+        state.undertone = b.dataset.v57Tone;
+        if (typeof saveState === 'function') saveState();
+        if (typeof renderStep4 === 'function') renderStep4();
+        else if (typeof renderStep3 === 'function') renderStep3();
+      }));
+      cfWrap.querySelectorAll('[data-v57-cov]').forEach(b => b.addEventListener('click', () => {
+        if (!state.baseRx) state.baseRx = { coverage: '미디엄', finish: '새틴' };
+        state.baseRx.coverage = b.dataset.v57Cov;
+        if (typeof saveState === 'function') saveState();
+        if (typeof renderStep4 === 'function') renderStep4();
+        else if (typeof renderStep3 === 'function') renderStep3();
+      }));
+      cfWrap.querySelectorAll('[data-v57-fin]').forEach(b => b.addEventListener('click', () => {
+        if (!state.baseRx) state.baseRx = { coverage: '미디엄', finish: '새틴' };
+        state.baseRx.finish = b.dataset.v57Fin;
+        if (typeof saveState === 'function') saveState();
+        if (typeof renderStep4 === 'function') renderStep4();
+        else if (typeof renderStep3 === 'function') renderStep3();
+      }));
     }
 
     // v33: Real-time <canvas> arm swatch comparison + collapsible photo reference
@@ -10478,7 +10545,48 @@ document.getElementById('btn-s5-jump-fit')?.addEventListener('click', () => {
     syncAllVisuals();
     if (typeof renderGarmentLayer === 'function') renderGarmentLayer();
     if (typeof hasAnyDressedGarment === 'function' && hasAnyDressedGarment()) updateCompositeSnapshot();
-  });</script>
+  });
+  // v57 Step 2 Hair Trends extension feed (./data/hair_trends.json)
+  let v57HairTrendsData = null;
+  let v57HairTrendsCat = '전체';
+  function v57RenderHairTrendsExt() {
+    const host = document.getElementById('s2h-trends-ext');
+    if (!host) return;
+    const cats = ['전체', '단발·중단발', '장발·레이어드', '펌·웨이브', '남성 헤어'];
+    const items = (v57HairTrendsData && Array.isArray(v57HairTrendsData.styles))
+      ? v57HairTrendsData.styles
+      : (v57HairTrendsData && Array.isArray(v57HairTrendsData.items) ? v57HairTrendsData.items : []);
+    const filtered = v57HairTrendsCat === '전체'
+      ? items
+      : items.filter(x => String(x.category || x.cat || '').includes(v57HairTrendsCat.split('·')[0]));
+
+    host.innerHTML = `<div class="v57-ht-card">
+      <div class="v57-ht-head">
+        <b>헤어 스타일 트렌드 확장</b>
+        <span class="v57-ht-badge">./data/hair_trends.json</span>
+      </div>
+      <div class="v57-chip-row">
+        ${cats.map(c => `<button type="button" class="v57-chip${c===v57HairTrendsCat?' on':''}" data-v57-hcat="${c}" style="padding:5px 10px;font-size:11px;">${c}</button>`).join('')}
+      </div>
+      ${filtered.length ? `<div class="v57-ht-list">
+        ${filtered.slice(0, 8).map(it => `<div class="v57-ht-item"><b>${it.name || it.title || ''}</b><span>${it.category || it.cat || ''}</span></div>`).join('')}
+      </div>` : `<div style="font-size:11.5px;color:#787166;line-height:1.45;">${items.length ? '선택한 카테고리의 확장 항목이 아직 없어요.' : '최신 매거진·유튜브 헤어 트렌드 JSON 피드가 연결되면 여기에 자동 표시돼요. (현재 오프라인 기본 24종 실사 헤어 제공 중)'}</div>`}
+    </div>`;
+
+    host.querySelectorAll('[data-v57-hcat]').forEach(b => b.addEventListener('click', () => {
+      v57HairTrendsCat = b.dataset.v57Hcat;
+      v57RenderHairTrendsExt();
+    }));
+  }
+  try {
+    fetch('./data/hair_trends.json', { cache: 'no-store' })
+      .then(r => r.ok ? r.json() : null)
+      .then(d => { if (d && typeof d === 'object') { v57HairTrendsData = d; v57RenderHairTrendsExt(); } })
+      .catch(() => {});
+  } catch (_) {}
+  v57RenderHairTrendsExt();
+
+</script>
   <script src="./jarvis-sync.js" defer></script>
 </body>
 </html>
