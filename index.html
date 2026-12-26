@@ -2912,6 +2912,8 @@ a{color:inherit}
     const safeUrl = u => (typeof u === 'string' && /^https?:\/\//i.test(u.trim())) ? u.trim() : null;
     const lookRx = LOOK_MAKEUP_RX[lk.id] || LOOK_MAKEUP_RX.camel;
     const isPub = (S.tpo === '술집');
+    const inRx = INDOOR_INNER_RX[lk.id] || INDOOR_INNER_RX.ivoryPuffer;
+    const isIndoor = Boolean(S.indoorMode);
     const lookMoodLabel = (lookRx.mood || `${lk.title} 맞춤`) + (isIndoor ? ` · 실내 탈의 (${inRx.glow})` : '') + (isPub ? ' · 저녁 조명 롱래스팅' : '');
 
     const pubTip = (cat, base) => {
@@ -2989,8 +2991,6 @@ a{color:inherit}
     const mkSet = ['베이스', '아이', '치크', '립'].map(pickBeautyItem);
 
     const ownedJew = (S.jewelry || []).filter(j => j.metal === lk.metal).slice(0, 2);
-    const inRx = INDOOR_INNER_RX[lk.id] || INDOOR_INNER_RX.ivoryPuffer;
-    const isIndoor = Boolean(S.indoorMode);
     const pills = isIndoor ? [
       { role: '실내 이너 탑', name: inRx.top, hex: inRx.hex, cname: inRx.cname },
       { role: '하의',         ...lk.bottom },
